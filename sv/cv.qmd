@@ -74,3 +74,4 @@ Under 2014 skrev jag bloggen 312 om val och statistik hos Svenska Dagbladet. Val
 {{< publikationer typ=popular >}}
 
 {{< publikationer typ=valfard >}}
+
