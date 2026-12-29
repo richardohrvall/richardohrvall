@@ -27,7 +27,7 @@ toc-title: "På sidan"
 
 ## Opublicerade working papers
 
-Tidiga versioner av publicerade texter finns som länk vid respektive publikation.
+Working papers till publicerade texter finns som länk vid respektive publikation.
 
 {{< publikationer typ=wp >}}
 

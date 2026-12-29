@@ -27,7 +27,7 @@ toc-title: "On this page"
 
 ## Unpublished working papers
 
-Earlier versions of published work are linked from each publication.
+Working papers of published work are linked from each publication.
 
 {{< publikationer typ=wp >}}
 

@@ -6,7 +6,7 @@
 # med      medförfattare, som lista
 # i        tidskrift;  detaljer: volym, nummer, sidor
 # bok, red, sidor   för kapitel;  forlag: ort och förlag
-# doi / url   publicerad version       wp    working paper (tidig version)
+# doi / url   publicerad version       wp    working paper
 #          typ wp är bara för opublicerade working papers
 # pdf      fil i mappen pdf/ eller extern länk
 # diva     numret i LiU:s publikationsdatabas (diva-NNNNNN). Visas som "Mer information", bara när andra länkar saknas

@@ -1,12 +1,12 @@
 -- Kortkoder: {{< publikationer typ=artikel >}}, {{< publikationer utvald=true >}},
--- Knapparnas ordning: publicerad version, fri fulltext, tidig version, data, kod. DiVA-posten visas bara när inget annat finns.
+-- Knapparnas ordning: publicerad version, fri fulltext, working paper, data, kod. DiVA-posten visas bara när inget annat finns.
 -- {{< projekt >}}, {{< cv anstallningar >}}. Läser YAML-filerna i delat/.
 local S = pandoc.utils.stringify
 local base = quarto.project.directory .. "/../delat/"
 local label = {
-  sv = {och=" och ", red="(red.)", red1="(red.)", i="I ", s="s. ", diva="Mer information", pub="Publicerad version", fri="Fritt tillgänglig", wp="Working paper", wp2="Tidig version (working paper)", pdf="PDF", data="Data", kod="Programkod",
+  sv = {och=" och ", red="(red.)", red1="(red.)", i="I ", s="s. ", diva="Mer information", pub="Publicerad version", fri="Fritt tillgänglig", wp="Working paper", pdf="PDF", data="Data", kod="Programkod",
         med="Med", fin="Finansiering", url="Projektsida", tom="Inga poster ännu."},
-  en = {och=" and ", red="(eds.)", red1="(ed.)", i="In ", s="pp. ", diva="Details", pub="Published version", fri="Open access", wp="Working paper", wp2="Early version (working paper)", pdf="PDF", data="Data", kod="Code",
+  en = {och=" and ", red="(eds.)", red1="(ed.)", i="In ", s="pp. ", diva="Details", pub="Published version", fri="Open access", wp="Working paper", pdf="PDF", data="Data", kod="Code",
         med="With", fin="Funding", url="Project page", tom="No entries yet."}
 }
 
@@ -118,7 +118,7 @@ local function publikationer(args, kw, meta)
       else body:insert(pandoc.Para(L.med .. " " .. med)) end
     end
     body:insert(pandoc.Div({pandoc.Para(rad)}, pandoc.Attr("", {"kalla"})))
-    local lk = not quarto.doc.is_format("typst") and links{{L.pub, url}, {url and L.fri or L.pdf, pdf}, {url and L.wp2 or L.wp, wp}, {L.data, p.data}, {L.kod, p.kod}, {L.diva, not mal2 and diva or nil}}
+    local lk = not quarto.doc.is_format("typst") and links{{L.pub, url}, {url and L.fri or L.pdf, pdf}, {L.wp, wp}, {L.data, p.data}, {L.kod, p.kod}, {L.diva, not mal2 and diva or nil}}
     if lk then body:insert(lk) end
     out:extend(row(inl(p.ar, l), body))
   end
