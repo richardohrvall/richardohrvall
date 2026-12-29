@@ -1,40 +1,28 @@
-# Bygger sidan vid varje push. Publicerar till GitHub Pages bara från master.
-# Kräver: Settings > Pages > Source: GitHub Actions.
-name: Webbsida
-on:
-  push:
-  workflow_dispatch:
-
-permissions:
-  contents: read
-
+name: Prov
+on: push
+permissions: {contents: read}
 jobs:
-  bygg:
-    runs-on: ubuntu-latest
+  prov:
+    strategy:
+      matrix: {os: [windows-latest, ubuntu-latest]}
+    runs-on: ${{ matrix.os }}
+    defaults: {run: {shell: bash}}
     steps:
       - uses: actions/checkout@v7
-        with:
-          fetch-depth: 0   # hela historiken, för datumet i CV:t
+        with: {fetch-depth: 0}
       - uses: quarto-dev/quarto-actions/setup@v2
-        with:
-          version: 1.10.18
-      - run: bash bygg.sh
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: _site
-
-  publicera:
-    if: github.ref == 'refs/heads/master'
-    needs: bygg
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    concurrency:
-      group: pages
-    steps:
-      - id: deploy
-        uses: actions/deploy-pages@v5
+        with: {version: 1.10.18}
+      - run: |
+          pip install -q pypdf
+          bash bygg.sh
+          cat > "$RUNNER_TEMP/las.py" <<'P'
+          import sys
+          from pypdf import PdfReader
+          for f in sys.argv[1:]:
+              t = " ".join(p.extract_text() for p in PdfReader(f).pages[:2])
+              print(f, [w.encode("ascii", "replace").decode() for w in t.split("\n") if "pdatera" in w or "Updated" in w or "CV, " in w])
+          P
+          python "$RUNNER_TEMP/las.py" _site/cv.pdf _site/en/cv.pdf
+          echo "# x" >> delat/cv.yml
+          bash bygg.sh
+          python "$RUNNER_TEMP/las.py" _site/cv.pdf _site/en/cv.pdf
