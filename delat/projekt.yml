@@ -38,7 +38,7 @@ projekt:
       sv: "Projektet undersökte förtroendevaldas villkor i kommunpolitiken, med särskilt fokus på dem som fick sitt första uppdrag efter valet 2014. Kandidater till kommunfullmäktige i 30 kommuner fick svara på enkäter före valet, ungefär ett halvår efter det och halvvägs in i mandatperioden, så att det gick att se hur erfarenheten av politiken påverkade deras syn på uppdraget, demokratin och de egna möjligheterna att påverka."
       en: "The project examined the conditions of elected representatives in municipal politics, with a particular focus on those who took up their first position after the 2014 election. Candidates for municipal councils in 30 municipalities were surveyed before the election, about six months after it and halfway through the term, making it possible to see how political experience affected their views of the role, of democracy and of their own ability to influence."
     # med: fylls i när Richard har sagt vilka som var med
-    finansiar: {sv: "Sveriges Kommuner och Landsting", en: "Swedish Association of Local Authorities and Regions"}
+    finansiar: {sv: "Sveriges Kommuner och Landsting samt CKS", en: "Swedish Association of Local Authorities and Regions and CKS"}
     rapporter:
       - {namn: "Att ta plats i politiken (2015)", pdf: "pdf/2015_erlingsson_fogelgren_ohrvall.pdf"}
       - {namn: "Fullmäktigeledamoten och mandatperioden (2017)", pdf: "pdf/2017_erlingsson_ohrvall.pdf"}
