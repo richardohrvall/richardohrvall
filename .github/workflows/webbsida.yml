@@ -36,28 +36,3 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v5
-
-  # Tillfällig kontroll av bygget i Git Bash på Windows.
-  windows:
-    runs-on: windows-latest
-    defaults:
-      run:
-        shell: bash
-    steps:
-      - run: git config --global core.autocrlf true
-      - uses: actions/checkout@v7
-      - run: |
-          curl -fsSL -o q.zip https://github.com/quarto-dev/quarto-cli/releases/download/v1.10.18/quarto-1.10.18-win.zip
-          d="$(cygpath -u "$LOCALAPPDATA")/Programs/Quarto"; mkdir -p "$d"; /c/Windows/System32/tar.exe -xf q.zip -C "$(cygpath -w "$d")"; rm q.zip
-      - run: bash bygg.sh
-      - run: |
-          git status --short
-          ls -R _site | head -60
-          grep -o 'href="[^"]*typsnitt.css"' _site/index.html _site/en/index.html
-          grep -c 'class="titel"' _site/publikationer.html
-          grep -o '[^">]*universitetslektor[^<]*' _site/en/cv.html | head -3
-          if grep -rnoE '(href|src)="[^":]*\\[^"]*"' _site --include=*.html; then exit 1; fi
-          wc -c _site/cv.pdf _site/en/cv.pdf
-          sed -i 's/x/x/' README.md; bash byt-adress.sh exempel.se; git diff --stat
-          (timeout 40 "$(cygpath -u "$LOCALAPPDATA")/Programs/Quarto/bin/quarto.exe" preview sv --no-browser --port 8899 &) ; sleep 30
-          for x in index.html typsnitt.css bilder/portratt.png; do curl -s -o /dev/null -w "$x %{http_code}\n" http://localhost:8899/$x; done
