@@ -23,6 +23,10 @@ format:
 
 {{< cv utbildning >}}
 
+## Forskningsprojekt
+
+{{< cv forskningsprojekt >}}
+
 ## Utlandserfarenhet
 
 {{< cv utland >}}
@@ -39,9 +43,9 @@ Sedan 2021 är jag biträdande handledare för en doktorand. Sammanlagt omfattar
 
 ## Övrigt
 
-Jag har presenterat papper vid konferenser anordnade av bland andra EGPA, PSA, MPSA och AAPOR och granskat artiklar för tidskrifter som European Journal of Political Research, Journal of Comparative Policy Analysis, Journal of Politics och Local Government Studies. Jag är affilierad till Institutet för analytisk sociologi (IAS) vid Linköpings universitet.
+Jag har presenterat papper vid konferenser anordnade av bland andra EGPA, PSA, MPSA och AAPOR och granskat artiklar för tidskrifter som European Journal of Political Research, Journal of Comparative Policy Analysis, Journal of Politics och Local Government Studies. Jag var medredaktör för *Statsvetenskaplig tidskrifts* specialnummer om polarisering mellan stad och land (2024). Jag är affilierad till Institutet för analytisk sociologi (IAS) vid Linköpings universitet.
 
-Under 2014 skrev jag bloggen 312 om val och statistik hos Svenska Dagbladet. Valåret 2018 gav jag SVT råd om valkompasser och var expertkommentator i valvakan i SVT2. Tillsammans med andra statsvetare låg jag bakom forskarbloggen Politologerna.
+Under 2014 skrev jag bloggen 312 om val och statistik hos Svenska Dagbladet. Valåret 2018 gav jag SVT råd om valkompasser och var expertkommentator i valvakan i SVT2. Jag samarbetade med SVT även under valet 2022. Tillsammans med andra statsvetare låg jag bakom forskarbloggen Politologerna.
 
 ## Publikationer
 

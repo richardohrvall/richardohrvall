@@ -23,6 +23,10 @@ format:
 
 {{< cv utbildning >}}
 
+## Research projects
+
+{{< cv forskningsprojekt >}}
+
 ## International experience
 
 {{< cv utland >}}
@@ -37,7 +41,9 @@ I have taught quantitative methods at bachelor’s and master’s level at Link�
 
 ## Other
 
-I have presented papers at conferences organised by EGPA, ECPR, PSA, MPSA and AAPOR, among others, and reviewed articles for journals such as European Journal of Political Research, Journal of Politics, Journal of Comparative Policy Analysis and Local Government Studies.
+I have presented papers at conferences organised by EGPA, ECPR, PSA, MPSA and AAPOR, among others, and reviewed articles for journals such as European Journal of Political Research, Journal of Politics, Journal of Comparative Policy Analysis and Local Government Studies. I was co-editor of the special issue of *Statsvetenskaplig tidskrift* on polarisation between urban and rural areas (2024).
+
+In 2018 I advised the Swedish public broadcaster SVT on voting advice applications and was an expert commentator on its election night broadcast. I also worked with SVT during the 2022 election.
 
 ## Publications
 

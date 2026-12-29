@@ -1,4 +1,5 @@
 # Projekt. status: pagaende | avslutat. url: länk till projektets egen sida. Texter på båda språken.
+# ledning: valfri rad om vem som leder projektet
 # rapporter: länkar till projektets rapporter (namn och pdf). Avslutade projekt visas bara på projektsidan.
 # Startsidan visar bara den första meningen i text, projektsidan hela.
 projekt:
@@ -9,6 +10,9 @@ projekt:
       sv: "Projektet studerar geografisk polarisering i Sverige, både mellan stad och land och mellan centrum och periferi inom kommuner. Vi undersöker hur politiska attityder, deltagande, tillit och trygghet skiljer sig åt mellan platser, hur skillnaderna förändras och vilken roll flyttningar spelar. Vi använder två egna enkäter, från 2022 och 2026, där en del av deltagarna har svarat båda gångerna, och kompletterar dem med registerdata och annat material."
       en: "The project studies geographical polarisation in Sweden, both between urban and rural areas and between centres and peripheries within municipalities. We examine how political attitudes, participation, trust and perceptions of safety differ between places, how these differences change over time and what role migration plays. We use two surveys of our own, from 2022 and 2026, with some respondents taking part in both, and combine them with register data and other material."
     med: ["Gissur Ó. Erlingsson", "Andreas Bergh", "Maria Brandén", "Susanne Wallman Lundåsen"]
+    ledning:
+      sv: "Projektledare 2025–2027: Richard Öhrvall. Ursprungsprojektet 2021–2025 leddes av Gissur Ó. Erlingsson."
+      en: "Principal investigator 2025–2027: Richard Öhrvall. The original project, 2021–2025, was led by Gissur Ó. Erlingsson."
     finansiar: {sv: "Länsförsäkringars forskningsstiftelse", en: "LF Research Foundation"}
     url: "https://sites.google.com/view/geographical-polarisation/"
 
@@ -32,12 +36,12 @@ projekt:
     finansiar: {sv: "Vetenskapsrådet", en: "Swedish Research Council"}
 
   - status: avslutat
-    namn: {sv: "Ny i politiken", en: "New to Politics (Ny i politiken)"}
+    namn: {sv: "Ny i politiken", en: "New in Politics (Ny i politiken)"}
     period: "2013–2018"
     text:
       sv: "Projektet undersökte förtroendevaldas villkor i kommunpolitiken, med särskilt fokus på dem som fick sitt första uppdrag efter valet 2014. Kandidater till kommunfullmäktige i 30 kommuner fick svara på enkäter före valet, ungefär ett halvår efter det och halvvägs in i mandatperioden, så att det gick att se hur erfarenheten av politiken påverkade deras syn på uppdraget, demokratin och de egna möjligheterna att påverka."
       en: "The project examined the conditions of elected representatives in municipal politics, with a particular focus on those who took up their first position after the 2014 election. Candidates for municipal councils in 30 municipalities were surveyed before the election, about six months after it and halfway through the term, making it possible to see how political experience affected their views of the role, of democracy and of their own ability to influence."
-    # med: fylls i när Richard har sagt vilka som var med
+    med: ["Gissur Ó. Erlingsson"]
     finansiar: {sv: "Sveriges Kommuner och Landsting samt CKS", en: "Swedish Association of Local Authorities and Regions and CKS"}
     rapporter:
       - {namn: "Att ta plats i politiken (2015)", pdf: "pdf/2015_erlingsson_fogelgren_ohrvall.pdf"}
