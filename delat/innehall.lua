@@ -32,7 +32,7 @@ local function inl(v, l)
   return pandoc.Inlines(S(v))
 end
 
-local function row(when, body)
+local function row(when, body, klass)
   if quarto.doc.is_format("typst") then
     local out = pandoc.Blocks{pandoc.RawBlock("typst", "#cvrad[")}
     out:insert(pandoc.Plain(when or {}))
@@ -42,7 +42,7 @@ local function row(when, body)
   end
   return pandoc.Blocks{pandoc.Div({
     pandoc.Div({pandoc.Plain(when or {})}, pandoc.Attr("", {"nar"})),
-    pandoc.Div(body, pandoc.Attr("", {"vad"}))}, pandoc.Attr("", {"post"}))}
+    pandoc.Div(body, pandoc.Attr("", {"vad"}))}, pandoc.Attr("", {"post", klass}))}
 end
 
 local function links(list)
@@ -139,7 +139,8 @@ local function publikationer(args, kw, meta)
     end
     local lk = not quarto.doc.is_format("typst") and links{{forl and L.bok or L.pub, url}, {url and L.fri or L.pdf, pdf}, {L.wp, wp}, {L.data, p.data}, {L.kod, p.kod}, {L.diva, not mal2 and diva or nil}}
     if lk then body:insert(lk) end
-    out:extend(row(inl(p.ar, l), body))
+    -- Hela listan är tät, urvalet på startsidan luftigare
+    out:extend(row(inl(p.ar, l), body, not utvald and "tat" or nil))
   end
   return out
 end

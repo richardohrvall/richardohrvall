@@ -23,14 +23,17 @@ body { line-height: 1.55; }
 a { text-underline-offset: .18em; text-decoration-thickness: 1px; }
 a:focus-visible, button:focus-visible { outline: 3px solid #e0a83a; outline-offset: 3px; }
 
-// Menyn. Följer inte med vid rullning, så att den aldrig täcker innehåll.
-#quarto-header.fixed-top { position: static; }
-body.nav-fixed { padding-top: 0 !important; }
+// Menyn göms när man rullar ner och kommer tillbaka när man rullar uppåt.
+#quarto-header { background: $body-bg; }
+#quarto-header:focus-within { transform: none; }
 .navbar { font-size: 1rem; padding: .6rem 0; }
 .navbar > .container-fluid { max-width: $grans; padding: 0 1.5rem; }
 .navbar-title { font-weight: 700; }
 .navbar .nav-link { min-height: 44px; display: flex; align-items: center; }
 .navbar .nav-link.active { font-weight: 600; }
+// Jordglob före språklänken. Ren dekoration, så skärmläsare hoppar över den.
+.navbar-nav.ms-auto .nav-link::before { content: ""; width: 16px; height: 16px; margin-right: .45rem; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E %3Cpath d='M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855A8 8 0 0 0 5.145 4H7.5zM4.09 4a9.3 9.3 0 0 1 .64-1.539 7 7 0 0 1 .597-.933A7.03 7.03 0 0 0 2.255 4zm-.582 3.5c.03-.877.138-1.718.312-2.5H1.674a7 7 0 0 0-.656 2.5zM4.847 5a12.5 12.5 0 0 0-.338 2.5H7.5V5zM8.5 5v2.5h2.99a12.5 12.5 0 0 0-.337-2.5zM4.51 8.5a12.5 12.5 0 0 0 .337 2.5H7.5V8.5zm3.99 0V11h2.653c.187-.765.306-1.608.338-2.5zM5.145 12q.208.58.468 1.068c.552 1.035 1.218 1.65 1.887 1.855V12zm.182 2.472a7 7 0 0 1-.597-.933A9.3 9.3 0 0 1 4.09 12H2.255a7 7 0 0 0 3.072 2.472M3.82 11a13.7 13.7 0 0 1-.312-2.5h-2.49c.062.89.291 1.733.656 2.5zm6.853 3.472A7 7 0 0 0 13.745 12H11.91a9.3 9.3 0 0 1-.64 1.539 7 7 0 0 1-.597.933M8.5 12v2.923c.67-.204 1.335-.82 1.887-1.855q.26-.487.468-1.068zm3.68-1h2.146c.365-.767.594-1.61.656-2.5h-2.49a13.7 13.7 0 0 1-.312 2.5m2.802-3.5a7 7 0 0 0-.656-2.5H12.18c.174.782.282 1.623.312 2.5zM11.27 2.461c.247.464.462.98.64 1.539h1.835a7 7 0 0 0-3.072-2.472c.218.284.418.598.597.933M10.855 4a8 8 0 0 0-.468-1.068C9.835 1.897 9.17 1.282 8.5 1.077V4z'/%3E %3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E %3Cpath d='M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855A8 8 0 0 0 5.145 4H7.5zM4.09 4a9.3 9.3 0 0 1 .64-1.539 7 7 0 0 1 .597-.933A7.03 7.03 0 0 0 2.255 4zm-.582 3.5c.03-.877.138-1.718.312-2.5H1.674a7 7 0 0 0-.656 2.5zM4.847 5a12.5 12.5 0 0 0-.338 2.5H7.5V5zM8.5 5v2.5h2.99a12.5 12.5 0 0 0-.337-2.5zM4.51 8.5a12.5 12.5 0 0 0 .337 2.5H7.5V8.5zm3.99 0V11h2.653c.187-.765.306-1.608.338-2.5zM5.145 12q.208.58.468 1.068c.552 1.035 1.218 1.65 1.887 1.855V12zm.182 2.472a7 7 0 0 1-.597-.933A9.3 9.3 0 0 1 4.09 12H2.255a7 7 0 0 0 3.072 2.472M3.82 11a13.7 13.7 0 0 1-.312-2.5h-2.49c.062.89.291 1.733.656 2.5zm6.853 3.472A7 7 0 0 0 13.745 12H11.91a9.3 9.3 0 0 1-.64 1.539 7 7 0 0 1-.597.933M8.5 12v2.923c.67-.204 1.335-.82 1.887-1.855q.26-.487.468-1.068zm3.68-1h2.146c.365-.767.594-1.61.656-2.5h-2.49a13.7 13.7 0 0 1-.312 2.5m2.802-3.5a7 7 0 0 0-.656-2.5H12.18c.174.782.282 1.623.312 2.5zM11.27 2.461c.247.464.462.98.64 1.539h1.835a7 7 0 0 0-3.072-2.472c.218.284.418.598.597.933M10.855 4a8 8 0 0 0-.468-1.068C9.835 1.897 9.17 1.282 8.5 1.077V4z'/%3E %3C/svg%3E") center / contain no-repeat; }
 
 .quarto-title .title { font-size: clamp(2.5rem, 5.6vw, 3.7rem); letter-spacing: -.02em; line-height: 1.05; margin-top: 1rem; }
 h2, .h2 { border: 0; font-size: 2rem; letter-spacing: -.012em; margin-top: 2.8rem; padding: 0; line-height: 1.15; }
@@ -39,7 +42,7 @@ h1, h2, h3, .h2, .h3, .title, .titel { font-synthesis: none; font-weight: 400 !i
 
 // Rakt streck under menyn på undersidorna. På startsidan ligger det under presentationen.
 #quarto-header::after { content: ""; display: block; height: 3px; background: $petrol; }
-body:has(.intro) #quarto-header::after { display: none; }
+body:has(.intro) #quarto-header:not(.headroom--not-top)::after { display: none; }
 
 // Startsidan
 .inre { max-width: $grans; margin: auto; padding: 0 1.5rem; }
@@ -77,6 +80,18 @@ body:has(.intro) #quarto-header::after { display: none; }
 .lankar { margin-top: .25rem; }
 .lankar a { display: inline-block; padding: .25rem 0; margin-right: 1.2rem; font-weight: 500; }
 
+// Publikationssidan: tätare poster, länkarna på samma rad som källan när det får plats
+.tat { padding: .7rem 0; }
+.tat .vad { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 1.1rem; line-height: 1.4; }
+.tat .vad > * { flex: 1 0 100%; margin: 0; }
+.tat .vad > .kalla, .tat .vad > .lankar { flex: 0 1 auto; }
+.tat .vad > .utmarkelse { order: 1; }
+.tat .vad p { margin: 0; }
+.tat .titel { font-size: 1.12rem; line-height: 1.3; }
+.tat .titel a { color: $petrol; }
+.tat .lankar a { font-size: .92rem; padding: .15rem 0; margin-right: 1rem; }
+@media (pointer: coarse) { .tat .lankar a { min-width: 44px; padding: .55rem 0; } }
+
 // Utfällbar lista
 .utfall { border-top: 1px solid $linje; }
 .utfall summary { cursor: pointer; padding: 1.1rem 0; min-height: 44px; color: $petrol; font-weight: 600; font-size: 1.15rem; }
@@ -103,6 +118,7 @@ footer.footer .nav-footer { border-top: 1px solid $linje; color: $dov; font-size
 
 @media (max-width: 991px) { .rutnat > .inre { grid-template-columns: minmax(0,1fr); } }
 @media (max-width: 800px) {
+  h2, .h2 { font-size: 1.65rem; }
   .intro > .inre { grid-template-columns: minmax(0,1fr); gap: 0; }
   .portratt { width: 210px; margin: 0 0 0 auto !important; }
   .post { grid-template-columns: minmax(0,1fr); }
