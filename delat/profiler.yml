@@ -7,5 +7,4 @@ profiler:
   - {ikon: "orcid", namn: "ORCID", url: "https://orcid.org/0000-0002-0806-5664"}
   - {ikon: "github", namn: "GitHub", url: "https://github.com/richardohrvall"}
   - {ikon: "linkedin", namn: "LinkedIn", url: "https://www.linkedin.com/in/richard-öhrvall-0a44983/"}
-  - {ikon: "researchgate", namn: "ResearchGate", url: "https://www.researchgate.net/profile/Richard_Oehrvall"}
   # - {ikon: "substack", namn: "Substack", url: "https://DITTNAMN.substack.com"}
