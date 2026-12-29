@@ -1,0 +1,37 @@
+---
+title: "Data and software"
+andra-spraket: ../data.html
+---
+
+::: {.paket}
+```{=html}
+<img src="../bilder/swelections.png" alt="swelections logo" width="480" height="540">
+```
+
+::: {}
+## swelections
+
+The R package swelections brings together and harmonises results, candidates and seats from Swedish elections. The data come from the Swedish Election Authority and Statistics Sweden. The package is under active development, so functions and data structures may change.
+
+::: {.lankar}
+[Package website](https://richardohrvall.github.io/swelections/) [Get started](https://richardohrvall.github.io/swelections/articles/swelections.html) [GitHub](https://github.com/richardohrvall/swelections)
+:::
+:::
+:::
+
+### What is included
+
+- Elections to the Riksdag, regional and municipal councils and the European Parliament from 2002, the 2003 euro referendum and five re-elections.
+- Results, seats, candidates, preference votes, elected members and substitutes. Availability varies between elections.
+- Geographic levels from the whole country down to voting districts.
+- Functions and column names in both English and Swedish.
+
+### Install and try it
+
+```r
+install.packages(c("remotes", "nanoparquet"))
+remotes::install_github("richardohrvall/swelections")
+
+library(swelections)
+results(year = 2022, election = "parliamentary", level = "national")
+```

@@ -1,0 +1,30 @@
+# Projekt. status: pagaende | avslutat. url: länk till projektets egen sida. Texter på båda språken.
+projekt:
+  - status: pagaende
+    namn: {sv: "Ett polariserat samhälle? Hur nationell och lokal urbanisering formar Sverige", en: "A Polarised Society? How National and Local Urbanisation Shape Sweden"}
+    period: "2021–2027"
+    text:
+      sv: "Om politiska skillnader mellan stad och land och mellan centrum och periferi: attityder, deltagande, tillit och trygghet, och hur de förändras över tid."
+      en: "On political differences between urban and rural areas and between centres and peripheries: attitudes, participation, trust and perceptions of safety, and how they change over time."
+    med: ["Gissur Ó. Erlingsson", "Andreas Bergh", "Maria Brandén", "Susanne Wallman Lundåsen"]
+    finansiar: {sv: "Länsförsäkringars forskningsstiftelse", en: "LF Research Foundation"}
+    url: "https://sites.google.com/view/geographical-polarisation/"
+
+  - status: pagaende
+    namn: {sv: "Dolda band och dunkla intressen? Om samspelet mellan politik, lobbying och korruption i kommuner", en: "Hidden Ties and Shadow Interests? On the Interplay between Politics, Lobbying, and Corruption in Municipalities"}
+    period: "2026–2028"
+    text:
+      sv: "Hur vanligt är det att kommunpolitiker har nära band till företag som gör affärer med kommunen, och vilka ekonomiska effekter får det för politikerna och företagen?"
+      en: "How common is it for municipal politicians to have close ties to firms that do business with the municipality, and what are the economic effects for the politicians and the firms?"
+    med: ["Gissur Ó. Erlingsson", "Andreas Bergh", "Anna Tyllström", "Emanuel Wittberg"]
+    finansiar: {sv: "Vetenskapsrådet", en: "Swedish Research Council"}
+    # url: fylls i när projektet får en webbsida
+
+  - status: pagaende
+    namn: {sv: "Effekten av segregation och sociala nätverk på vaccinskepsis", en: "The effect of segregation and social networks on vaccine hesitancy"}
+    period: "2022–2026"
+    text:
+      sv: "Hur påverkar sociodemografiska egenskaper, sociala nätverk och social kontext människors vilja att vaccinera sig? Projektet använder svenska registerdata."
+      en: "How do sociodemographic characteristics, social networks and social context affect people’s willingness to get vaccinated? The project uses Swedish register data."
+    med: ["Maria Brandén", "Emanuel Wittberg", "Peter Hedström", "Martin Arvidsson"]
+    finansiar: {sv: "Vetenskapsrådet", en: "Swedish Research Council"}

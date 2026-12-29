@@ -1,0 +1,81 @@
+---
+title: "CV"
+andra-spraket: ../cv.html
+format:
+  html:
+    toc: true
+    toc-title: "On this page"
+  typst:
+    papersize: a4
+    margin:
+      x: 2.2cm
+      y: 2cm
+    font-paths: [../delat/fonts]
+    include-before-body: ../delat/cv.typ
+    template-partials: [../delat/typst-show.typ]
+format-links: false
+---
+
+::: {.content-visible when-format="html"}
+[Download CV as PDF](cv.pdf){.knapp}
+:::
+
+::: {.content-visible when-format="typst"}
+```{=typst}
+#cvhuvud("Richard Öhrvall", "Associate Professor, Centre for Local Government Studies, Linköping University", "richard.ohrvall@liu.se", "richardohrvall.rbind.io/en")
+```
+:::
+
+## Employment
+
+{{< cv anstallningar >}}
+
+## Education
+
+{{< cv utbildning >}}
+
+## International experience
+
+{{< cv utland >}}
+
+## Teaching
+
+I have taught quantitative methods at bachelor’s and master’s level at Linköping University since 2014, including lectures, seminars and computer labs. I have been course director for courses in Swedish politics and comparative politics, and for Discrete Choice Modelling, part of the master’s programme in Computational Social Science at the Institute for Analytical Sociology (IAS). I have also supervised bachelor’s and master’s theses in political science.
+
+## Awards and scholarships
+
+{{< cv utmarkelser >}}
+
+## Other
+
+I have presented papers at conferences organised by EGPA, ECPR, PSA, MPSA and AAPOR, among others, and reviewed articles for journals such as European Journal of Political Research, Journal of Politics, Journal of Comparative Policy Analysis and Local Government Studies.
+
+## Publications
+
+### Peer-reviewed articles
+
+{{< publikationer typ=artikel >}}
+
+### Articles reviewed by editorial board
+
+{{< publikationer typ=redaktion >}}
+
+### Books
+
+{{< publikationer typ=bok >}}
+
+### Book chapters
+
+{{< publikationer typ=kapitel >}}
+
+### Reports
+
+{{< publikationer typ=rapport >}}
+
+### Working papers
+
+{{< publikationer typ=wp >}}
+
+### Popular science
+
+{{< publikationer typ=popular >}}

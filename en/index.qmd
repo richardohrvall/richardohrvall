@@ -1,0 +1,76 @@
+---
+pagetitle: "Richard Öhrvall"
+andra-spraket: ../index.html
+page-layout: custom
+---
+
+::: {.intro}
+::: {.inre}
+::: {}
+# Richard Öhrvall {.unnumbered}
+
+I am an Associate Professor at the [Centre for Local Government Studies](https://liu.se/en/employee/ricoh86), Linköping University, and hold a PhD in political science. My research covers voter turnout, political behaviour, social trust, corruption and local democracy and, more recently, political polarization between urban and rural areas.
+
+I mainly teach quantitative methods and work mostly in R and Stata.
+
+{{< profiler >}}
+:::
+
+::: {.portratt}
+```{=html}
+<img src="../bilder/portratt.png" alt="Portrait of Richard Öhrvall" width="315" height="244">
+```
+:::
+:::
+:::
+
+:::: {.falt .ton}
+::: {.inre}
+## Selected publications
+
+A selection of articles and books from recent years.
+
+{{< publikationer utvald=true >}}
+
+[See all {{< antal >}} publications](publications.qmd){.knapp}
+:::
+::::
+
+:::: {.falt .rutnat}
+::: {.inre}
+## Current projects
+
+{{< projekt status=pagaende >}}
+
+[All projects](projects.qmd){.knapp .tom}
+:::
+::::
+
+:::: {.falt .ton}
+::: {.inre .paket}
+```{=html}
+<img src="../bilder/swelections.png" alt="swelections logo" width="480" height="540">
+```
+
+::: {}
+## Data and software
+
+swelections is an R package that brings together and harmonises Swedish election data from the Swedish Election Authority and Statistics Sweden.
+
+[More about swelections](data.qmd){.knapp}
+:::
+:::
+::::
+
+:::: {.falt .petrol}
+::: {.inre}
+## Contact
+
+Centre for Local Government Studies (CKS)\
+Department of Culture and Society (IKOS)\
+Linköping University, Campus Norrköping, Sweden
+
+[richard.ohrvall@liu.se](mailto:richard.ohrvall@liu.se)\
+[Profile at Linköping University](https://liu.se/en/employee/ricoh86)
+:::
+::::

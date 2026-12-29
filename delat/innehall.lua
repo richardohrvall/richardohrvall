@@ -1,0 +1,173 @@
+-- Kortkoder: {{< publikationer typ=artikel >}}, {{< publikationer utvald=true >}},
+-- Knapparnas ordning: publicerad version, fri fulltext, tidig version, data, kod. DiVA-posten visas bara när inget annat finns.
+-- {{< projekt >}}, {{< cv anstallningar >}}. Läser YAML-filerna i delat/.
+local S = pandoc.utils.stringify
+local base = quarto.project.directory .. "/../delat/"
+local label = {
+  sv = {och=" och ", red="(red.)", red1="(red.)", i="I ", s="s. ", diva="Mer information", pub="Publicerad version", fri="Fritt tillgänglig", wp="Working paper", wp2="Tidig version (working paper)", pdf="PDF", data="Data", kod="Programkod",
+        med="Med", fin="Finansiering", url="Projektsida", tom="Inga poster ännu."},
+  en = {och=" and ", red="(eds.)", red1="(ed.)", i="In ", s="pp. ", diva="Details", pub="Published version", fri="Open access", wp="Working paper", wp2="Early version (working paper)", pdf="PDF", data="Data", kod="Code",
+        med="With", fin="Funding", url="Project page", tom="No entries yet."}
+}
+
+local function load(name)
+  local f = assert(io.open(base .. name .. ".yml", "r"), "Hittar inte " .. name .. ".yml")
+  local txt = f:read("a"); f:close()
+  return pandoc.read("---\n" .. txt .. "\n---\n", "markdown").meta
+end
+
+local function lang(meta)
+  local l = meta.lang and S(meta.lang):sub(1, 2) or "sv"
+  return label[l] and l or "sv"
+end
+
+-- Fält som kan vara antingen text eller {sv: ..., en: ...}
+local function inl(v, l)
+  if v == nil then return nil end
+  if type(v) == "string" then return pandoc.Inlines(v) end
+  if pandoc.utils.type(v) == "table" then v = v[l] or v.sv end
+  if v == nil then return nil end
+  if pandoc.utils.type(v) == "Blocks" then return pandoc.utils.blocks_to_inlines(v) end
+  if pandoc.utils.type(v) == "Inlines" then return v end
+  return pandoc.Inlines(S(v))
+end
+
+local function row(when, body)
+  if quarto.doc.is_format("typst") then
+    local out = pandoc.Blocks{pandoc.RawBlock("typst", "#cvrad[")}
+    out:insert(pandoc.Plain(when or {}))
+    out:insert(pandoc.RawBlock("typst", "][")); out:extend(body)
+    out:insert(pandoc.RawBlock("typst", "]"))
+    return out
+  end
+  return pandoc.Blocks{pandoc.Div({
+    pandoc.Div({pandoc.Plain(when or {})}, pandoc.Attr("", {"nar"})),
+    pandoc.Div(body, pandoc.Attr("", {"vad"}))}, pandoc.Attr("", {"post"}))}
+end
+
+local function links(list)
+  local out = pandoc.Inlines{}
+  for _, x in ipairs(list) do
+    if x[2] then
+      if #out > 0 then out:insert(pandoc.Str(" ")); if quarto.doc.is_format("typst") then out:extend{pandoc.Str("·"), pandoc.Space()} end end
+      out:insert(pandoc.Link(x[1], S(x[2])))
+    end
+  end
+  return #out > 0 and pandoc.Div({pandoc.Plain(out)}, pandoc.Attr("", {"lankar"})) or nil
+end
+
+local function add(t, x) if x and #x > 0 then t:extend(x) end end
+
+-- Lista med namn: "A, B och C"
+local function namn(v, L)
+  if v == nil then return nil end
+  if pandoc.utils.type(v) ~= "List" then return S(v) end
+  local n, ut = #v, ""
+  for i, x in ipairs(v) do
+    ut = ut .. (i == 1 and "" or (i == n and L.och or ", ")) .. S(x)
+  end
+  return n > 0 and ut or nil
+end
+
+-- Lokala filer (pdf/...) ligger i sidans rot. PDF-versionen av CV:t behöver hela adressen.
+local function adress(u, l, meta)
+  if u == nil then return nil end
+  u = S(u)
+  if u:match("^https?://") then return u end
+  if quarto.doc.is_format("typst") then return S(meta.webbadress) .. "/" .. u end
+  return (l == "sv" and "" or "../") .. u
+end
+
+local function publikationer(args, kw, meta)
+  local l = lang(meta); local L = label[l]
+  local typ, utvald = S(kw.typ or ""), S(kw.utvald or "") == "true"
+  local hits = {}
+  for i, p in ipairs(load("publikationer").publikationer) do
+    if (typ == "" or S(p.typ) == typ) and (not utvald or (p.utvald and S(p.utvald) == "true")) then
+      hits[#hits + 1] = {p = p, y = tonumber(S(p.ar or "")) or 9999, i = i}
+    end
+  end
+  table.sort(hits, function(a, b) if a.y ~= b.y then return a.y > b.y end return a.i < b.i end)
+  if #hits == 0 then return pandoc.Para(L.tom) end
+  local out = pandoc.Blocks{}
+  for _, h in ipairs(hits) do
+    local p = h.p
+    local url = p.url and S(p.url) or (p.doi and "https://doi.org/" .. S(p.doi))
+    local wp, pdf = adress(p.wp, l, meta), adress(p.pdf, l, meta)
+    local diva = p.diva and "https://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-" .. S(p.diva)
+    local mal2 = url or pdf or wp
+    local mal = mal2 or diva
+    local t = inl(p.titel, l)
+    local titel = pandoc.Span(mal and {pandoc.Link(t, mal)} or t, pandoc.Attr("", {"titel"}))
+    local body = pandoc.Blocks{pandoc.Para{titel}}
+    local med = namn(p.med, L)
+    local rad = pandoc.Inlines{}
+    local function lagg(...) for _, x in ipairs{...} do
+      if type(x) == "string" then rad:insert(pandoc.Str(x)) else rad:extend(x) end end end
+    if p.bok then
+      lagg(L.i); if p.red then lagg(namn(p.red, L), " ", #p.red > 1 and L.red or L.red1, " ") end
+      lagg({pandoc.Emph(inl(p.bok, l))}, ". ")
+    end
+    if p.i then lagg({pandoc.Emph(inl(p.i, l))}) end
+    if p.detaljer then lagg(", ", inl(p.detaljer, l)) end
+    if p.forlag then lagg(inl(p.forlag, l)) end
+    if p.sidor then lagg(", ", L.s, S(p.sidor)) end
+    lagg(".")
+    if med then
+      if quarto.doc.is_format("typst") then lagg(" ", L.med, " ", med, ".")
+      else body:insert(pandoc.Para(L.med .. " " .. med)) end
+    end
+    body:insert(pandoc.Div({pandoc.Para(rad)}, pandoc.Attr("", {"kalla"})))
+    local lk = not quarto.doc.is_format("typst") and links{{L.pub, url}, {url and L.fri or L.pdf, pdf}, {url and L.wp2 or L.wp, wp}, {L.data, p.data}, {L.kod, p.kod}, {L.diva, not mal2 and diva or nil}}
+    if lk then body:insert(lk) end
+    out:extend(row(inl(p.ar, l), body))
+  end
+  return out
+end
+
+local function projekt(args, kw, meta)
+  local l = lang(meta); local L = label[l]
+  local out = pandoc.Blocks{}
+  local status = S(kw.status or "")
+  for _, p in ipairs(load("projekt").projekt) do if status == "" or S(p.status) == status then
+    local n = inl(p.namn, l)
+    local body = pandoc.Blocks{pandoc.Para{pandoc.Span(p.url and {pandoc.Link(n, S(p.url))} or n, pandoc.Attr("", {"titel"}))}}
+    if p.text then body:insert(pandoc.Para(inl(p.text, l))) end
+    for _, x in ipairs{{L.med, namn(p.med, L)}, {L.fin, p.finansiar}} do
+      if x[2] then local r = pandoc.Inlines{pandoc.Str(x[1] .. ":"), pandoc.Space()}; add(r, inl(x[2], l)); body:insert(pandoc.Para(r)) end
+    end
+    local lk = links{{L.url, p.url}, {L.data, p.data}, {L.kod, p.kod}}
+    if lk then body:insert(lk) end
+    out:extend(row(inl(p.period, l), body))
+  end end
+  return out
+end
+
+local function cv(args, kw, meta)
+  local l = lang(meta); local out = pandoc.Blocks{}
+  for _, p in ipairs(load("cv")[S(args[1])] or {}) do
+    local r = pandoc.Inlines{pandoc.Strong(inl(p.vad, l))}
+    if p.var then r:extend{pandoc.Str(","), pandoc.Space()}; add(r, inl(p.var, l)) end
+    local body = pandoc.Blocks{pandoc.Para(r)}
+    if p.text then body:insert(pandoc.Para(inl(p.text, l))) end
+    out:extend(row(inl(p.period, l), body))
+  end
+  return out
+end
+
+-- Antal publikationer, så att siffran på startsidan alltid stämmer
+local function antal() return pandoc.Str(tostring(#load("publikationer").publikationer)) end
+
+-- Rad med ikonlänkar från delat/profiler.yml
+local function profiler(args, kw, meta)
+  local l = lang(meta); local h = {'<ul class="profiler">'}
+  for _, p in ipairs(load("profiler").profiler) do
+    local f = assert(io.open(base .. "ikoner/" .. S(p.ikon) .. ".svg", "r"), "Saknar ikonen " .. S(p.ikon))
+    local svg = f:read("a"):gsub("<title>.-</title>", ""):gsub("^%s*<svg", '<svg aria-hidden="true"', 1); f:close()
+    h[#h + 1] = '<li><a href="' .. S(inl(p.url, l)) .. '">' .. svg .. "<span>" .. S(inl(p.namn, l)) .. "</span></a></li>"
+  end
+  h[#h + 1] = "</ul>"
+  return pandoc.RawBlock("html", table.concat(h))
+end
+
+return {profiler = profiler, antal = antal, publikationer = publikationer, projekt = projekt, cv = cv}

@@ -1,8 +1,4 @@
-.Rproj.user
-.Rhistory
-.RData
-.Ruserdata
-old
-blogdown
-Thumbs.db
-Public/
+_site/
+.quarto/
+.quarto-bin/
+.Rproj.user/

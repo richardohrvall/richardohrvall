@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: ../_site/en
+
+lang: en
+metadata-files: [../delat/format.yml]
+
+website:
+  title: "Richard Öhrvall"
+  site-url: "https://richardohrvall.rbind.io/en"
+  search: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: "About"
+      - href: publications.qmd
+        text: "Publications"
+      - href: projects.qmd
+        text: "Projects"
+      - href: cv.qmd
+        text: "CV"
+      - href: data.qmd
+        text: "Data and software"
+    right:
+      - text: "Svenska"
+        href: "https://richardohrvall.rbind.io/"
+  page-footer:
+    left: "© Richard Öhrvall"

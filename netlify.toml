@@ -1,0 +1,4 @@
+# Sidan ligger på GitHub Pages. Netlify ska inte bygga något härifrån:
+# "exit 0" betyder avbryt, så att det som redan ligger på Netlify får vara kvar.
+[build]
+  ignore = "exit 0"

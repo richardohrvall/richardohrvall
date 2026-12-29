@@ -1,0 +1,34 @@
+---
+title: "Publikationer"
+andra-spraket: en/publications.html
+toc: true
+toc-title: "På sidan"
+---
+
+## Artiklar med refereegranskning
+
+{{< publikationer typ=artikel >}}
+
+## Artiklar granskade av redaktionsråd
+
+{{< publikationer typ=redaktion >}}
+
+## Böcker
+
+{{< publikationer typ=bok >}}
+
+## Bokkapitel
+
+{{< publikationer typ=kapitel >}}
+
+## Rapporter
+
+{{< publikationer typ=rapport >}}
+
+## Working papers
+
+{{< publikationer typ=wp >}}
+
+## Populärvetenskapligt
+
+{{< publikationer typ=popular >}}

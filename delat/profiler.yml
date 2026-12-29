@@ -1,0 +1,11 @@
+# Ikonlänkarna på startsidan. ikon = filnamn i delat/ikoner/ (utan .svg).
+# Ta bort eller lägg till rader fritt.
+profiler:
+  - {ikon: "mejl", namn: {sv: "Mejl", en: "Email"}, url: "mailto:richard.ohrvall@liu.se"}
+  - {ikon: "building", namn: {sv: "Linköpings universitet", en: "Linköping University"}, url: {sv: "https://liu.se/medarbetare/ricoh86", en: "https://liu.se/en/employee/ricoh86"}}
+  - {ikon: "googlescholar", namn: "Google Scholar", url: "https://scholar.google.se/citations?user=YTvOsKIAAAAJ"}
+  - {ikon: "orcid", namn: "ORCID", url: "https://orcid.org/0000-0002-0806-5664"}
+  - {ikon: "github", namn: "GitHub", url: "https://github.com/richardohrvall"}
+  - {ikon: "linkedin", namn: "LinkedIn", url: "https://www.linkedin.com/in/richard-öhrvall-0a44983/"}
+  - {ikon: "researchgate", namn: "ResearchGate", url: "https://www.researchgate.net/profile/Richard_Oehrvall"}
+  # - {ikon: "substack", namn: "Substack", url: "https://DITTNAMN.substack.com"}

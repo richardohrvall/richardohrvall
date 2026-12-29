@@ -1,0 +1,78 @@
+# CV-uppgifter på båda språken. Överst = nyast. text: är valfri.
+anstallningar:
+  - period: "2025–"
+    vad: {sv: "Universitetslektor", en: "Associate Professor"}
+    var: {sv: "Centrum för kommunstrategiska studier, Linköpings universitet", en: "Centre for Local Government Studies, Linköping University"}
+  - period: "2021–2025"
+    vad: {sv: "Biträdande universitetslektor", en: "Assistant Professor"}
+    var: {sv: "Centrum för kommunstrategiska studier, Linköpings universitet", en: "Centre for Local Government Studies, Linköping University"}
+  - period: "2019–2021"
+    vad: {sv: "Postdoktor", en: "Postdoc"}
+    var: {sv: "Centrum för kommunstrategiska studier, Linköpings universitet", en: "Centre for Local Government Studies, Linköping University"}
+  - period: "2016–2018"
+    vad: {sv: "Forskare", en: "Researcher"}
+    var: {sv: "Institutet för Näringslivsforskning (IFN)", en: "Research Institute of Industrial Economics (IFN)"}
+  - period: "2013–2018"
+    vad: {sv: "Doktorand i statsvetenskap", en: "PhD student in political science"}
+    var: {sv: "Linköpings universitet", en: "Linköping University"}
+  - period: "2013–2014"
+    vad: {sv: "Projektanställd på halvtid", en: "Researcher, part-time"}
+    var: {sv: "Institutet för Näringslivsforskning (IFN)", en: "Research Institute of Industrial Economics (IFN)"}
+    text: {sv: "Forskningsprogrammet ”Från välfärdsstat till välfärdssamhälle”.", en: "The research programme “From Welfare State to Welfare Society”."}
+  - period: "2013–2014"
+    vad: {sv: "Projektanställd på halvtid, fyra månader", en: "Researcher, part-time for four months"}
+    var: {sv: "Linköpings universitet", en: "Linköping University"}
+    text: {sv: "Forskningsprojektet ”Styrning av, insyn i och kontroll över kommunala bolag”.", en: "Research project on municipal corporations."}
+  - period: "2010–2012"
+    vad: {sv: "Projektanställd på halvtid", en: "Researcher, part-time"}
+    var: {sv: "Linnéuniversitetet", en: "Linnaeus University"}
+    text: {sv: "Forskningsprojektet ”Tillit och korruption i lokalpolitiken”.", en: "Research project on trust and corruption in local politics."}
+  - period: "2009"
+    vad: {sv: "Projektanställd på halvtid, fyra månader", en: "Researcher, part-time for four months"}
+    var: {sv: "Centrum för kommunstrategiska studier, Linköpings universitet", en: "Centre for Local Government Studies, Linköping University"}
+    text: {sv: "Forskningsprojektet ”Politikens villkor”.", en: "Research project on local politicians."}
+  - period: "2006–2007"
+    vad: {sv: "Expert på hushållsundersökningar", en: "Expert on household surveys"}
+    var: {sv: "National Institute of Statistics, Kambodja (SCB/Sida)", en: "National Institute of Statistics, Cambodia (Statistics Sweden/Sida)"}
+  - period: "2001–2021"
+    vad: {sv: "Ansvarig för undersökningar inom demokratiområdet", en: "Senior advisor"}
+    var: {sv: "Statistiska centralbyrån (SCB)", en: "Statistics Sweden"}
+    text:
+      sv: "Valundersökningar, valdeltagandeundersökningar, undersökningar av folkvalda och förtroendevalda samt opinionsundersökningar. Arbetet omfattade bland annat undersökningsdesign, frågekonstruktion, urval, estimation, analys och rapportskrivande. Redaktör för tidskriften *Välfärd* 2005–2006. Tjänstledig 2006–2007, 2016–2018 och 2019–2021."
+      en: "Responsible for the Swedish National Election Studies, the Electoral Participation Survey, the Study of Nominated and Elected Candidates, and the Survey of Elected Representatives in Municipalities and County Councils. Editor of the journal *Välfärd* 2005–2006. On leave 2006–2007, 2016–2018 and 2019–2021."
+  - period: "2000–2001"
+    vad: {sv: "Forskningsassistent", en: "Research assistant"}
+    var: {sv: "Statsvetenskapliga institutionen, Uppsala universitet", en: "Department of Government, Uppsala University"}
+    text: {sv: "Projekten ”Demokratins mekanismer”, ”EU:s återverkningar på nordisk demokrati” och ”Coalition Formation in Swedish Local Government”.", en: "The projects “Mechanisms of Democracy”, “Effects of EU on Nordic Democracies” and “Coalition Formation in Swedish Local Government”."}
+
+utbildning:
+  - period: "2018"
+    vad: {sv: "Filosofie doktor i statsvetenskap", en: "PhD in political science"}
+    var: {sv: "Linköpings universitet", en: "Linköping University"}
+  - period: "2017"
+    vad: {sv: "Filosofie kandidat i statistik", en: "BSc in Statistics"}
+    var: {sv: "Stockholms universitet", en: "Stockholm University"}
+  - period: "2002"
+    vad: {sv: "Filosofie magister i statsvetenskap", en: "MA in political science"}
+    var: {sv: "Uppsala universitet", en: "Uppsala University"}
+
+utland:
+  - period: "2007–2009"
+    vad: {sv: "Ansvarig för SCB:s projekt i Armenien och Kina", en: "Project manager for Statistics Sweden’s projects in Armenia and China"}
+  - period: "2006–2007"
+    vad: {sv: "Långtidsstationerad vid National Institute of Statistics, Kambodja", en: "Long-term advisor at the National Institute of Statistics, Cambodia"}
+  - period: "2003–2008"
+    vad: {sv: "SCB:s representant i det internationella projektet Metagora", en: "Statistics Sweden’s representative in the international project Metagora"}
+    text: {sv: "Indikatorer för mätning av demokrati, mänskliga rättigheter och samhällsstyrning.", en: "Indicators to measure democracy, human rights and governance, under the OECD."}
+  - period: "2002–2014"   # Engelska CV:t säger 2002–2015. Kontrollera.
+    vad: {sv: "Kortare konsultuppdrag för SCB och Sida", en: "Consultancy missions for Statistics Sweden and Sida"}
+    text: {sv: "Albanien, Armenien, Belgien, Bosnien och Hercegovina, Burundi, Frankrike, Kina, Laos, Mexiko och Serbien.", en: "Albania, Armenia, Belgium, Bosnia and Herzegovina, Burundi, China, France, Laos, Mexico and Serbia."}
+
+utmarkelser:
+  - period: "2012"
+    vad: {sv: "Pris för bästa artikel i Statsvetenskaplig tidskrift", en: "Best article award, Statsvetenskaplig tidskrift"}
+    text: {sv: "”Den motvilligt engagerade altruisten”, med Gissur Ó. Erlingsson och Mikael Persson.", en: "“Den motvilligt engagerade altruisten”, with Gissur Ó. Erlingsson and Mikael Persson."}
+  - period: "2001"
+    vad: {sv: "Uppsala kommuns uppsatsstipendium", en: "Uppsala Municipality thesis scholarship"}
+  - period: "1999"
+    vad: {sv: "Stipendium för studier i Kina, Uppsala universitet", en: "Scholarship for studies in China, Uppsala University"}

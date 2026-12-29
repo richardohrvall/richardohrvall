@@ -1,0 +1,6 @@
+---
+title: "Projects"
+andra-spraket: ../projekt.html
+---
+
+{{< projekt status=pagaende >}}

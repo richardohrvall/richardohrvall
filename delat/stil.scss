@@ -1,0 +1,103 @@
+/*-- scss:defaults --*/
+// Petrol: en färg som inte hör till något av riksdagspartierna.
+$petrol: #0b4f5c;
+$ton: #edf4f4;
+$linje: #cddddd;
+$dov: #48636a;
+$body-color: #14252a;
+$body-bg: #ffffff;
+$link-color: $petrol;
+$primary: $petrol;
+$navbar-bg: #ffffff;
+$navbar-fg: #14252a;
+$navbar-hl: $petrol;
+$font-family-sans-serif: "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif;
+$headings-font-weight: 600;
+$font-size-root: 18px;
+$grid-body-width: 860px;
+
+/*-- scss:rules --*/
+$grans: 1120px;
+body { line-height: 1.55; }
+a { text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:focus-visible, button:focus-visible { outline: 3px solid #e0a83a; outline-offset: 3px; }
+
+// Menyn. Följer inte med vid rullning, så att den aldrig täcker innehåll.
+#quarto-header.fixed-top { position: static; }
+body.nav-fixed { padding-top: 0 !important; }
+.navbar { font-size: 1rem; padding: .6rem 0; }
+.navbar > .container-fluid { max-width: $grans; padding: 0 1.5rem; }
+.navbar-title { font-weight: 700; }
+.navbar .nav-link { min-height: 44px; display: flex; align-items: center; }
+.navbar .nav-link.active { font-weight: 600; }
+
+.quarto-title .title { font-size: 2.9rem; letter-spacing: -.03em; margin-top: 1rem; }
+h2, .h2 { border: 0; font-size: 1.7rem; letter-spacing: -.02em; margin-top: 2.8rem; padding: 0; }
+
+// Startsidan
+#quarto-content > .intro { padding: 2.5rem 0 0; }
+.inre { max-width: $grans; margin: auto; padding: 0 1.5rem; }
+.intro > .inre { display: grid; grid-template-columns: minmax(0,1fr) 315px; gap: 3.5rem; align-items: end; }
+.intro section, .intro .inre > * { margin: 0; padding: 0; min-width: 0; }
+.intro h1 { font-size: clamp(2.9rem, 7.4vw, 5.4rem); line-height: .98; letter-spacing: -.045em; font-weight: 600; color: $petrol; margin: 0 0 1.5rem; }
+.intro p { font-size: 1.2rem; line-height: 1.5; max-width: 34em; margin-bottom: .9rem; }
+.portratt { line-height: 0; }
+.portratt img { display: block; width: 100%; height: auto; max-height: 440px; object-fit: cover; object-position: top; }
+
+.profiler { list-style: none; display: flex; flex-wrap: wrap; gap: .55rem; margin: 1.6rem 0 2.8rem; padding: 0; }
+.profiler a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; padding: 0 1rem; border-radius: 99px;
+  background: $ton; color: $petrol; font-weight: 500; font-size: .95rem; text-decoration: none; transition: background .15s, color .15s; }
+.profiler a:hover { background: $petrol; color: #fff; }
+.profiler svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+
+#quarto-content > .falt { padding: 3.5rem 0 4rem; }
+.falt h2 { margin-top: 0 !important; font-size: 2.1rem; letter-spacing: -.03em; }
+#quarto-content > .ton { background: $ton; }
+#quarto-content > .petrol { background: $petrol; color: #fff; }
+.petrol a { color: #fff; }
+.petrol p { font-size: 1.1rem; }
+.petrol p:last-child { margin-bottom: 0; }
+
+// Poster: år i vänsterspalt
+.post { display: grid; grid-template-columns: 7.5rem minmax(0,1fr); gap: 0 1.5rem; padding: 1.25rem 0; border-top: 1px solid $linje; }
+.post .nar { font-weight: 500; color: $dov; }
+.post p { margin: 0 0 .15rem; }
+.titel { font-weight: 600; font-size: 1.15rem; line-height: 1.3; letter-spacing: -.01em; }
+.titel a { font-weight: 600; text-decoration: none; }
+.titel a:hover { text-decoration: underline; }
+.kalla p { color: $dov; }
+.lankar { margin-top: .6rem; display: flex; flex-wrap: wrap; gap: .4rem; }
+.lankar a { font-weight: 500; font-size: .88rem; line-height: 1; background: $ton; color: $petrol; padding: .55rem .8rem; border-radius: 99px; text-decoration: none; }
+.ton .lankar a { background: #fff; }
+.lankar a:hover, .ton .lankar a:hover { background: $petrol; color: #fff; }
+
+// Projekten på startsidan visas bredvid varandra
+.rutnat > .inre { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.5rem 2.5rem; }
+.rutnat > .inre > h2, .rutnat > .inre > p { grid-column: 1 / -1; margin-bottom: 0; }
+.rutnat .post { display: block; border-top: 2px solid $petrol; padding: 1rem 0 0; }
+.rutnat .post .nar { margin-bottom: .4rem; }
+.rutnat .post .vad p { margin-bottom: .5rem; }
+
+.knapp { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.4rem; border-radius: 99px; background: $petrol; color: #fff; font-weight: 600; text-decoration: none; margin-top: .8rem; }
+.knapp:hover { background: #14252a; color: #fff; }
+.knapp.tom { background: transparent; color: $petrol; box-shadow: inset 0 0 0 2px $petrol; }
+.knapp.tom:hover { background: $petrol; color: #fff; }
+.utkast { background: #fff1cc; color: #3a2c00; padding: 0 .25em; }
+.nav-footer { border-top: 1px solid $linje; color: $dov; }
+
+@media (max-width: 991px) { .rutnat > .inre { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 800px) {
+  .intro > .inre { grid-template-columns: minmax(0,1fr); gap: 0; }
+  .portratt { width: 240px; }
+  .profiler { margin-bottom: 1.8rem; }
+  .post { grid-template-columns: minmax(0,1fr); }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+// Logotyp bredvid text, för R-paketet
+.paket { display: grid; grid-template-columns: 200px minmax(0,1fr); gap: 2.5rem; align-items: center; }
+.paket img { width: 100%; height: auto; }
+.paket h2 { margin-top: 0; }
+.falt .paket p { font-size: 1.15rem; max-width: 36em; }
+h3, .h3 { font-size: 1.3rem; margin-top: 2.2rem; }
+@media (max-width: 700px) { .paket { grid-template-columns: minmax(0,1fr); gap: 1.4rem; } .paket img { width: 140px; } }

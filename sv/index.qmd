@@ -1,0 +1,76 @@
+---
+pagetitle: "Richard Öhrvall"
+andra-spraket: en/index.html
+page-layout: custom
+---
+
+::: {.intro}
+::: {.inre}
+::: {}
+# Richard Öhrvall {.unnumbered}
+
+Jag är universitetslektor vid [Centrum för kommunstrategiska studier](https://liu.se/medarbetare/ricoh86), Linköpings universitet, och doktor i statsvetenskap. Jag forskar om valdeltagande, politiskt beteende, social tillit, korruption och lokal demokrati, och på senare tid även om politisk polarisering mellan stad och land.
+
+Jag undervisar främst i kvantitativa metoder och arbetar mest i R och Stata.
+
+{{< profiler >}}
+:::
+
+::: {.portratt}
+```{=html}
+<img src="bilder/portratt.png" alt="Porträtt av Richard Öhrvall" width="315" height="244">
+```
+:::
+:::
+:::
+
+:::: {.falt .ton}
+::: {.inre}
+## Utvalda publikationer
+
+Ett urval av de senaste årens artiklar och böcker.
+
+{{< publikationer utvald=true >}}
+
+[Se alla {{< antal >}} publikationer](publikationer.qmd){.knapp}
+:::
+::::
+
+:::: {.falt .rutnat}
+::: {.inre}
+## Pågående projekt
+
+{{< projekt status=pagaende >}}
+
+[Alla projekt](projekt.qmd){.knapp .tom}
+:::
+::::
+
+:::: {.falt .ton}
+::: {.inre .paket}
+```{=html}
+<img src="bilder/swelections.png" alt="swelections logotyp" width="480" height="540">
+```
+
+::: {}
+## Data och program
+
+swelections är ett R-paket som samlar och harmoniserar svenska valdata från Valmyndigheten och SCB.
+
+[Mer om swelections](data.qmd){.knapp}
+:::
+:::
+::::
+
+:::: {.falt .petrol}
+::: {.inre}
+## Kontakt
+
+Centrum för kommunstrategiska studier (CKS)\
+Institutionen för kultur och samhälle (IKOS)\
+Linköpings universitet, Campus Norrköping
+
+[richard.ohrvall@liu.se](mailto:richard.ohrvall@liu.se)\
+[Profil vid Linköpings universitet](https://liu.se/medarbetare/ricoh86)
+:::
+::::

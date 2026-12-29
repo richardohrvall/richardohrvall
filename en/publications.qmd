@@ -1,0 +1,34 @@
+---
+title: "Publications"
+andra-spraket: ../publikationer.html
+toc: true
+toc-title: "On this page"
+---
+
+## Peer-reviewed articles
+
+{{< publikationer typ=artikel >}}
+
+## Articles reviewed by editorial board
+
+{{< publikationer typ=redaktion >}}
+
+## Books
+
+{{< publikationer typ=bok >}}
+
+## Book chapters
+
+{{< publikationer typ=kapitel >}}
+
+## Reports
+
+{{< publikationer typ=rapport >}}
+
+## Working papers
+
+{{< publikationer typ=wp >}}
+
+## Popular science
+
+{{< publikationer typ=popular >}}
