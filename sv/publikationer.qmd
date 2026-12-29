@@ -32,3 +32,20 @@ toc-title: "På sidan"
 ## Populärvetenskapligt
 
 {{< publikationer typ=popular >}}
+
+```{=html}
+<details class="utfall">
+<summary>
+```
+
+Artiklar i SCB:s tidskrift Välfärd, 2005–2013 ({{< antal typ=valfard >}})
+
+```{=html}
+</summary>
+```
+
+{{< publikationer typ=valfard >}}
+
+```{=html}
+</details>
+```

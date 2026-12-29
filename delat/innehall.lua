@@ -156,7 +156,16 @@ local function cv(args, kw, meta)
 end
 
 -- Antal publikationer, så att siffran på startsidan alltid stämmer
-local function antal() return pandoc.Str(tostring(#load("publikationer").publikationer)) end
+-- för språket. De populärvetenskapliga texterna visas bara på svenska.
+-- {{< antal typ=valfard >}} räknar en enda typ.
+local function antal(args, kw, meta)
+  local l, typ, n = lang(meta), S(kw.typ or ""), 0
+  for _, p in ipairs(load("publikationer").publikationer) do
+    local t = S(p.typ)
+    if typ ~= "" and t == typ or typ == "" and (l == "sv" or (t ~= "popular" and t ~= "valfard")) then n = n + 1 end
+  end
+  return pandoc.Str(tostring(n))
+end
 
 -- Rad med ikonlänkar från delat/profiler.yml
 local function profiler(args, kw, meta)

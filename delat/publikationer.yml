@@ -1,7 +1,8 @@
 # Alla publikationer på ett ställe. Webbsidan (svenska och engelska) och CV:t
 # (webb och PDF) hämtar härifrån. Ordningen inom ett år följer ordningen i filen.
 #
-# typ      artikel | redaktion | bok | kapitel | rapport | wp | popular
+# typ      artikel | redaktion | bok | kapitel | rapport | wp | popular | valfard
+#          (popular och valfard visas bara på svenska; valfard = SCB:s tidskrift Välfärd, utfällbar lista)
 # med      medförfattare, som lista
 # i        tidskrift;  detaljer: volym, nummer, sidor
 # bok, red, sidor   för kapitel;  forlag: ort och förlag
@@ -559,6 +560,13 @@ publikationer:
   # ---- Populärvetenskapligt ----
 
   - typ: popular
+    ar: 2026
+    titel: "Valstatistikens långa linjer"
+    i: "Qvintensen"
+    detaljer: "nr 1, s. 30–31"
+    url: "https://statistikframjandet.se/qvintensen-artiklar/valstatistikens-langa-linjer/"
+
+  - typ: popular
     ar: 2022
     titel: "En klyfta mellan stad och land?"
     red: ["Niklas Bolin", "Kajsa Falasca", "Marie Grusell", "Lars Nord"]
@@ -583,21 +591,21 @@ publikationer:
     detaljer: "nr 11"
     pdf: "pdf/2013_2_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2013
     titel: "Kvinnorna förbi i valdeltagande"
     i: "Välfärd (SCB)"
     detaljer: "2013:1"
     pdf: "pdf/2013_2b_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2012
     titel: "Fler äldre män bland valda än bland väljare"
     i: "Välfärd (SCB)"
     detaljer: "2012:1"
     pdf: "pdf/2012_2_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2011
     titel: "Januaribarn är mer framgångsrika"
     med: ["Lotta Persson"]
@@ -605,7 +613,7 @@ publikationer:
     detaljer: "2011:3"
     pdf: "pdf/2011_2_persson_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2010
     titel: "Partiernas sympatisörer"
     med: ["Mikaela Järnbert"]
@@ -613,7 +621,7 @@ publikationer:
     detaljer: "2010:2"
     pdf: "pdf/2010_2_jarnbert_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2010
     titel: "Förtida avhopp"
     med: ["Gissur Ó. Erlingsson"]
@@ -621,7 +629,7 @@ publikationer:
     detaljer: "2010:2"
     pdf: "pdf/2010_2_erlingsson_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2009
     titel: "Få röstar i val till Europaparlamentet"
     med: ["Jessica Persson"]
@@ -629,21 +637,21 @@ publikationer:
     detaljer: "2009:2"
     pdf: "pdf/2009_2_persson_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2009
     titel: "80-talistkvinnor långt till vänster"
     i: "Välfärd (SCB)"
     detaljer: "2009:1"
     pdf: "pdf/2009_2_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2008
     titel: "Värdet av en röst"
     i: "Välfärd (SCB)"
     detaljer: "2008:3"
     pdf: "pdf/2008_2_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2008
     titel: "Tydliga könsmönster i politiken"
     med: ["Jessica Persson"]
@@ -651,7 +659,7 @@ publikationer:
     detaljer: "2008:2"
     pdf: "pdf/2008_2_persson_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2007
     titel: "Större tillgänglighet gav fler förtidsröster"
     med: ["Stefan Dahlberg", "Henrik Oscarsson"]
@@ -659,28 +667,28 @@ publikationer:
     detaljer: "2007:4"
     pdf: "pdf/2007_2_dahlberg_oscarsson_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2007
     titel: "Avhopp i politiken vanligare bland kvinnor"
     i: "Välfärd (SCB)"
     detaljer: "2007:3"
     pdf: "pdf/2007_2_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2006
     titel: "Allt färre 30- och 40-åringar i politiken"
     i: "Välfärd (SCB)"
     detaljer: "2006:2"
     pdf: "pdf/2006_2b_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2006
     titel: "Som Ljungby röstar, röstar inte Sverige"
     i: "Välfärd (SCB)"
     detaljer: "2006:1"
     pdf: "pdf/2006_2_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2005
     titel: "Den glömda generationen – den röda generationen"
     med: ["Staffan Sollander"]
@@ -688,7 +696,7 @@ publikationer:
     detaljer: "2005:4"
     pdf: "pdf/2005_2_sollander_ohrvall.pdf"
 
-  - typ: popular
+  - typ: valfard
     ar: 2005
     titel: "Svenskt valdeltagande bland de lägsta i EU"
     i: "Välfärd (SCB)"

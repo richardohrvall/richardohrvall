@@ -75,7 +75,3 @@ I have presented papers at conferences organised by EGPA, ECPR, PSA, MPSA and AA
 ### Working papers
 
 {{< publikationer typ=wp >}}
-
-### Popular science
-
-{{< publikationer typ=popular >}}

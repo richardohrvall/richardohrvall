@@ -83,3 +83,5 @@ Under 2014 skrev jag bloggen 312 om val och statistik hos Svenska Dagbladet. Val
 ### Populärvetenskapligt
 
 {{< publikationer typ=popular >}}
+
+{{< publikationer typ=valfard >}}

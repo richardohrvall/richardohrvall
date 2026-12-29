@@ -31,4 +31,4 @@ toc-title: "On this page"
 
 ## Popular science
 
-{{< publikationer typ=popular >}}
+My popular science articles are in Swedish and are listed on the [Swedish page](../publikationer.html#populärvetenskapligt).
