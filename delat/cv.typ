@@ -3,14 +3,16 @@
 #let dov = rgb("#47656b")
 #let grotesk = "Familjen Grotesk"
 
-// Månaden följer det datum då sidan byggs.
+// Månaden då CV:t senast ändrades. sprak.lua läser den från Git och sätter
+// cvdatum; annars används dagens datum.
+#let cvdatum = state("cvdatum", datetime.today())
 #let manad(sprak) = {
   let namn = if sprak == "sv" {
     ("januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti", "september", "oktober", "november", "december")
   } else {
     ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
   }
-  let d = datetime.today()
+  let d = cvdatum.final()
   namn.at(d.month() - 1) + " " + str(d.year())
 }
 

@@ -16,6 +16,9 @@ Quarto-webbplats på svenska (`sv/`) och engelska (`en/`) med gemensamt innehål
 | ändra ikonlänkarna, till exempel visa Substack | `delat/profiler.yml` |
 | byta profilbild | ersätt `bilder/portratt.png` (gärna minst 800 bildpunkter bred, ljus eller vit bakgrund) |
 
+Datumet i CV:t sätts automatiskt till månaden då CV:ts innehåll senast ändrades
+(`cv.yml`, `publikationer.yml` eller `cv.qmd`). Andra ändringar på sidan påverkar det inte.
+
 Lokala pdf:er ligger i `pdf/` och anges som `pdf: "pdf/filnamn.pdf"`.
 
 ## Förhandsgranska
