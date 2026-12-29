@@ -48,7 +48,7 @@ jobs:
       - uses: actions/checkout@v7
       - run: |
           curl -fsSL -o q.zip https://github.com/quarto-dev/quarto-cli/releases/download/v1.10.18/quarto-1.10.18-win.zip
-          d="$(cygpath -u "$LOCALAPPDATA")/Programs/Quarto"; mkdir -p "$d"; unzip -q q.zip -d "$d"; rm q.zip
+          d="$(cygpath -u "$LOCALAPPDATA")/Programs/Quarto"; mkdir -p "$d"; /c/Windows/System32/tar.exe -xf q.zip -C "$(cygpath -w "$d")"; rm q.zip
       - run: bash bygg.sh
       - run: |
           git status --short
