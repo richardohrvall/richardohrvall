@@ -9,6 +9,7 @@
 # i        tidskrift;  detaljer: volym, nummer, sidor
 # bok, red, sidor   för kapitel;  forlag: ort och förlag
 # doi / url   publicerad version       wp    working paper
+# forlagssida   länk till bokens sida hos förlaget, i stället för doi / url
 #          typ wp är bara för opublicerade working papers
 # pdf      fil i mappen pdf/ eller extern länk
 # diva     numret i LiU:s publikationsdatabas (diva-NNNNNN). Visas som "Mer information", bara när andra länkar saknas
@@ -253,7 +254,7 @@ publikationer:
     utvald: true
     forfattare: ["Gissur Ó. Erlingsson", "David Karlsson", "Richard Öhrvall", "Jessika Wide"]
     forlag: "Cham: Palgrave Macmillan"
-    doi: "10.1007/978-3-031-99633-7"
+    forlagssida: "https://doi.org/10.1007/978-3-031-99633-7"
     utmarkelse:
       sv: "Statsvetenskapliga förbundets pris för bästa bok om svensk politik 2026 (delat)"
       en: "Swedish Political Science Association’s prize for best book on Swedish politics, 2026 (shared)"
@@ -265,6 +266,7 @@ publikationer:
     utvald: true
     forfattare: ["Gissur Ó. Erlingsson", "Johan Wänström", "Richard Öhrvall"]
     forlag: {sv: "Tredje, omarbetade upplagan. Lund: Studentlitteratur", en: "Third, revised edition. Lund: Studentlitteratur"}
+    forlagssida: "https://www.studentlitteratur.se/kurslitteratur/humaniora-och-samhallsvetenskap/statsvetenskap/politik-och-forvaltning-i-svenska-kommuner-32986-03/"
     diva: 211506
 
   - typ: bok
@@ -273,6 +275,9 @@ publikationer:
     forfattare: ["Gissur Ó. Erlingsson", "David Karlsson", "Jessika Wide", "Richard Öhrvall"]
     forlag: {sv: "Demokratirådets rapport 2022. Stockholm: SNS Förlag", en: "SNS Democracy Council Report 2022. Stockholm: SNS Förlag"}
     pdf: "https://www.ifn.se/media/sellvgxn/2022-erlingsson-karlsson-wide-öhrvall-den-lokala-demokratins-vägval.pdf"
+    forlagssida:
+      sv: "https://www.sns.se/publikationer/demokratiradets-rapport-2022-den-lokala-demokratins-vagval"
+      en: "https://www.sns.se/en/publications/sns-democracy-council-report-2022-local-democracy-at-a-crossroads"
     diva: 184632
 
   - typ: bok
@@ -288,7 +293,7 @@ publikationer:
     titel: "A Clean House? Studies of Corruption in Sweden"
     forfattare: ["Andreas Bergh", "Gissur Ó. Erlingsson", "Richard Öhrvall", "Mats Sjölin"]
     forlag: "Lund: Nordic Academic Press"
-    url: "https://www.nordicacademicpress.com/bok/a-clean-house/"
+    forlagssida: "https://nordicacademicpress.se/product/a-clean-house/"
     diva: 130630
 
 

@@ -4,9 +4,9 @@
 local S = pandoc.utils.stringify
 local base = quarto.project.directory .. "/../delat/"
 local label = {
-  sv = {och=" och ", red="(red.)", red1="(red.)", i="I ", s="s. ", diva="Mer information", pub="Publicerad version", fri="Fritt tillgänglig", wp="Working paper", pdf="PDF", data="Data", kod="Programkod",
+  sv = {och=" och ", red="(red.)", red1="(red.)", i="I ", s="s. ", diva="Mer information", pub="Publicerad version", bok="Förlagets sida", fri="Fritt tillgänglig", wp="Working paper", pdf="PDF", data="Data", kod="Programkod",
         med="Med", fin="Finansiering", url="Projektsida", tom="Inga poster ännu."},
-  en = {och=" and ", red="(eds.)", red1="(ed.)", i="In ", s="pp. ", diva="Details", pub="Published version", fri="Open access", wp="Working paper", pdf="PDF", data="Data", kod="Code",
+  en = {och=" and ", red="(eds.)", red1="(ed.)", i="In ", s="pp. ", diva="Details", pub="Published version", bok="Publisher’s page", fri="Open access", wp="Working paper", pdf="PDF", data="Data", kod="Code",
         med="With", fin="Funding", url="Project page", tom="No entries yet."}
 }
 
@@ -109,7 +109,8 @@ local function publikationer(args, kw, meta)
   local out = pandoc.Blocks{}
   for _, h in ipairs(hits) do
     local p = h.p
-    local url = p.url and S(p.url) or (p.doi and "https://doi.org/" .. S(p.doi))
+    local forl = p.forlagssida and S(inl(p.forlagssida, l))
+    local url = forl or p.url and S(p.url) or (p.doi and "https://doi.org/" .. S(p.doi))
     local wp, pdf = adress(p.wp, l, meta), adress(p.pdf, l, meta)
     local diva = p.diva and "https://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-" .. S(p.diva)
     local mal2 = url or pdf or wp
@@ -136,7 +137,7 @@ local function publikationer(args, kw, meta)
     if p.utmarkelse and not quarto.doc.is_format("typst") then
       body:insert(pandoc.Div({pandoc.Para(inl(p.utmarkelse, l))}, pandoc.Attr("", {"utmarkelse"})))
     end
-    local lk = not quarto.doc.is_format("typst") and links{{L.pub, url}, {url and L.fri or L.pdf, pdf}, {L.wp, wp}, {L.data, p.data}, {L.kod, p.kod}, {L.diva, not mal2 and diva or nil}}
+    local lk = not quarto.doc.is_format("typst") and links{{forl and L.bok or L.pub, url}, {url and L.fri or L.pdf, pdf}, {L.wp, wp}, {L.data, p.data}, {L.kod, p.kod}, {L.diva, not mal2 and diva or nil}}
     if lk then body:insert(lk) end
     out:extend(row(inl(p.ar, l), body))
   end
