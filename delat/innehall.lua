@@ -69,7 +69,7 @@ local function namn(v, L)
   return n > 0 and ut or nil
 end
 
--- Författare. Fältet forfattare har alla i rätt ordning; saknas det är Richard ensam och raden utelämnas.
+-- Författare. Fältet forfattare har alla i rätt ordning; saknas det är Richard ensam.
 local JAG = "Richard Öhrvall"
 local function medforfattare(v, L)
   local ut = pandoc.List{}
@@ -77,6 +77,7 @@ local function medforfattare(v, L)
   return namn(ut, L)
 end
 local function allaforfattare(v, L)
+  v = v or {JAG}
   local ut = pandoc.Inlines{}
   for i, x in ipairs(v) do
     if i > 1 then ut:insert(pandoc.Str(i == #v and L.och or ", ")) end
@@ -130,7 +131,7 @@ local function publikationer(args, kw, meta)
     if p.forlag then lagg(inl(p.forlag, l)) end
     if p.sidor then lagg(", ", L.s, S(p.sidor)) end
     lagg(".")
-    if quarto.doc.is_format("typst") then if p.forfattare then body:insert(pandoc.Para(allaforfattare(p.forfattare, L))) end
+    if quarto.doc.is_format("typst") then body:insert(pandoc.Para(allaforfattare(p.forfattare, L)))
     elseif med then body:insert(pandoc.Para(L.med .. " " .. med)) end
     body:insert(pandoc.Div({pandoc.Para(rad)}, pandoc.Attr("", {"kalla"})))
     if p.utmarkelse and not quarto.doc.is_format("typst") then
