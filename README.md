@@ -14,7 +14,7 @@ Quarto-webbplats på svenska (`sv/`) och engelska (`en/`) med gemensamt innehål
 | byta färg eller typsnitt | `delat/stil.scss` (webben) och `delat/cv.typ` (pdf) |
 | ändra sidan om data och R-paket | `sv/data.qmd` och `en/data.qmd` |
 | ändra ikonlänkarna, till exempel visa Substack | `delat/profiler.yml` |
-| byta profilbild | ersätt `bilder/portratt.png` (gärna minst 800 bildpunkter bred, ljus eller vit bakgrund) |
+| byta profilbild | ersätt `bilder/portratt.png` (stående, 4:5, gärna minst 800 × 1000 bildpunkter; andra format beskärs. Bakgrunden får finnas kvar) |
 
 Datumet i CV:t sätts automatiskt till månaden då CV:ts innehåll senast ändrades
 (`cv.yml`, `publikationer.yml` eller `cv.qmd`). Andra ändringar på sidan påverkar det inte.
