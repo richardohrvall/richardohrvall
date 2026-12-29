@@ -28,7 +28,7 @@ Jag undervisar främst i kvantitativa metoder och arbetar mest i R och Stata.
 ::: {.inre}
 ## Utvalda publikationer
 
-Ett urval av de senaste årens artiklar och böcker.
+Ett urval av böcker och artiklar.
 
 {{< publikationer utvald=true >}}
 

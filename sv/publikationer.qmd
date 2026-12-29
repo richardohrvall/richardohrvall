@@ -25,7 +25,9 @@ toc-title: "På sidan"
 
 {{< publikationer typ=rapport >}}
 
-## Working papers
+## Opublicerade working papers
+
+Tidiga versioner av publicerade texter finns som länk vid respektive publikation.
 
 {{< publikationer typ=wp >}}
 

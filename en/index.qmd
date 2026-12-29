@@ -28,7 +28,7 @@ I mainly teach quantitative methods and work mostly in R and Stata.
 ::: {.inre}
 ## Selected publications
 
-A selection of articles and books from recent years.
+A selection of books and articles.
 
 {{< publikationer utvald=true >}}
 

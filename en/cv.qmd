@@ -72,6 +72,6 @@ I have presented papers at conferences organised by EGPA, ECPR, PSA, MPSA and AA
 
 {{< publikationer typ=rapport >}}
 
-### Working papers
+### Unpublished working papers
 
 {{< publikationer typ=wp >}}

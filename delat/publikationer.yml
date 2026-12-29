@@ -6,7 +6,8 @@
 # med      medförfattare, som lista
 # i        tidskrift;  detaljer: volym, nummer, sidor
 # bok, red, sidor   för kapitel;  forlag: ort och förlag
-# doi / url   publicerad version       wp    working paper
+# doi / url   publicerad version       wp    working paper (tidig version)
+#          typ wp är bara för opublicerade working papers
 # pdf      fil i mappen pdf/ eller extern länk
 # diva     numret i LiU:s publikationsdatabas (diva-NNNNNN). Visas som "Mer information", bara när andra länkar saknas
 # data, kod   länkar till replikationsmaterial
@@ -26,7 +27,6 @@ publikationer:
     detaljer: "35(1): 115–144"
     doi: "10.1080/17457289.2023.2292672"
     diva: 200665
-    utvald: true
 
   - typ: artikel
     ar: 2024
@@ -37,22 +37,22 @@ publikationer:
     doi: "10.1177/00323217231216305"
     pdf: "https://www.diva-portal.org/smash/get/diva2:1824288/FULLTEXT01.pdf"
     diva: 199923
-    utvald: true
 
   - typ: artikel
     ar: 2023
     titel: "Geographical Tensions Within Municipalities? Evidence from Swedish Local Governments"
+    utvald: true
     med: ["Gissur Ó. Erlingsson", "Susanne Wallman Lundåsen"]
     i: "Rural Sociology"
     detaljer: "88(4): 1033–1068"
     doi: "10.1111/ruso.12509"
     pdf: "https://www.diva-portal.org/smash/get/diva2:1788739/FULLTEXT01.pdf"
     diva: 196998
-    utvald: true
 
   - typ: artikel
     ar: 2022
     titel: "Birth Order and Voter Turnout"
+    utvald: true
     med: ["Bernt Bratsberg", "Christopher T. Dawes", "Andreas Kotsadam", "Karl-Oskar Lindgren", "Sven Oskarsson", "Oddbjørn Raaum"]
     i: "British Journal of Political Science"
     detaljer: "52(1): 475–482"
@@ -94,6 +94,7 @@ publikationer:
   - typ: artikel
     ar: 2017
     titel: "More politicians, more corruption: evidence from Swedish municipalities"
+    utvald: true
     med: ["Andreas Bergh", "Günther Fink"]
     i: "Public Choice"
     detaljer: "172(3–4): 483–500"
@@ -117,6 +118,7 @@ publikationer:
     i: "Government and Opposition"
     detaljer: "51(4): 553–579"
     doi: "10.1017/gov.2014.46"
+    wp: "https://www.gu.se/sites/default/files/2020-05/2013_16_Erlingsson_Linde_%C3%96hrvall.pdf"
     diva: 117692
 
   - typ: artikel
@@ -135,6 +137,7 @@ publikationer:
     i: "International Journal of Public Administration"
     detaljer: "37(2): 106–119"
     doi: "10.1080/01900692.2013.836667"
+    wp: "https://www.gu.se/sites/default/files/2020-05/2012_19_Erlingsson_Linde_Ohrvall.pdf"
     diva: 103198
 
   - typ: artikel
@@ -245,19 +248,19 @@ publikationer:
   - typ: bok
     ar: 2025
     titel: "Swedish Local Democracy at the Crossroads: Understanding the Past to Reform the Future"
+    utvald: true
     med: ["Gissur Ó. Erlingsson", "David Karlsson", "Jessika Wide"]
     forlag: "Cham: Palgrave Macmillan"
     doi: "10.1007/978-3-031-99633-7"
     diva: 218676
-    utvald: true
 
   - typ: bok
     ar: 2025
     titel: "Politik och förvaltning i svenska kommuner"
+    utvald: true
     med: ["Gissur Ó. Erlingsson", "Johan Wänström"]
     forlag: {sv: "Tredje, omarbetade upplagan. Lund: Studentlitteratur", en: "Third, revised edition. Lund: Studentlitteratur"}
     diva: 211506
-    utvald: true
 
   - typ: bok
     ar: 2022
@@ -548,6 +551,14 @@ publikationer:
 
 
   # ---- Working papers ----
+
+  - typ: wp
+    ar: 2023
+    titel: "Nonresponse Bias in Trust Surveys"
+    med: ["Andreas Bergh", "Christian Bjørnskov"]
+    i: "IFN Working Paper"
+    detaljer: {sv: "nr 1455", en: "no. 1455"}
+    wp: "https://www.ifn.se/en/publications/working-papers/2023/1455/"
 
   - typ: wp
     ar: 2018

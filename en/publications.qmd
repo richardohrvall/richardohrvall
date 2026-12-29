@@ -25,7 +25,9 @@ toc-title: "On this page"
 
 {{< publikationer typ=rapport >}}
 
-## Working papers
+## Unpublished working papers
+
+Earlier versions of published work are linked from each publication.
 
 {{< publikationer typ=wp >}}
 
