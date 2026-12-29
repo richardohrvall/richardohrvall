@@ -11,7 +11,7 @@ andra-spraket: en/data.html
 ::: {}
 ## swelections
 
-R-paketet swelections samlar och harmoniserar resultat, kandidater och mandat från svenska val. Uppgifterna kommer från Valmyndigheten och Statistiska centralbyrån. Paketet är under aktiv utveckling, så funktioner och datastruktur kan ändras.
+swelections är en samlad och harmoniserad källa till data om svenska val sedan 2002, från hela landet ner till valdistrikt. Den innehåller resultat, mandat, kandidater och personröster i ett enhetligt format, även äldre uppgifter vars originalfiler har ändrats eller försvunnit från webben. Data används enklast genom R-paketet med samma namn.
 
 ::: {.lankar}
 [Paketets webbplats](https://richardohrvall.github.io/swelections/) [Kom igång](https://richardohrvall.github.io/swelections/articles/swelections.html) [GitHub](https://github.com/richardohrvall/swelections)
@@ -25,6 +25,10 @@ R-paketet swelections samlar och harmoniserar resultat, kandidater och mandat fr
 - Resultat, mandat, kandidater, personröster, valda och ersättare. Vad som finns varierar mellan valen.
 - Nivåer från hela landet ner till valdistrikt.
 - Funktioner och kolumnnamn på både svenska och engelska.
+
+### Källor
+
+Data bygger på material från Valmyndigheten och Statistiska centralbyrån (SCB). Hur materialet har bearbetats beskrivs under [källor och metod](https://richardohrvall.github.io/swelections/articles/sources-methodology.html). swelections är under aktiv utveckling, så funktioner och datastruktur kan ändras.
 
 ### Installera och prova
 

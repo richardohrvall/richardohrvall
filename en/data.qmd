@@ -11,7 +11,7 @@ andra-spraket: ../data.html
 ::: {}
 ## swelections
 
-The R package swelections brings together and harmonises results, candidates and seats from Swedish elections. The data come from the Swedish Election Authority and Statistics Sweden. The package is under active development, so functions and data structures may change.
+swelections is a comprehensive, harmonised source of data on Swedish elections since 2002, from the national level down to voting districts. It covers results, seats, candidates and preference votes in a consistent format, including older data whose original files have changed or disappeared from the web. The data are most easily used through the R package of the same name.
 
 ::: {.lankar}
 [Package website](https://richardohrvall.github.io/swelections/) [Get started](https://richardohrvall.github.io/swelections/articles/swelections.html) [GitHub](https://github.com/richardohrvall/swelections)
@@ -25,6 +25,10 @@ The R package swelections brings together and harmonises results, candidates and
 - Results, seats, candidates, preference votes, elected members and substitutes. Availability varies between elections.
 - Geographic levels from the whole country down to voting districts.
 - Functions and column names in both English and Swedish.
+
+### Sources
+
+The data build on material from the Swedish Election Authority and Statistics Sweden (SCB). How the material has been processed is described under [sources and methodology](https://richardohrvall.github.io/swelections/articles/sources-methodology.html). swelections is under active development, so functions and data structures may change.
 
 ### Install and try it
 
