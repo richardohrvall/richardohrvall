@@ -1,15 +1,45 @@
-#let cvrad(nar, vad) = block(below: 0.85em, breakable: false, grid(
-  columns: (2.6cm, 1fr), column-gutter: 0.5cm,
-  text(fill: rgb("#47656b"), font: "Familjen Grotesk", size: 9pt, nar), { set par(spacing: 0.55em); vad }))
-#set text(font: "Familjen Grotesk", size: 10pt)
-#set par(leading: 0.6em, spacing: 0.95em)
-#show link: set text(fill: rgb("#0b4f5c"))
-#show heading: set text(font: "Hedvig Letters Serif", weight: 400, fill: rgb("#0b4f5c"))
+// Formen för CV-pdf:en. Texten kommer från sv/cv.qmd och en/cv.qmd.
+#let petrol = rgb("#0b4f5c")
+#let dov = rgb("#47656b")
+#let grotesk = "Familjen Grotesk"
+
+// Månaden följer det datum då sidan byggs.
+#let manad(sprak) = {
+  let namn = if sprak == "sv" {
+    ("januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti", "september", "oktober", "november", "december")
+  } else {
+    ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+  }
+  let d = datetime.today()
+  namn.at(d.month() - 1) + " " + str(d.year())
+}
+
+// Sidhuvud från och med sida 2
+#set page(numbering: none, header: context {
+  let sida = counter(page).get().first()
+  if sida > 1 {
+    set text(font: grotesk, size: 8.5pt, fill: dov)
+    grid(columns: (1fr, auto, 1fr), align: (left, center, right),
+      "Richard Öhrvall", "CV, " + manad(text.lang), [#sida (#counter(page).final().first())])
+    v(-0.5em)
+    line(length: 100%, stroke: 0.5pt + petrol)
+  }
+})
+
+#let cvrad(nar, vad) = block(below: 0.95em, breakable: false, grid(
+  columns: (2.3cm, 1fr), column-gutter: 0.5cm,
+  text(fill: dov, font: grotesk, size: 9pt, nar), { set par(spacing: 0.6em); vad }))
+#set text(font: "Source Serif 4", size: 10pt)
+#set par(leading: 0.62em, spacing: 0.95em)
+#show link: set text(fill: petrol)
+#show heading: set text(font: "Hedvig Letters Serif", weight: 400, fill: petrol)
 #show heading.where(level: 1): it => block(above: 1.6em, below: 0.8em, text(size: 17pt, it.body))
 #show heading.where(level: 2): it => block(above: 1.3em, below: 0.8em, text(size: 13pt, it.body))
-#let cvhuvud(namn, titel, epost, webb) = block(below: 1.6em)[
-  #text(font: "Hedvig Letters Serif", weight: 400, size: 28pt, fill: rgb("#0b4f5c"), namn)
+
+#let cvhuvud(namn, titel, epost, webb, orcid, uppdaterat) = block(below: 1.8em)[
+  #text(font: "Hedvig Letters Serif", weight: 400, size: 28pt, fill: petrol, namn)
   #v(0.2em)
   #titel \
-  #link("mailto:" + epost)[#epost] · #link("https://" + webb)[#webb]
+  #link("mailto:" + epost)[#epost] · #link("https://" + webb)[#webb] · #link("https://orcid.org/" + orcid)[ORCID #orcid] \
+  #context text(font: grotesk, size: 9pt, fill: dov)[#uppdaterat #manad(text.lang)]
 ]
