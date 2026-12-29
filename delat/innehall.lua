@@ -143,14 +143,25 @@ local function publikationer(args, kw, meta)
   return out
 end
 
+-- Första meningen, för startsidan: allt till och med första ordet som slutar med punkt.
+local function forsta(t)
+  local ut = pandoc.Inlines{}
+  for _, x in ipairs(t) do
+    ut:insert(x)
+    if x.t == "Str" and x.text:match("%.$") then break end
+  end
+  return ut
+end
+
 local function projekt(args, kw, meta)
   local l = lang(meta); local L = label[l]
   local out = pandoc.Blocks{}
   local status = S(kw.status or "")
+  local start = pandoc.path.filename(quarto.doc.input_file) == "index.qmd"
   for _, p in ipairs(load("projekt").projekt) do if status == "" or S(p.status) == status then
     local n = inl(p.namn, l)
     local body = pandoc.Blocks{pandoc.Para{pandoc.Span(p.url and {pandoc.Link(n, S(p.url))} or n, pandoc.Attr("", {"titel"}))}}
-    if p.text then body:insert(pandoc.Para(inl(p.text, l))) end
+    if p.text then local t = inl(p.text, l); body:insert(pandoc.Para(start and forsta(t) or t)) end
     for _, x in ipairs{{L.med, namn(p.med, L)}, {L.fin, p.finansiar}} do
       if x[2] then local r = pandoc.Inlines{pandoc.Str(x[1] .. ":"), pandoc.Space()}; add(r, inl(x[2], l)); body:insert(pandoc.Para(r)) end
     end

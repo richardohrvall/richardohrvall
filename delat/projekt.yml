@@ -1,11 +1,12 @@
 # Projekt. status: pagaende | avslutat. url: länk till projektets egen sida. Texter på båda språken.
+# Startsidan visar bara den första meningen i text, projektsidan hela.
 projekt:
   - status: pagaende
     namn: {sv: "Ett polariserat samhälle? Hur nationell och lokal urbanisering formar Sverige", en: "A Polarised Society? How National and Local Urbanisation Shape Sweden"}
     period: "2021–2027"
     text:
-      sv: "Om politiska skillnader mellan stad och land och mellan centrum och periferi: attityder, deltagande, tillit och trygghet, och hur de förändras över tid."
-      en: "On political differences between urban and rural areas and between centres and peripheries: attitudes, participation, trust and perceptions of safety, and how they change over time."
+      sv: "Projektet studerar geografisk polarisering i Sverige, både mellan stad och land och mellan centrum och periferi inom kommuner. Vi undersöker hur politiska attityder, deltagande, tillit och trygghet skiljer sig åt mellan platser, hur skillnaderna förändras och vilken roll flyttningar spelar. Vi använder två egna enkäter, från 2022 och 2026, där en del av deltagarna har svarat båda gångerna, och kompletterar dem med registerdata och annat material."
+      en: "The project studies geographical polarisation in Sweden, both between urban and rural areas and between centres and peripheries within municipalities. We examine how political attitudes, participation, trust and perceptions of safety differ between places, how these differences change over time and what role migration plays. We use two surveys of our own, from 2022 and 2026, with some respondents taking part in both, and combine them with register data and other material."
     med: ["Gissur Ó. Erlingsson", "Andreas Bergh", "Maria Brandén", "Susanne Wallman Lundåsen"]
     finansiar: {sv: "Länsförsäkringars forskningsstiftelse", en: "LF Research Foundation"}
     url: "https://sites.google.com/view/geographical-polarisation/"
@@ -14,8 +15,8 @@ projekt:
     namn: {sv: "Dolda band och dunkla intressen? Om samspelet mellan politik, lobbying och korruption i kommuner", en: "Hidden Ties and Shadow Interests? On the Interplay between Politics, Lobbying, and Corruption in Municipalities"}
     period: "2026–2028"
     text:
-      sv: "Hur vanligt är det att kommunpolitiker har nära band till företag som gör affärer med kommunen, och vilka ekonomiska effekter får det för politikerna och företagen?"
-      en: "How common is it for municipal politicians to have close ties to firms that do business with the municipality, and what are the economic effects for the politicians and the firms?"
+      sv: "Med hjälp av registerdata undersöker projektet förtroendevalda i kommunerna som samtidigt har nära band till företag som gör affärer med kommunen, till exempel konsultfirmor, fastighetsbolag och välfärdsföretag. Vi studerar hur vanliga sådana band är och vilka ekonomiska effekter de får för politikerna och företagen."
+      en: "Using register data, the project examines elected representatives in Swedish municipalities who also have close ties to firms that do business with the municipality, such as consultancies, property companies and welfare providers. We study how common such ties are and what economic effects they have for the politicians and the firms."
     med: ["Gissur Ó. Erlingsson", "Andreas Bergh", "Anna Tyllström", "Emanuel Wittberg"]
     finansiar: {sv: "Vetenskapsrådet", en: "Swedish Research Council"}
     # url: fylls i när projektet får en webbsida
@@ -24,7 +25,7 @@ projekt:
     namn: {sv: "Effekten av segregation och sociala nätverk på vaccinskepsis", en: "The effect of segregation and social networks on vaccine hesitancy"}
     period: "2022–2026"
     text:
-      sv: "Hur påverkar sociodemografiska egenskaper, sociala nätverk och social kontext människors vilja att vaccinera sig? Projektet använder svenska registerdata."
-      en: "How do sociodemographic characteristics, social networks and social context affect people’s willingness to get vaccinated? The project uses Swedish register data."
+      sv: "Projektet undersöker varför vissa avstår från att vaccinera sig. Med svenska registerdata studerar vi hur människors bakgrund, sociala nätverk och omgivning påverkar viljan att vaccinera sig, både mot covid-19 och i allmänhet."
+      en: "The project examines why some people choose not to get vaccinated. Using Swedish register data, we study how people’s background, social networks and surroundings affect their willingness to be vaccinated, both against COVID-19 and in general."
     med: ["Maria Brandén", "Emanuel Wittberg", "Peter Hedström", "Martin Arvidsson"]
     finansiar: {sv: "Vetenskapsrådet", en: "Swedish Research Council"}
