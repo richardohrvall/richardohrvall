@@ -9,7 +9,7 @@ page-layout: custom
 ::: {}
 # Richard Öhrvall {.unnumbered}
 
-I am an Associate Professor at the [Centre for Local Government Studies](https://liu.se/en/employee/ricoh86), Linköping University, and hold a PhD in political science. My research covers voter turnout, political behaviour, social trust, corruption and local democracy and, more recently, political polarization between urban and rural areas.
+I am a Senior Lecturer at the [Centre for Local Government Studies](https://liu.se/en/employee/ricoh86), Linköping University, and hold a PhD in political science. My research covers voter turnout, political behaviour, social trust, corruption and local democracy and, more recently, political polarization between urban and rural areas.
 
 I mainly teach quantitative methods and work mostly in R and Stata.
 

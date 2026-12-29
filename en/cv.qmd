@@ -22,7 +22,7 @@ format-links: false
 
 ::: {.content-visible when-format="typst"}
 ```{=typst}
-#cvhuvud("Richard Öhrvall", "Associate Professor, Centre for Local Government Studies, Linköping University", "richard.ohrvall@liu.se", "richardohrvall.rbind.io/en")
+#cvhuvud("Richard Öhrvall", "Senior Lecturer, Centre for Local Government Studies, Linköping University", "richard.ohrvall@liu.se", "richardohrvall.rbind.io/en")
 ```
 :::
 
