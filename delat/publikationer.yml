@@ -1,9 +1,11 @@
 # Alla publikationer på ett ställe. Webbsidan (svenska och engelska) och CV:t
-# (webb och PDF) hämtar härifrån. Ordningen inom ett år följer ordningen i filen.
+# (PDF) hämtar härifrån. Ordningen inom ett år följer ordningen i filen.
 #
 # typ      artikel | redaktion | bok | kapitel | rapport | wp | popular | valfard
 #          (popular och valfard visas bara på svenska; valfard = SCB:s tidskrift Välfärd, utfällbar lista)
-# med      medförfattare, som lista
+# forfattare   alla författare i rätt ordning, även Richard Öhrvall. Webbsidan visar "Med ..." utan
+#          honom, CV:t hela listan. Utelämna fältet när han är ensam författare.
+# utmarkelse   pris eller liknande, kort rad på webbsidan
 # i        tidskrift;  detaljer: volym, nummer, sidor
 # bok, red, sidor   för kapitel;  forlag: ort och förlag
 # doi / url   publicerad version       wp    working paper
@@ -22,7 +24,7 @@ publikationer:
   - typ: artikel
     ar: 2025
     titel: "Close actions speak louder than distant words? The effect of local parties on voter turnout in Swedish local elections 1994–2018"
-    med: ["Gissur Ó. Erlingsson", "Antonio F. Tavares", "Emanuel Wittberg"]
+    forfattare: ["Gissur Ó. Erlingsson", "Richard Öhrvall", "Antonio F. Tavares", "Emanuel Wittberg"]
     i: "Journal of Elections, Public Opinion & Parties"
     detaljer: "35(1): 115–144"
     doi: "10.1080/17457289.2023.2292672"
@@ -31,7 +33,7 @@ publikationer:
   - typ: artikel
     ar: 2024
     titel: "The Voter Next Door: Stigma Effects on Advance Voting for Radical Right Parties"
-    med: ["Hilma Lindskog", "Stefan Dahlberg", "Henrik Oscarsson"]
+    forfattare: ["Hilma Lindskog", "Stefan Dahlberg", "Richard Öhrvall", "Henrik Oscarsson"]
     i: "Political Studies"
     detaljer: "72(4): 1591–1608"
     doi: "10.1177/00323217231216305"
@@ -42,7 +44,7 @@ publikationer:
     ar: 2023
     titel: "Geographical Tensions Within Municipalities? Evidence from Swedish Local Governments"
     utvald: true
-    med: ["Gissur Ó. Erlingsson", "Susanne Wallman Lundåsen"]
+    forfattare: ["Gissur Ó. Erlingsson", "Richard Öhrvall", "Susanne Wallman Lundåsen"]
     i: "Rural Sociology"
     detaljer: "88(4): 1033–1068"
     doi: "10.1111/ruso.12509"
@@ -53,7 +55,7 @@ publikationer:
     ar: 2022
     titel: "Birth Order and Voter Turnout"
     utvald: true
-    med: ["Bernt Bratsberg", "Christopher T. Dawes", "Andreas Kotsadam", "Karl-Oskar Lindgren", "Sven Oskarsson", "Oddbjørn Raaum"]
+    forfattare: ["Bernt Bratsberg", "Christopher T. Dawes", "Andreas Kotsadam", "Karl-Oskar Lindgren", "Richard Öhrvall", "Sven Oskarsson", "Oddbjørn Raaum"]
     i: "British Journal of Political Science"
     detaljer: "52(1): 475–482"
     doi: "10.1017/S0007123419000826"
@@ -63,7 +65,7 @@ publikationer:
   - typ: artikel
     ar: 2021
     titel: "Big Brother Sees You, but Does He Rule You? The Relationship between Birth Order and Political Candidacy"
-    med: ["Christopher T. Dawes", "Karl-Oskar Lindgren", "Sven Oskarsson"]
+    forfattare: ["Sven Oskarsson", "Christopher T. Dawes", "Karl-Oskar Lindgren", "Richard Öhrvall"]
     i: "Journal of Politics"
     detaljer: "83(3): 1158–1162"
     doi: "10.1086/711055"
@@ -73,7 +75,7 @@ publikationer:
   - typ: artikel
     ar: 2020
     titel: "Practice makes voters? Effects of student mock elections on turnout"
-    med: ["Sven Oskarsson"]
+    forfattare: ["Richard Öhrvall", "Sven Oskarsson"]
     i: "Politics"
     detaljer: "40(3): 377–393"
     doi: "10.1177/0263395719875110"
@@ -84,7 +86,7 @@ publikationer:
   - typ: artikel
     ar: 2018
     titel: "A sticky trait: Social trust among Swedish expatriates in countries with varying institutional quality"
-    med: ["Andreas Bergh"]
+    forfattare: ["Andreas Bergh", "Richard Öhrvall"]
     i: "Journal of Comparative Economics"
     detaljer: "46(4): 1146–1157"
     doi: "10.1016/j.jce.2018.06.002"
@@ -95,7 +97,7 @@ publikationer:
     ar: 2017
     titel: "More politicians, more corruption: evidence from Swedish municipalities"
     utvald: true
-    med: ["Andreas Bergh", "Günther Fink"]
+    forfattare: ["Andreas Bergh", "Günther Fink", "Richard Öhrvall"]
     i: "Public Choice"
     detaljer: "172(3–4): 483–500"
     doi: "10.1007/s11127-017-0458-4"
@@ -105,7 +107,7 @@ publikationer:
   - typ: artikel
     ar: 2017
     titel: "Vad mandatperioden gör med fullmäktigeledamoten: Stärks politiskt självförtroende eller blir man desillusionerad?"
-    med: ["Gissur Ó. Erlingsson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Richard Öhrvall"]
     i: "Surveyjournalen"
     detaljer: "3(1): 17–34"
     doi: "10.15626/sj.20163102"
@@ -114,7 +116,7 @@ publikationer:
   - typ: artikel
     ar: 2016
     titel: "Distrust in Utopia? Public Perceptions of Corruption and Political Support in Iceland before and after the Financial Crisis of 2008"
-    med: ["Gissur Ó. Erlingsson", "Jonas Linde"]
+    forfattare: ["Gissur Ó. Erlingsson", "Jonas Linde", "Richard Öhrvall"]
     i: "Government and Opposition"
     detaljer: "51(4): 553–579"
     doi: "10.1017/gov.2014.46"
@@ -124,7 +126,7 @@ publikationer:
   - typ: artikel
     ar: 2016
     titel: "Att bolagisera kommunal verksamhet. Implikationer för granskning, ansvarsutkrävande och demokrati?"
-    med: ["Gissur Ó. Erlingsson", "Mattias Fogelgren", "Fredrik Olsson", "Anna Thomasson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Mattias Fogelgren", "Fredrik Olsson", "Anna Thomasson", "Richard Öhrvall"]
     i: "Statsvetenskaplig tidskrift"
     detaljer: "117(4): 555–585"
     url: "https://journals.lub.lu.se/st/article/view/15577"
@@ -133,7 +135,7 @@ publikationer:
   - typ: artikel
     ar: 2014
     titel: "Not so fair after all? Perceptions of procedural fairness and satisfaction with democracy in the Nordic welfare states"
-    med: ["Gissur Ó. Erlingsson", "Jonas Linde"]
+    forfattare: ["Gissur Ó. Erlingsson", "Jonas Linde", "Richard Öhrvall"]
     i: "International Journal of Public Administration"
     detaljer: "37(2): 106–119"
     doi: "10.1080/01900692.2013.836667"
@@ -143,7 +145,7 @@ publikationer:
   - typ: artikel
     ar: 2014
     titel: "The single-issue party thesis and the Sweden Democrats"
-    med: ["Gissur Ó. Erlingsson", "Kåre Vernby"]
+    forfattare: ["Gissur Ó. Erlingsson", "Kåre Vernby", "Richard Öhrvall"]
     i: "Acta Politica"
     detaljer: "49(2): 196–216"
     doi: "10.1057/ap.2013.18"
@@ -152,7 +154,7 @@ publikationer:
   - typ: artikel
     ar: 2014
     titel: "Does Election Day weather affect voter turnout? Evidence from Swedish elections"
-    med: ["Mikael Persson", "Anders Sundell"]
+    forfattare: ["Mikael Persson", "Anders Sundell", "Richard Öhrvall"]
     i: "Electoral Studies"
     detaljer: "33: 335–342"
     doi: "10.1016/j.electstud.2013.07.021"
@@ -161,7 +163,7 @@ publikationer:
   - typ: artikel
     ar: 2013
     titel: "Voter Turnout and Political Equality: Testing the ‘Law of Dispersion’ in a Swedish Natural Experiment"
-    med: ["Mikael Persson", "Maria Solevid"]
+    forfattare: ["Mikael Persson", "Maria Solevid", "Richard Öhrvall"]
     i: "Politics"
     detaljer: "33(3): 172–184"
     doi: "10.1111/1467-9256.12012"
@@ -170,7 +172,7 @@ publikationer:
   - typ: artikel
     ar: 2012
     titel: "Anti-immigrant parties, local presence and electoral success"
-    med: ["Gissur Ó. Erlingsson", "Karl Loxbo"]
+    forfattare: ["Gissur Ó. Erlingsson", "Karl Loxbo", "Richard Öhrvall"]
     i: "Local Government Studies"
     detaljer: "38(6): 817–839"
     doi: "10.1080/03003930.2012.740411"
@@ -180,7 +182,7 @@ publikationer:
   - typ: artikel
     ar: 2012
     titel: "Den motvilligt engagerade altruisten: Om partimedlemskap och partiaktivism"
-    med: ["Gissur Ó. Erlingsson", "Mikael Persson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Mikael Persson", "Richard Öhrvall"]
     i: "Statsvetenskaplig tidskrift"
     detaljer: "114(2): 185–205"
     url: "https://journals.lub.lu.se/st/article/view/8410"
@@ -189,7 +191,7 @@ publikationer:
   - typ: artikel
     ar: 2011
     titel: "Why Do Councillors Quit Prematurely? On the Democratic Consequences of Councillors Leaving Their Seats before the End of Their Terms"
-    med: ["Gissur Ó. Erlingsson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Richard Öhrvall"]
     i: "Lex Localis – Journal of Local Self-Government"
     detaljer: "9(4): 297–310"
     doi: "10.4335/164"
@@ -201,7 +203,7 @@ publikationer:
   - typ: redaktion
     ar: 2024
     titel: "Geografisk polarisering i röstningsbeteende: Nationella och lokala skillnader"
-    med: ["Gissur Ó. Erlingsson", "Emanuel Wittberg"]
+    forfattare: ["Richard Öhrvall", "Gissur Ó. Erlingsson", "Emanuel Wittberg"]
     i: "Statsvetenskaplig tidskrift"
     detaljer: "126(5): 983–1004"
     url: "https://journals.lub.lu.se/st/article/view/27485"
@@ -210,7 +212,7 @@ publikationer:
   - typ: redaktion
     ar: 2024
     titel: "Introduktion till specialnummer om polarisering mellan stad och land"
-    med: ["Gissur Ó. Erlingsson", "Susanne Wallman Lundåsen"]
+    forfattare: ["Gissur Ó. Erlingsson", "Susanne Wallman Lundåsen", "Richard Öhrvall"]
     i: "Statsvetenskaplig tidskrift"
     detaljer: "126(5): 889–900"
     url: "https://journals.lub.lu.se/st/sv/article/view/27480"
@@ -219,7 +221,7 @@ publikationer:
   - typ: redaktion
     ar: 2020
     titel: "Att förutsäga amerikanska presidentval"
-    med: ["Erik Vestin"]
+    forfattare: ["Erik Vestin", "Richard Öhrvall"]
     i: "Statsvetenskaplig tidskrift"
     detaljer: "122(5): 127–139"
     url: "https://journals.lub.lu.se/st/article/view/22216"
@@ -228,7 +230,7 @@ publikationer:
   - typ: redaktion
     ar: 2018
     titel: "Korruptionen i Sverige har underskattats"
-    med: ["Andreas Bergh", "Gissur Ó. Erlingsson"]
+    forfattare: ["Andreas Bergh", "Gissur Ó. Erlingsson", "Richard Öhrvall"]
     i: "Ekonomisk Debatt"
     detaljer: "46(2): 63–65"
     diva: 149897
@@ -236,7 +238,7 @@ publikationer:
   - typ: redaktion
     ar: 2013
     titel: "Kommunerna brister i hanteringen av anställdas bisysslor"
-    med: ["Gissur Ó. Erlingsson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Richard Öhrvall"]
     i: "Ekonomisk Debatt"
     detaljer: "41(3): 5–15"
     pdf: "pdf/2013_2_erlingsson_ohrvall.pdf"
@@ -249,23 +251,26 @@ publikationer:
     ar: 2025
     titel: "Swedish Local Democracy at the Crossroads: Understanding the Past to Reform the Future"
     utvald: true
-    med: ["Gissur Ó. Erlingsson", "David Karlsson", "Jessika Wide"]
+    forfattare: ["Gissur Ó. Erlingsson", "David Karlsson", "Richard Öhrvall", "Jessika Wide"]
     forlag: "Cham: Palgrave Macmillan"
     doi: "10.1007/978-3-031-99633-7"
+    utmarkelse:
+      sv: "Statsvetenskapliga förbundets pris för bästa bok om svensk politik 2026 (delat)"
+      en: "Swedish Political Science Association’s prize for best book on Swedish politics, 2026 (shared)"
     diva: 218676
 
   - typ: bok
     ar: 2025
     titel: "Politik och förvaltning i svenska kommuner"
     utvald: true
-    med: ["Gissur Ó. Erlingsson", "Johan Wänström"]
+    forfattare: ["Gissur Ó. Erlingsson", "Johan Wänström", "Richard Öhrvall"]
     forlag: {sv: "Tredje, omarbetade upplagan. Lund: Studentlitteratur", en: "Third, revised edition. Lund: Studentlitteratur"}
     diva: 211506
 
   - typ: bok
     ar: 2022
     titel: "Den lokala demokratins vägval"
-    med: ["Gissur Ó. Erlingsson", "David Karlsson", "Jessika Wide"]
+    forfattare: ["Gissur Ó. Erlingsson", "David Karlsson", "Jessika Wide", "Richard Öhrvall"]
     forlag: {sv: "Demokratirådets rapport 2022. Stockholm: SNS Förlag", en: "SNS Democracy Council Report 2022. Stockholm: SNS Förlag"}
     pdf: "https://www.ifn.se/media/sellvgxn/2022-erlingsson-karlsson-wide-öhrvall-den-lokala-demokratins-vägval.pdf"
     diva: 184632
@@ -281,7 +286,7 @@ publikationer:
   - typ: bok
     ar: 2016
     titel: "A Clean House? Studies of Corruption in Sweden"
-    med: ["Andreas Bergh", "Gissur Ó. Erlingsson", "Mats Sjölin"]
+    forfattare: ["Andreas Bergh", "Gissur Ó. Erlingsson", "Richard Öhrvall", "Mats Sjölin"]
     forlag: "Lund: Nordic Academic Press"
     url: "https://www.nordicacademicpress.com/bok/a-clean-house/"
     diva: 130630
@@ -292,7 +297,7 @@ publikationer:
   - typ: kapitel
     ar: 2022
     titel: "Den lokala demokratins hållbarhet"
-    med: ["Johan Wänström"]
+    forfattare: ["Johan Wänström", "Richard Öhrvall"]
     red: ["Brita Hermelin"]
     bok: "Kommunerna och hållbar utveckling: Demokrati, välfärd och lokal utveckling"
     forlag: "Norrköping: Centrum för kommunstrategiska studier"
@@ -302,7 +307,7 @@ publikationer:
   - typ: kapitel
     ar: 2020
     titel: "Landsbygden slår tillbaka?"
-    med: ["Gissur Ó. Erlingsson", "Henrik Oscarsson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Henrik Oscarsson", "Richard Öhrvall"]
     red: ["Ulrika Andersson", "Anders Carlander", "Patrik Öhberg"]
     bok: "Regntunga skyar"
     forlag: "Göteborg: SOM-institutet"
@@ -313,7 +318,7 @@ publikationer:
   - typ: kapitel
     ar: 2018
     titel: "Issues on Transparency, Accountability and Control in Hybrid Organisations: The Case of Enterprises Owned by Local Government"
-    med: ["Gissur Ó. Erlingsson", "Anna Thomasson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Anna Thomasson", "Richard Öhrvall"]
     red: ["Andrea Bonomi Savignon", "Luca Gnan", "Alessandro Hinna", "Fabio Monteduro"]
     bok: "Hybridity in the Governance and Delivery of Public Services"
     forlag: "Emerald Publishing"
@@ -324,7 +329,7 @@ publikationer:
   - typ: kapitel
     ar: 2016
     titel: "Tål den svenska modellen att jämföras? Om utlandssvenskars attityder till välfärdsstaten"
-    med: ["Andreas Bergh", "Henrik Jordahl"]
+    forfattare: ["Andreas Bergh", "Henrik Jordahl", "Richard Öhrvall"]
     red: ["Maria Solevid"]
     bok: "Svenska utlandsröster"
     forlag: "Göteborg: SOM-institutet"
@@ -345,7 +350,7 @@ publikationer:
   - typ: kapitel
     ar: 2013
     titel: "Nationella reformer och lokala initiativ"
-    med: ["Henrik Jordahl"]
+    forfattare: ["Henrik Jordahl", "Richard Öhrvall"]
     red: ["Henrik Jordahl"]
     bok: "Välfärdstjänster i privat regi"
     forlag: "Stockholm: SNS Förlag"
@@ -356,7 +361,7 @@ publikationer:
   - typ: kapitel
     ar: 2012
     titel: "Omvalet – en prövning för den politiska jämlikheten"
-    med: ["Maria Solevid", "Mikael Persson"]
+    forfattare: ["Mikael Persson", "Maria Solevid", "Richard Öhrvall"]
     red: ["Linda Berg", "Henrik Oscarsson"]
     bok: "Omstritt omval"
     forlag: "Göteborg: SOM-institutet"
@@ -384,7 +389,7 @@ publikationer:
   - typ: kapitel
     ar: 2005
     titel: "Väljare och valda – några avtryck i valstatistiken"
-    med: ["Mikaela Järnbert", "Staffan Sollander"]
+    forfattare: ["Mikaela Järnbert", "Staffan Sollander", "Richard Öhrvall"]
     bok: "Hundre års ensomhet? Norge og Sverige 1905–2005"
     forlag: "Oslo: Statistisk sentralbyrå"
     pdf: "pdf/2005_jarnbert_sollander_ohrvall.pdf"
@@ -392,7 +397,7 @@ publikationer:
   - typ: kapitel
     ar: 2003
     titel: "Det svenska valdeltagandet"
-    med: ["Mikaela Järnbert"]
+    forfattare: ["Mikaela Järnbert", "Richard Öhrvall"]
     red: ["Joachim Vogel"]
     bok: "Välfärd och ofärd på 90-talet"
     forlag: "Stockholm: Statistiska centralbyrån"
@@ -404,7 +409,7 @@ publikationer:
   - typ: rapport
     ar: 2026
     titel: "Ett polariserat samhälle? Hur nationell och lokal urbanisering formar Sverige"
-    med: ["Gissur Ó. Erlingsson", "Susanne Wallman Lundåsen", "Andreas Bergh", "Maria Brandén"]
+    forfattare: ["Gissur Ó. Erlingsson", "Richard Öhrvall", "Susanne Wallman Lundåsen", "Andreas Bergh", "Maria Brandén"]
     forlag: "Stockholm: Länsförsäkringars forskningsstiftelse"
     pdf: "https://www.lansforsakringar.se/49f28c/globalassets/aa-global/dokument/ovrigt/aa-om-oss/forskning/ett-polariserat-samhalle-erlingsson-et-al.pdf"
     diva: 223453
@@ -419,7 +424,7 @@ publikationer:
   - typ: rapport
     ar: 2021
     titel: "Centrum mot periferi? Om missnöje och framtidstro i Sveriges olika landsdelar"
-    med: ["Gissur Ó. Erlingsson", "Susanne Wallman Lundåsen", "Arvid Zerne"]
+    forfattare: ["Gissur Ó. Erlingsson", "Richard Öhrvall", "Susanne Wallman Lundåsen", "Arvid Zerne"]
     forlag: {sv: "Rapport 2021:4. Norrköping: Centrum för kommunstrategiska studier", en: "Report 2021:4. Norrköping: Centrum för kommunstrategiska studier"}
     pdf: "https://www.ifn.se/media/a02dt3j0/2021-erlingsson-öhrvall-lundåsen-zerne-centrum-mot-periferi-om-missnöje-och-framtidstro-i-sveriges-olika-landsdelar.pdf"
     diva: 176529
@@ -427,7 +432,7 @@ publikationer:
   - typ: rapport
     ar: 2017
     titel: "Fullmäktigeledamoten och mandatperioden"
-    med: ["Gissur Ó. Erlingsson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Richard Öhrvall"]
     forlag: "Stockholm: Sveriges Kommuner och Landsting"
     pdf: "pdf/2017_erlingsson_ohrvall.pdf"
     diva: 136519
@@ -442,7 +447,7 @@ publikationer:
   - typ: rapport
     ar: 2015
     titel: "Att ta plats i politiken. Om engagemang, aktivism och villkor i kommunpolitiken"
-    med: ["Gissur Ó. Erlingsson", "Mattias Fogelgren"]
+    forfattare: ["Gissur Ó. Erlingsson", "Mattias Fogelgren", "Richard Öhrvall"]
     forlag: "Stockholm: Sveriges Kommuner och Landsting"
     pdf: "pdf/2015_erlingsson_fogelgren_ohrvall.pdf"
     diva: 117696
@@ -450,7 +455,7 @@ publikationer:
   - typ: rapport
     ar: 2014
     titel: "Hur styrs och granskas kommunala bolag? Erfarenheter och lärdomar från Norrköpings kommun"
-    med: ["Gissur Ó. Erlingsson", "Mattias Fogelgren", "Fredrik Olsson", "Anna Thomasson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Mattias Fogelgren", "Fredrik Olsson", "Anna Thomasson", "Richard Öhrvall"]
     forlag: {sv: "Rapport 2014:6. Norrköping: Centrum för kommunstrategiska studier", en: "Report 2014:6. Norrköping: Centrum för kommunstrategiska studier"}
     pdf: "https://liu.diva-portal.org/smash/get/diva2:761985/FULLTEXT01.pdf"
     diva: 111921
@@ -458,7 +463,7 @@ publikationer:
   - typ: rapport
     ar: 2013
     titel: "Allmän nytta eller egen vinning? En ESO-rapport om korruption på svenska"
-    med: ["Andreas Bergh", "Gissur Ó. Erlingsson", "Mats Sjölin"]
+    forfattare: ["Andreas Bergh", "Gissur Ó. Erlingsson", "Mats Sjölin", "Richard Öhrvall"]
     forlag: {sv: "Rapport 2013:2. Expertgruppen för studier i offentlig ekonomi (ESO). Stockholm: Fritzes", en: "Report 2013:2. Expertgruppen för studier i offentlig ekonomi (ESO). Stockholm: Fritzes"}
     url: "https://eso.expertgrupp.se/rapporter/20132-allman-nytta-eller-egen-vinning/"
     pdf: "pdf/2013_bergh_erlingsson_sjolin_ohrvall.pdf"
@@ -481,7 +486,7 @@ publikationer:
   - typ: rapport
     ar: 2011
     titel: "Regional och lokal tillväxtpolitik. Vad kan och bör offentliga aktörer göra?"
-    med: ["Gissur Ó. Erlingsson", "Jerker Moodysson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Jerker Moodysson", "Richard Öhrvall"]
     forlag: "Working paper 2011:28. Myndigheten för tillväxtpolitiska utvärderingar och analyser"
     pdf: "pdf/2011_erlingsson_moodysson_ohrvall.pdf"
     diva: 73293
@@ -489,7 +494,7 @@ publikationer:
   - typ: rapport
     ar: 2010
     titel: "Politikens villkor. Om engagemang och avhopp i kommunpolitiken"
-    med: ["Gissur Ó. Erlingsson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Richard Öhrvall"]
     forlag: {sv: "Rapport 2010:4. Linköping: Centrum för kommunstrategiska studier", en: "Report 2010:4. Linköping: Centrum för kommunstrategiska studier"}
     pdf: "https://liu.diva-portal.org/smash/get/diva2:358998/FULLTEXT01.pdf"
     diva: 60760
@@ -509,14 +514,14 @@ publikationer:
   - typ: rapport
     ar: 2008
     titel: "Förtida röstning i Sverige"
-    med: ["Stefan Dahlberg", "Henrik Oscarsson"]
+    forfattare: ["Stefan Dahlberg", "Henrik Oscarsson", "Richard Öhrvall"]
     forlag: "Göteborg: Göteborgs universitet"
     diva: 124368
 
   - typ: rapport
     ar: 2008
     titel: "Förtroendevalda i kommuner och landsting 2007. En rapport om politikerantal och representativitet"
-    med: ["Jessica Persson"]
+    forfattare: ["Jessica Persson", "Richard Öhrvall"]
     forlag: "Stockholm: Statistiska centralbyrån"
     pdf: "pdf/2008_persson_ohrvall.pdf"
     diva: 124367
@@ -530,7 +535,7 @@ publikationer:
   - typ: rapport
     ar: 2004
     titel: "Det nya seklets förtroendevalda: Om politikerantal och representativitet i kommuner och landsting 2003"
-    med: ["Hanna Bäck"]
+    forfattare: ["Hanna Bäck", "Richard Öhrvall"]
     forlag: "Stockholm: Justitiedepartementet, Kommunförbundet och Landstingsförbundet"
     pdf: "pdf/2004_back_ohrvall.pdf"
     diva: 124365
@@ -538,7 +543,7 @@ publikationer:
   - typ: rapport
     ar: 2004
     titel: "Ja och nej till euron. Folkomröstningen om euron 2003"
-    med: ["Staffan Sollander"]
+    forfattare: ["Staffan Sollander", "Richard Öhrvall"]
     forlag: "Stockholm: Statistiska centralbyrån"
     pdf: "pdf/2004_sollander_ohrvall.pdf"
     diva: 124366
@@ -555,7 +560,7 @@ publikationer:
   - typ: wp
     ar: 2023
     titel: "Nonresponse Bias in Trust Surveys"
-    med: ["Andreas Bergh", "Christian Bjørnskov"]
+    forfattare: ["Andreas Bergh", "Christian Bjørnskov", "Richard Öhrvall"]
     i: "IFN Working Paper"
     detaljer: {sv: "nr 1455", en: "no. 1455"}
     wp: "https://www.ifn.se/en/publications/working-papers/2023/1455/"
@@ -563,7 +568,7 @@ publikationer:
   - typ: wp
     ar: 2018
     titel: "Voices from the far right: a text analysis of Swedish parliamentary debates"
-    med: ["Måns Magnusson", "Katarina Barrling", "David Mimno"]
+    forfattare: ["Måns Magnusson", "Richard Öhrvall", "Katarina Barrling", "David Mimno"]
     i: "SocArXiv"
     wp: "https://osf.io/preprints/socarxiv/jdsqc/"
 
@@ -588,7 +593,7 @@ publikationer:
   - typ: popular
     ar: 2018
     titel: "Ökat valdeltagande men alltjämt stora variationer mellan olika delar av Sverige"
-    med: ["Maria Solevid"]
+    forfattare: ["Maria Solevid", "Richard Öhrvall"]
     red: ["Lars Nord", "Marie Grusell", "Niklas Bolin", "Kajsa Falasca"]
     bok: "Snabbtänkt: reflektioner från valet 2018 av ledande forskare"
     forlag: "Sundsvall: Mittuniversitetet"
@@ -619,7 +624,7 @@ publikationer:
   - typ: valfard
     ar: 2011
     titel: "Januaribarn är mer framgångsrika"
-    med: ["Lotta Persson"]
+    forfattare: ["Lotta Persson", "Richard Öhrvall"]
     i: "Välfärd (SCB)"
     detaljer: "2011:3"
     pdf: "pdf/2011_2_persson_ohrvall.pdf"
@@ -627,7 +632,7 @@ publikationer:
   - typ: valfard
     ar: 2010
     titel: "Partiernas sympatisörer"
-    med: ["Mikaela Järnbert"]
+    forfattare: ["Mikaela Järnbert", "Richard Öhrvall"]
     i: "Välfärd (SCB)"
     detaljer: "2010:2"
     pdf: "pdf/2010_2_jarnbert_ohrvall.pdf"
@@ -635,7 +640,7 @@ publikationer:
   - typ: valfard
     ar: 2010
     titel: "Förtida avhopp"
-    med: ["Gissur Ó. Erlingsson"]
+    forfattare: ["Gissur Ó. Erlingsson", "Richard Öhrvall"]
     i: "Välfärd (SCB)"
     detaljer: "2010:2"
     pdf: "pdf/2010_2_erlingsson_ohrvall.pdf"
@@ -643,7 +648,7 @@ publikationer:
   - typ: valfard
     ar: 2009
     titel: "Få röstar i val till Europaparlamentet"
-    med: ["Jessica Persson"]
+    forfattare: ["Jessica Persson", "Richard Öhrvall"]
     i: "Välfärd (SCB)"
     detaljer: "2009:2"
     pdf: "pdf/2009_2_persson_ohrvall.pdf"
@@ -665,7 +670,7 @@ publikationer:
   - typ: valfard
     ar: 2008
     titel: "Tydliga könsmönster i politiken"
-    med: ["Jessica Persson"]
+    forfattare: ["Jessica Persson", "Richard Öhrvall"]
     i: "Välfärd (SCB)"
     detaljer: "2008:2"
     pdf: "pdf/2008_2_persson_ohrvall.pdf"
@@ -673,7 +678,7 @@ publikationer:
   - typ: valfard
     ar: 2007
     titel: "Större tillgänglighet gav fler förtidsröster"
-    med: ["Stefan Dahlberg", "Henrik Oscarsson"]
+    forfattare: ["Stefan Dahlberg", "Henrik Oscarsson", "Richard Öhrvall"]
     i: "Välfärd (SCB)"
     detaljer: "2007:4"
     pdf: "pdf/2007_2_dahlberg_oscarsson_ohrvall.pdf"
@@ -702,7 +707,7 @@ publikationer:
   - typ: valfard
     ar: 2005
     titel: "Den glömda generationen – den röda generationen"
-    med: ["Staffan Sollander"]
+    forfattare: ["Staffan Sollander", "Richard Öhrvall"]
     i: "Välfärd (SCB)"
     detaljer: "2005:4"
     pdf: "pdf/2005_2_sollander_ohrvall.pdf"

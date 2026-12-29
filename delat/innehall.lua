@@ -69,6 +69,23 @@ local function namn(v, L)
   return n > 0 and ut or nil
 end
 
+-- Författare. Fältet forfattare har alla i rätt ordning; saknas det är Richard ensam.
+local JAG = "Richard Öhrvall"
+local function medforfattare(v, L)
+  local ut = pandoc.List{}
+  for _, x in ipairs(v or {}) do if S(x) ~= JAG then ut:insert(S(x)) end end
+  return namn(ut, L)
+end
+local function allaforfattare(v, L)
+  v = v or {JAG}
+  local ut = pandoc.Inlines{}
+  for i, x in ipairs(v) do
+    if i > 1 then ut:insert(pandoc.Str(i == #v and L.och or ", ")) end
+    ut:insert(S(x) == JAG and pandoc.Strong(JAG) or pandoc.Str(S(x)))
+  end
+  return ut
+end
+
 -- Lokala filer (pdf/...) ligger i sidans rot. PDF-versionen av CV:t behöver hela adressen.
 local function adress(u, l, meta)
   if u == nil then return nil end
@@ -100,7 +117,7 @@ local function publikationer(args, kw, meta)
     local t = inl(p.titel, l)
     local titel = pandoc.Span(mal and {pandoc.Link(t, mal)} or t, pandoc.Attr("", {"titel"}))
     local body = pandoc.Blocks{pandoc.Para{titel}}
-    local med = namn(p.med, L)
+    local med = medforfattare(p.forfattare, L)
     local rad = pandoc.Inlines{}
     local function lagg(...) for _, x in ipairs{...} do
       if type(x) == "string" then rad:insert(pandoc.Str(x)) else rad:extend(x) end end end
@@ -113,11 +130,12 @@ local function publikationer(args, kw, meta)
     if p.forlag then lagg(inl(p.forlag, l)) end
     if p.sidor then lagg(", ", L.s, S(p.sidor)) end
     lagg(".")
-    if med then
-      if quarto.doc.is_format("typst") then lagg(" ", L.med, " ", med, ".")
-      else body:insert(pandoc.Para(L.med .. " " .. med)) end
-    end
+    if quarto.doc.is_format("typst") then body:insert(pandoc.Para(allaforfattare(p.forfattare, L)))
+    elseif med then body:insert(pandoc.Para(L.med .. " " .. med)) end
     body:insert(pandoc.Div({pandoc.Para(rad)}, pandoc.Attr("", {"kalla"})))
+    if p.utmarkelse and not quarto.doc.is_format("typst") then
+      body:insert(pandoc.Div({pandoc.Para(inl(p.utmarkelse, l))}, pandoc.Attr("", {"utmarkelse"})))
+    end
     local lk = not quarto.doc.is_format("typst") and links{{L.pub, url}, {url and L.fri or L.pdf, pdf}, {L.wp, wp}, {L.data, p.data}, {L.kod, p.kod}, {L.diva, not mal2 and diva or nil}}
     if lk then body:insert(lk) end
     out:extend(row(inl(p.ar, l), body))

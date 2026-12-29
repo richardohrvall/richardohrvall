@@ -11,6 +11,8 @@ page-layout: custom
 
 Jag är universitetslektor vid [Centrum för kommunstrategiska studier](https://liu.se/medarbetare/ricoh86), Linköpings universitet, och doktor i statsvetenskap. Jag forskar om valdeltagande, politiskt beteende, social tillit, korruption och lokal demokrati, och på senare tid även om politisk polarisering mellan stad och land.
 
+Utöver doktorsexamen har jag en kandidatexamen i statistik från Stockholms universitet. Åren 2001–2021 var jag anställd vid SCB, där jag ansvarade för undersökningar om val, väljare och förtroendevalda.
+
 Jag undervisar främst i kvantitativa metoder och arbetar mest i R och Stata.
 
 {{< profiler >}}
@@ -24,7 +26,7 @@ Jag undervisar främst i kvantitativa metoder och arbetar mest i R och Stata.
 :::
 :::
 
-:::: {.falt .ton}
+:::: {.falt}
 ::: {.inre}
 ## Utvalda publikationer
 
@@ -46,7 +48,7 @@ Ett urval av böcker och artiklar.
 :::
 ::::
 
-:::: {.falt .ton}
+:::: {.falt}
 ::: {.inre .paket}
 ```{=html}
 <img src="bilder/swelections.png" alt="swelections logotyp" width="480" height="540">

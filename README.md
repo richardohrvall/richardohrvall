@@ -6,11 +6,11 @@ Quarto-webbplats på svenska (`sv/`) och engelska (`en/`) med gemensamt innehål
 
 | Jag vill ... | Ändra i |
 |---|---|
-| lägga till en publikation | `delat/publikationer.yml` (syns på båda språken, i CV:t och i CV-pdf:en) |
+| lägga till en publikation | `delat/publikationer.yml` (syns på båda språken, och i CV:t) |
 | ändra anställningar, utbildning m.m. | `delat/cv.yml` |
 | lägga till eller avsluta ett projekt | `delat/projekt.yml` |
 | ändra presentationen | `sv/index.qmd` och `en/index.qmd` |
-| ändra undervisning och övrigt i CV:t | `sv/cv.qmd` och `en/cv.qmd` |
+| ändra undervisning och övrigt i CV:t (bara PDF) | `sv/cv.qmd` och `en/cv.qmd` |
 | byta färg eller typsnitt | `delat/stil.scss` (webben) och `delat/cv.typ` (pdf) |
 | ändra sidan om data och R-paket | `sv/data.qmd` och `en/data.qmd` |
 | ändra ikonlänkarna, till exempel visa Substack | `delat/profiler.yml` |

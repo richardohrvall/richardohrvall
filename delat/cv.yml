@@ -69,6 +69,9 @@ utland:
     text: {sv: "Albanien, Armenien, Belgien, Bosnien och Hercegovina, Burundi, Frankrike, Kina, Laos, Mexiko och Serbien.", en: "Albania, Armenia, Belgium, Bosnia and Herzegovina, Burundi, China, France, Laos, Mexico and Serbia."}
 
 utmarkelser:
+  - period: "2026"
+    vad: {sv: "Statsvetenskapliga förbundets pris för bästa bok om svensk politik (delat)", en: "Swedish Political Science Association’s prize for best book on Swedish politics (shared)"}
+    text: {sv: "*Swedish Local Democracy at the Crossroads*, med Gissur Ó. Erlingsson, David Karlsson och Jessika Wide.", en: "*Swedish Local Democracy at the Crossroads*, with Gissur Ó. Erlingsson, David Karlsson and Jessika Wide."}
   - period: "2012"
     vad: {sv: "Pris för bästa artikel i Statsvetenskaplig tidskrift", en: "Best article award, Statsvetenskaplig tidskrift"}
     text: {sv: "”Den motvilligt engagerade altruisten”, med Gissur Ó. Erlingsson och Mikael Persson.", en: "“Den motvilligt engagerade altruisten”, with Gissur Ó. Erlingsson and Mikael Persson."}
