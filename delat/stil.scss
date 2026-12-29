@@ -94,7 +94,12 @@ body:has(.intro) #quarto-header::after { display: none; }
 .knapp { display: inline-block; font-weight: 600; padding: .8rem 0; }
 .knapp::after { content: " →"; }
 .utkast { background: #fff1cc; color: #3a2c00; padding: 0 .25em; }
-.nav-footer { border-top: 1px solid $linje; color: $dov; }
+.nav-footer { border-top: 1px solid $linje; color: $dov; font-size: 1rem; padding: 1rem max(1.5rem, calc((100% - #{$grans}) / 2 + 1.5rem)); }
+.nav-footer .nav-footer-center { display: none; }
+.nav-footer .nav-footer-left { flex: 1 1 auto; }
+.nav-footer .nav-footer-right { flex: 0 1 auto; }
+.nav-footer p { margin: 0; display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.nav-footer a { color: $petrol; display: inline-flex; align-items: center; min-height: 40px; }
 
 @media (max-width: 991px) { .rutnat > .inre { grid-template-columns: minmax(0,1fr); } }
 @media (max-width: 800px) {
