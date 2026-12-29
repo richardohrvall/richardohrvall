@@ -3,4 +3,10 @@ title: "Projects"
 andra-spraket: ../projekt.html
 ---
 
+## Current projects
+
 {{< projekt status=pagaende >}}
+
+## Completed projects
+
+{{< projekt status=avslutat >}}

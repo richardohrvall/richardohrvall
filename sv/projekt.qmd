@@ -3,4 +3,10 @@ title: "Projekt"
 andra-spraket: en/projects.html
 ---
 
+## Pågående projekt
+
 {{< projekt status=pagaende >}}
+
+## Avslutade projekt
+
+{{< projekt status=avslutat >}}

@@ -167,7 +167,10 @@ local function projekt(args, kw, meta)
     for _, x in ipairs{{L.med, namn(p.med, L)}, {L.fin, p.finansiar}} do
       if x[2] then local r = pandoc.Inlines{pandoc.Str(x[1] .. ":"), pandoc.Space()}; add(r, inl(x[2], l)); body:insert(pandoc.Para(r)) end
     end
-    local lk = links{{L.url, p.url}, {L.data, p.data}, {L.kod, p.kod}}
+    local ll = pandoc.List{{L.url, p.url}}
+    for _, r in ipairs(p.rapporter or {}) do ll:insert({inl(r.namn, l), adress(r.pdf, l, meta)}) end
+    ll:extend{{L.data, p.data}, {L.kod, p.kod}}
+    local lk = links(ll)
     if lk then body:insert(lk) end
     out:extend(row(inl(p.period, l), body))
   end end
