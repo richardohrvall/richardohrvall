@@ -31,7 +31,7 @@ format:
 
 I have taught quantitative methods at bachelor’s and master’s level at Linköping University since 2014, including lectures, seminars and computer labs. I have been course director for courses in Swedish politics and comparative politics, and for Discrete Choice Modelling, part of the master’s programme in Computational Social Science at the Institute for Analytical Sociology (IAS). I have also supervised bachelor’s and master’s theses in political science.
 
-## Awards and scholarships
+## Awards
 
 {{< cv utmarkelser >}}
 
