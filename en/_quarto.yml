@@ -17,8 +17,8 @@ website:
         text: "Publications"
       - href: projects.qmd
         text: "Projects"
-      - href: cv.qmd
-        text: "CV"
+      - href: cv.pdf
+        text: "CV (PDF)"
       - href: data.qmd
         text: "Data and software"
     right:

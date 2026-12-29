@@ -1,10 +1,6 @@
 ---
 title: "CV"
-andra-spraket: en/cv.html
 format:
-  html:
-    toc: true
-    toc-title: "På sidan"
   typst:
     papersize: a4
     margin:
@@ -13,18 +9,11 @@ format:
     font-paths: [../delat/fonts]
     include-before-body: ../delat/cv.typ
     template-partials: [../delat/typst-show.typ]
-format-links: false
 ---
 
-::: {.content-visible when-format="html"}
-[Ladda ner CV som PDF](cv.pdf){.knapp}
-:::
-
-::: {.content-visible when-format="typst"}
 ```{=typst}
 #cvhuvud("Richard Öhrvall", "Universitetslektor, Centrum för kommunstrategiska studier, Linköpings universitet", "richard.ohrvall@liu.se", "richardohrvall.rbind.io")
 ```
-:::
 
 ## Anställningar
 
