@@ -5,8 +5,8 @@
 #set par(leading: 0.6em, spacing: 0.95em)
 #show link: set text(fill: rgb("#0b4f5c"))
 #show heading: set text(font: "Hedvig Letters Serif", weight: 400, fill: rgb("#0b4f5c"))
-#show heading.where(level: 2): it => block(above: 1.7em, below: 0.9em, text(size: 15pt, it.body))
-#show heading.where(level: 3): it => block(above: 1.2em, below: 0.7em, text(size: 12pt, it.body))
+#show heading.where(level: 1): it => block(above: 1.6em, below: 0.8em, text(size: 17pt, it.body))
+#show heading.where(level: 2): it => block(above: 1.3em, below: 0.8em, text(size: 13pt, it.body))
 #let cvhuvud(namn, titel, epost, webb) = block(below: 1.6em)[
   #text(font: "Hedvig Letters Serif", weight: 400, size: 28pt, fill: rgb("#0b4f5c"), namn)
   #v(0.2em)
