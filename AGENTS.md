@@ -1,7 +1,8 @@
 # Instruktioner för AI-assistenter
 
 Richard Öhrvalls webbplats: Quarto, svenska i `sv/`, engelska i `en/`, gemensamt innehåll i `delat/`.
-Läs `README.md` först. Där står vad som ändras i vilken fil, hur man förhandsgranskar och hur sidan publiceras.
+Läs `INSTRUKTIONER.md` först. Där står vad som ändras i vilken fil, hur man förhandsgranskar och hur sidan publiceras.
+`README.md` visas på Richards profilsida på GitHub, eftersom repot har samma namn som kontot. Håll den kort och på engelska, och lägg aldrig instruktioner där.
 
 ## Arbetssätt
 

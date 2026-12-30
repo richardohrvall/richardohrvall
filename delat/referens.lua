@@ -186,7 +186,7 @@ function M.val_fran_rad(arg, egna, alla)
     elseif k and med[k] then
       i = i + 1; val[k] = arg[i]
       if not arg[i] or arg[i]:match("^%-%-") then M.stopp("Det saknas ett värde efter --" .. k) end
-    else M.stopp("Okänt val: " .. arg[i] .. ". Exempel finns i README.md.") end
+    else M.stopp("Okänt val: " .. arg[i] .. ". Exempel finns i INSTRUKTIONER.md.") end
     i = i + 1
   end
   if val.sprak ~= "sv" and val.sprak ~= "en" then M.stopp("--sprak ska vara sv eller en") end

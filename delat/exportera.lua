@@ -1,5 +1,5 @@
 -- Export ur publikationer.yml. Körs av bygg.sh (hela listan som BibTeX på webbplatsen) och av
--- exportera.sh (CSV, BibTeX och Word på datorn). Se README.md.
+-- exportera.sh (CSV, BibTeX och Word på datorn). Se INSTRUKTIONER.md.
 local S = pandoc.utils.stringify
 local R = dofile("delat/referens.lua")
 
