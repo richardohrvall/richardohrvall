@@ -31,8 +31,8 @@ projekt:
     namn: {sv: "Effekten av segregation och sociala nätverk på vaccinskepsis", en: "The Impact of Segregation and Social Networks on Vaccine Skepticism"}
     period: "2022–2026"
     text:
-      sv: "Projektet undersöker varför vissa avstår från att vaccinera sig. Med svenska registerdata studerar vi hur människors bakgrund, sociala nätverk och omgivning påverkar viljan att vaccinera sig, både mot covid-19 och i allmänhet."
-      en: "The project examines why some people choose not to get vaccinated. Using Swedish register data, we study how people’s background, social networks and surroundings affect their willingness to be vaccinated, both against COVID-19 and in general."
+      sv: "Med hjälp av svenska registerdata undersöker vi i projektet varför vissa avstår från att vaccinera sig och vilken betydelse sociala nätverk har. Vi studerar hur den egna bakgrunden och de olika sociala nätverk som man befinner sig i, till exempel familjen, arbetsplatsen, skolan och bostadsområdet, hänger samman med beslutet att vaccinera sig själv eller sina barn. Registeruppgifter om barnvaccinationer och vaccination mot covid-19 kombineras med uppgifter om bland annat familj, arbete och boende."
+      en: "In this project, we use Swedish register data to examine why some people choose not to get vaccinated and what role social networks play. We study how people’s own background and the different social networks they are part of, such as family, workplace, school and neighbourhood, are related to the decision to get vaccinated or to have their children vaccinated. Register data on childhood vaccinations and vaccination against COVID-19 are combined with information on family, work and housing, among other things."
     ledare: "Maria Brandén"
     med: ["Emanuel Wittberg", "Peter Hedström", "Martin Arvidsson"]
     finansiar: {sv: "Vetenskapsrådet", en: "Swedish Research Council"}
