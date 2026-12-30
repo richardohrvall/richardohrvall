@@ -1,6 +1,14 @@
 project:
   type: website
   output-dir: ../_site
+  # Bara de här sidorna byggs, så att utkast i mappen inte publiceras. Lägg till nya sidor här.
+  render:
+    - index.qmd
+    - publikationer.qmd
+    - projekt.qmd
+    - data.qmd
+    - cv.qmd
+    - 404.qmd
 
 lang: sv
 metadata-files: [../delat/format.yml]

@@ -1,15 +1,21 @@
 ---
 title: "Publications"
 andra-spraket: ../publikationer.html
+open-graph:
+  description: "Articles, books, book chapters, reports and working papers by Richard Öhrvall, with links to published and open access versions."
 toc: true
 toc-title: "On this page"
 ---
+
+::: {.lankar}
+{{< profil googlescholar >}} {{< bibtex >}}
+:::
 
 ## Peer-reviewed articles
 
 {{< publikationer typ=artikel >}}
 
-## Articles reviewed by editorial board
+## Articles reviewed by editorial boards
 
 {{< publikationer typ=redaktion >}}
 
@@ -27,10 +33,10 @@ toc-title: "On this page"
 
 ## Unpublished working papers
 
-Working papers of published work are linked from each publication.
+Working paper versions of published work are linked from each publication.
 
 {{< publikationer typ=wp >}}
 
-## Popular science
+## Research outreach
 
 My popular science articles are in Swedish and are listed on the [Swedish page](../publikationer.html#populärvetenskapligt).

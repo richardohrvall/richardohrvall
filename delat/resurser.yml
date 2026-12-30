@@ -1,0 +1,16 @@
+# Data, R-paket och andra resurser på sidan Data och program / Data and software.
+# Lägg till en ny genom att kopiera posten nedan. De visas i samma ordning som här.
+# Detaljer, installation och exempel hör hemma på resursens egen webbplats.
+#   namn    samma på båda språken, eller {sv: "...", en: "..."}
+#   logo    valfritt, bild i mappen bilder/
+#   webb    valfritt, resursens webbplats
+#   github  valfritt, repository på GitHub
+#   data    valfritt, sida där data kan hämtas
+resurser:
+  - namn: "swelections"
+    logo: "bilder/swelections.png"
+    text:
+      sv: "swelections är en samlad och harmoniserad källa till data om svenska val sedan 2002, från hela landet ner till valdistrikt. Resultat, mandat, kandidater och personröster finns i ett enhetligt format och används enklast genom R-paketet med samma namn."
+      en: "swelections is a comprehensive, harmonised source of data on Swedish elections since 2002, from the national level down to voting districts. Results, seats, candidates and preference votes are available in a consistent format and are most easily used through the R package of the same name."
+    webb: "https://richardohrvall.github.io/swelections/"
+    github: "https://github.com/richardohrvall/swelections"

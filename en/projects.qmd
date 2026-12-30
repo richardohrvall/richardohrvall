@@ -1,11 +1,15 @@
 ---
 title: "Projects"
 andra-spraket: ../projekt.html
+open-graph:
+  description: "Current and completed research projects on geographical polarisation, lobbying and corruption in local government, vaccine scepticism and more."
 ---
 
 ## Current projects
 
 {{< projekt status=pagaende >}}
+
+{{< studier >}}
 
 ## Completed projects
 

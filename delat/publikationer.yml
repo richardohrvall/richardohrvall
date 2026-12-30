@@ -3,8 +3,8 @@
 #
 # typ      artikel | redaktion | bok | kapitel | rapport | wp | popular | valfard
 #          (popular och valfard visas bara på svenska; valfard = SCB:s tidskrift Välfärd, utfällbar lista)
-# forfattare   alla författare i rätt ordning, även Richard Öhrvall. Webbsidan visar "Med ..." utan
-#          honom, CV:t hela listan. Utelämna fältet när han är ensam författare.
+# forfattare   alla författare i rätt ordning, även Richard Öhrvall. Startsidans urval visar "Med ..."
+#          utan honom, publikationssidan och CV:t hela listan. Utelämna fältet när han är ensam författare.
 # utmarkelse   pris eller liknande, kort rad på webbsidan
 # i        tidskrift;  detaljer: volym, nummer, sidor
 # bok, red, sidor   för kapitel;  forlag: ort och förlag
@@ -83,6 +83,7 @@ publikationer:
     wp: "https://ideas.repec.org/p/hhs/iuiwop/1258.html"
     pdf: "https://www.diva-portal.org/smash/get/diva2:1362858/FULLTEXT02.pdf"
     diva: 161089
+    utvald: true
 
   - typ: artikel
     ar: 2018
@@ -195,7 +196,7 @@ publikationer:
     forfattare: ["Gissur Ó. Erlingsson", "Richard Öhrvall"]
     i: "Lex Localis – Journal of Local Self-Government"
     detaljer: "9(4): 297–310"
-    doi: "10.4335/164"
+    doi: "10.4335/9.4.297-310"
     diva: 72264
 
 
@@ -283,7 +284,7 @@ publikationer:
   - typ: bok
     ar: 2018
     titel: "Growing into Voting: Election Turnout among Young People and Habit Formation"
-    forlag: {sv: "Doktorsavhandling i statsvetenskap, Linköpings universitet", en: "PhD dissertation in political science, Linköping University"}
+    forlag: {sv: "Doktorsavhandling i statsvetenskap, Linköpings universitet", en: "PhD thesis in political science, Linköping University"}
     doi: "10.3384/diss.diva-150169"
     pdf: "https://liu.diva-portal.org/smash/get/diva2:1238886/FULLTEXT01.pdf"
     diva: 150169
@@ -520,7 +521,8 @@ publikationer:
     ar: 2008
     titel: "Förtida röstning i Sverige"
     forfattare: ["Stefan Dahlberg", "Henrik Oscarsson", "Richard Öhrvall"]
-    forlag: "Göteborg: Göteborgs universitet"
+    forlag: {sv: "Rapport nr 25 i Statistiska centralbyråns skriftserie Valundersökningar. Göteborg: Göteborgs universitet", en: "Report no. 25 in the Statistics Sweden series Valundersökningar. Göteborg: Göteborgs universitet"}
+    pdf: "pdf/2008_dahlberg_oscarsson_ohrvall.pdf"
     diva: 124368
 
   - typ: rapport

@@ -1,0 +1,12 @@
+# Pågående studier och manuskript som inte hör till ett visst finansierat projekt.
+# Visas på projektsidan under "Pågående studier" / "Work in progress". När listan är tom
+# syns inget avsnitt. Repot är publikt: skriv bara in sådant som får vara offentligt.
+#
+# Så här ser en post ut. Ta bort [] efter studier: och # framför raderna:
+# studier:
+#   - titel: {sv: "Titel på svenska", en: "Title in English"}   # eller bara "Titel" om den är lika
+#     forfattare: ["Richard Öhrvall", "Namn Namnsson"]          # alla i ordning; utelämnas om du är ensam
+#     status: {sv: "Manuskript", en: "Manuscript"}              # valfritt, visas i vänsterspalten
+#     text: {sv: "En mening om studien.", en: "One sentence."}  # valfritt
+#     wp: "https://..."                                         # valfritt, länk till working paper
+studier: []

@@ -33,21 +33,23 @@ format:
 
 ## Teaching
 
-I have taught at Linköping University since 2014, from undergraduate to doctoral level. My teaching has mainly been in quantitative methods and Swedish politics, but also in public administration, political theory and social policy, among other subjects. Besides political science, I have taught on the programme in Social Work, the bachelor’s programmes in Global Studies and in Social and Cultural Analysis, and the master’s programme in Computational Social Science. I have also taught at the national methods workshop for doctoral students in political science (*Nationella metodinternatet i statsvetenskap*).
+I have taught at Linköping University since 2014, from undergraduate to doctoral level. My teaching has mainly been in quantitative methods and Swedish politics, but also in public administration, political theory and social policy, among other subjects. Besides political science, I have taught on the programme in Social Work, the bachelor’s programmes in Global Studies and in Social and Cultural Analysis, and the master’s programme in Computational Social Science. I have also taught at the national methods workshop for doctoral students in political science (*Nationella metodinternatet i statsvetenskap*) and lectured on data visualisation at Uppsala University.
 
 I have been course director for courses including Swedish politics and comparative politics, as well as Discrete Choice Modelling and the master’s thesis course in Computational Social Science at the Institute for Analytical Sociology (IAS). I have supervised bachelor’s and master’s theses in political science, and since 2021 I have been co-supervisor of a doctoral student.
 
-My university teaching amounts to more than 2,600 hours in total. I have completed courses in teaching and learning in higher education totalling 16 ECTS credits: higher education pedagogy (6), course design (6) and doctoral supervision (4).
+My university teaching amounts to more than 2,600 hours in total. I have also taught courses outside the university in a number of countries, on topics such as how to conduct statistical surveys. I have completed courses in teaching and learning in higher education totalling 16 ECTS credits: higher education pedagogy (6), course design (6) and doctoral supervision (4).
 
 ## Awards
 
 {{< cv utmarkelser >}}
 
-## Other
+## Academic service
 
-I have presented papers at conferences organised by EGPA, ECPR, PSA, MPSA and AAPOR, among others, and reviewed articles for journals such as European Journal of Political Research, Journal of Politics, Journal of Comparative Policy Analysis and Local Government Studies. I was co-editor of the special issue of *Statsvetenskaplig tidskrift* on polarisation between urban and rural areas (2024).
+I have reviewed articles for journals such as European Journal of Political Research, Journal of Comparative Policy Analysis, Journal of Politics and Local Government Studies. I was co-editor of the special issue of *Statsvetenskaplig tidskrift* on polarisation between urban and rural areas (2024). I have presented papers at conferences organised by EGPA, ECPR, PSA, MPSA and AAPOR, among others.
 
-In 2018 I advised the Swedish public broadcaster SVT on voting advice applications and was an expert commentator on its election night broadcast.
+## Public engagement and research communication
+
+In 2014 I wrote the blog 312 on elections and statistics for the daily newspaper Svenska Dagbladet. In 2018 I advised the Swedish public broadcaster SVT on voting advice applications and was an expert commentator on its election night broadcast. I was also one of the political scientists behind the research blog Politologerna.
 
 ## Publications
 
@@ -55,7 +57,7 @@ In 2018 I advised the Swedish public broadcaster SVT on voting advice applicatio
 
 {{< publikationer typ=artikel >}}
 
-### Articles reviewed by editorial board
+### Articles reviewed by editorial boards
 
 {{< publikationer typ=redaktion >}}
 

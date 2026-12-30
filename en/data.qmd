@@ -1,41 +1,10 @@
 ---
 title: "Data and software"
 andra-spraket: ../data.html
+open-graph:
+  description: "Data, R packages and other research resources by Richard Öhrvall, including swelections with data on Swedish elections since 2002."
 ---
 
-::: {.paket}
-```{=html}
-<img src="../bilder/swelections.png" alt="swelections logo" width="480" height="540">
-```
+Data, R packages and other research resources that I develop.
 
-::: {}
-## swelections
-
-swelections is a comprehensive, harmonised source of data on Swedish elections since 2002, from the national level down to voting districts. It covers results, seats, candidates and preference votes in a consistent format, including older data whose original files have changed or disappeared from the web. The data are most easily used through the R package of the same name.
-
-::: {.lankar}
-[Package website](https://richardohrvall.github.io/swelections/) [Get started](https://richardohrvall.github.io/swelections/articles/swelections.html) [GitHub](https://github.com/richardohrvall/swelections)
-:::
-:::
-:::
-
-### What is included
-
-- Elections to the Riksdag, regional and municipal councils and the European Parliament from 2002, the 2003 euro referendum and five re-elections.
-- Results, seats, candidates, preference votes, elected members and substitutes. Availability varies between elections.
-- Geographic levels from the whole country down to voting districts.
-- Functions and column names in both English and Swedish.
-
-### Sources
-
-The data build on material from the Swedish Election Authority and Statistics Sweden (SCB). How the material has been processed is described under [sources and methodology](https://richardohrvall.github.io/swelections/articles/sources-methodology.html). swelections is under active development, so functions and data structures may change.
-
-### Install and try it
-
-```r
-install.packages(c("remotes", "nanoparquet"))
-remotes::install_github("richardohrvall/swelections")
-
-library(swelections)
-results(year = 2022, election = "parliamentary", level = "national")
-```
+{{< resurser >}}

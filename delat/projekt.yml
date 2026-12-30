@@ -1,14 +1,16 @@
-# Projekt. status: pagaende | avslutat. url: länk till projektets egen sida. Texter på båda språken.
+# Projekten på projektsidan, startsidan och i CV:t. status: pagaende | avslutat. url: länk till projektets egen sida. Texter på båda språken.
 # ledare: projektledarens namn, även när det är Richard. med: övriga deltagare, utan projektledaren och utan Richard.
+# cvtext: valfri mening som bara visas i CV:t, före projektledare och finansiering.
 # rapporter: länkar till projektets rapporter (namn och pdf). Avslutade projekt visas bara på projektsidan.
 # Startsidan visar bara den första meningen i text, projektsidan hela.
 projekt:
   - status: pagaende
-    namn: {sv: "Ett polariserat samhälle? Hur nationell och lokal urbanisering formar Sverige (fortsättningsprojekt)", en: "A Polarised Society? How National and Local Urbanisation Shape Sweden (continuation)"}
+    namn: {sv: "Geografisk samhällspolarisering och flyttmönster", en: "Geographical Polarisation and Migration Patterns"}
+    cvtext: {sv: "Fortsättning på ”Ett polariserat samhälle?”.", en: "Continuation of “A Polarised Society?”."}
     period: "2025–2027"
     text:
-      sv: "Projektet följer hur den geografiska polariseringen i Sverige utvecklas, både mellan stad och land och mellan centrum och periferi inom kommuner. Vi undersöker hur skillnader i politiska attityder, deltagande, tillit och trygghet förändras över tid och vilken roll flyttningar spelar. En ny enkät från 2026, där en del av deltagarna även svarade 2022, kompletteras med registerdata och annat material."
-      en: "The project follows how geographical polarisation in Sweden develops, both between urban and rural areas and between centres and peripheries within municipalities. We examine how differences in political attitudes, participation, trust and perceptions of safety change over time and what role migration plays. A new survey from 2026, in which some respondents also took part in 2022, is combined with register data and other material."
+      sv: "Projektet är en fortsättning på ”Ett polariserat samhälle?” och följer hur den geografiska polariseringen i Sverige utvecklas, både mellan stad och land och mellan centrum och periferi inom kommuner. Vi undersöker hur skillnader i politiska attityder, deltagande, tillit och trygghet förändras över tid och vilken roll flyttningar spelar. En ny enkät från 2026, där en del av deltagarna även svarade 2022, kompletteras med registerdata och annat material."
+      en: "The project is a continuation of “A Polarised Society?” and follows how geographical polarisation in Sweden develops, both between urban and rural areas and between centres and peripheries within municipalities. We examine how differences in political attitudes, participation, trust and perceptions of safety change over time and what role migration plays. A new survey from 2026, in which some respondents also took part in 2022, is combined with register data and other material."
     ledare: "Richard Öhrvall"
     med: ["Gissur Ó. Erlingsson", "Susanne Wallman Lundåsen"]
     finansiar: {sv: "Länsförsäkringars forskningsstiftelse", en: "LF Research Foundation"}
@@ -39,8 +41,8 @@ projekt:
     namn: {sv: "Ett polariserat samhälle? Hur nationell och lokal urbanisering formar Sverige", en: "A Polarised Society? How National and Local Urbanisation Shape Sweden"}
     period: "2021–2026"
     text:
-      sv: "Projektet studerade geografisk polarisering i Sverige, både mellan stad och land och mellan centrum och periferi inom kommuner. Vi undersökte hur politiska attityder, deltagande, tillit och trygghet skiljer sig åt mellan platser, med hjälp av en egen enkät från 2022, registerdata och annat material. Arbetet går vidare i fortsättningsprojektet."
-      en: "The project studied geographical polarisation in Sweden, both between urban and rural areas and between centres and peripheries within municipalities. We examined how political attitudes, participation, trust and perceptions of safety differ between places, using our own survey from 2022, register data and other material. The work carries on in the continuation project."
+      sv: "Projektet studerade geografisk polarisering i Sverige, både mellan stad och land och mellan centrum och periferi inom kommuner. Vi undersökte hur politiska attityder, deltagande, tillit och trygghet skiljer sig åt mellan platser, med hjälp av en egen enkät från 2022, registerdata och annat material. Arbetet går vidare i projektet Geografisk samhällspolarisering och flyttmönster."
+      en: "The project studied geographical polarisation in Sweden, both between urban and rural areas and between centres and peripheries within municipalities. We examined how political attitudes, participation, trust and perceptions of safety differ between places, using our own survey from 2022, register data and other material. The work carries on in the project Geographical Polarisation and Migration Patterns."
     ledare: "Gissur Ó. Erlingsson"
     med: ["Andreas Bergh", "Maria Brandén", "Susanne Wallman Lundåsen"]
     finansiar: {sv: "Länsförsäkringars forskningsstiftelse", en: "LF Research Foundation"}

@@ -1,9 +1,15 @@
 ---
 title: "Publikationer"
 andra-spraket: en/publications.html
+open-graph:
+  description: "Artiklar, böcker, bokkapitel, rapporter och working papers av Richard Öhrvall, med länkar till publicerade och fritt tillgängliga versioner."
 toc: true
 toc-title: "På sidan"
 ---
+
+::: {.lankar}
+{{< profil googlescholar >}} {{< bibtex >}}
+:::
 
 ## Artiklar med refereegranskning
 

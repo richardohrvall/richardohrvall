@@ -16,21 +16,27 @@ Läs `README.md` först. Där står vad som ändras i vilken fil, hur man förha
 
 ## Innehåll
 
+- Engelskan är brittisk, även i metadata. Titlar, tidskriftsnamn och projektnamn återges som de är.
 - Ändra alltid båda språken. Undantag: populärvetenskapliga texter visas bara på svenska.
-- Publikationer, projekt och CV ändras i `delat/*.yml`, inte på de enskilda sidorna. Forskningsprojekt står både i `projekt.yml` och i `cv.yml`; ändra båda.
+- Publikationer, projekt och CV ändras i `delat/*.yml`, inte på de enskilda sidorna. Forskningsprojekten i CV:t hämtas från `projekt.yml`.
+- Data, R-paket och andra resurser läggs i `delat/resurser.yml`, med kort text och länkar. Detaljer, installation och kodexempel hör hemma på resursens egen webbplats.
+- Pågående studier läggs i `delat/studier.yml`, bara när Richard har godkänt dem. Repot är publikt, så även det som inte visas på sidan går att läsa.
+- Varje ny sida behöver `andra-spraket` och `open-graph: description` överst, och ska stå under `render:` i `_quarto.yml`. Webbadresser i metadata skapas av `delat/sprak.lua`.
 - Hitta inte på uppgifter om Richard, publikationer eller projekt. Kontrollera mot källan (DOI, förlag, tidskrift) eller fråga.
 - Skriv inte ut hemadress, telefonnummer, personnummer eller anslagsbelopp.
 - Titeln är universitetslektor, på engelska Associate Professor. Inte docent.
 
 ## Publikationer
 
-- Fältet `forfattare` har alla författare i publikationens ordning. Webbsidan visar "Med ..." utan Richard, CV:t visar alla med Richards namn i fetstil.
+- Fältet `forfattare` har alla författare i publikationens ordning. Publikationssidan och CV:t visar alla i den ordningen med Richards namn i fetstil. Bara urvalet på startsidan visar "Med ..." utan Richard.
 - Länkarna är textlänkar, inte knappar: Publicerad version, Förlagets sida (böcker), Fritt tillgänglig, Working paper, PDF. "Mer information" visas bara när andra länkar saknas. Namnen finns på båda språken i `delat/innehall.lua`.
 - Typen `wp` är bara för opublicerade working papers. Till en publicerad text anges det i fältet `wp`.
+- Referenser, BibTeX och exporten (`exportera.sh`) skapas ur `publikationer.yml` av `delat/referens.lua`. Skriv dem inte för hand. Dubbla efternamn utan bindestreck läggs i listan överst i den filen.
 - `utvald: true` styr urvalet på startsidan. Ändra det bara när Richard ber om det.
 
 ## Form
 
 - Rubriker i Hedvig Letters Serif, webbtext i Familjen Grotesk, CV-text i Source Serif 4. Typsnitten ligger i `delat/fonts/`.
 - Färger och mått finns överst i `delat/stil.scss`. CV:ts form finns i `delat/cv.typ`.
+- Anpassade versioner av CV:t görs i kopior av `privat/cv-svenska.qmd` och `privat/cv-engelska.qmd`, aldrig i repot. Ändra inte `sv/cv.qmd` eller `en/cv.qmd` för en enskild ansökan.
 - CV:t finns bara som PDF. Månaden i det sätts automatiskt från Git-historiken.

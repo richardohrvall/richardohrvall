@@ -1,6 +1,8 @@
 ---
 pagetitle: "Richard Öhrvall"
 andra-spraket: ../index.html
+open-graph:
+  description: "Richard Öhrvall is an Associate Professor of Political Science at Linköping University. Research on voter turnout, political behaviour, social trust, corruption and local democracy."
 page-layout: custom
 ---
 
@@ -9,11 +11,11 @@ page-layout: custom
 ::: {}
 # Richard Öhrvall {.unnumbered}
 
-I am an Associate Professor at the [Centre for Local Government Studies](https://liu.se/en/employee/ricoh86), Linköping University, and hold a PhD in political science. My research focuses on voter turnout, political behaviour, social trust, corruption, local democracy and geographical polarisation.
+I am an Associate Professor of Political Science at the [Centre for Local Government Studies](https://liu.se/en/employee/ricoh86), Linköping University. My research focuses on voter turnout, political behaviour, social trust, corruption, local democracy and geographical polarisation. It is mainly quantitative and often draws on survey and register data. For statistical analysis I mostly use the statistical software R.
 
-Previously, I worked for many years at Statistics Sweden on surveys of elections, voters and elected representatives, and I also hold a BSc in Statistics. I have extensive experience of working with different kinds of data, not least surveys and register data, and with a range of statistical software. Most of the time I use R.
+For many years I worked at Statistics Sweden, where I was responsible for surveys of elections, voters and elected representatives and worked on projects in various countries, including Armenia, Cambodia and China. I also hold a BSc in Statistics.
 
-My teaching is mainly in Swedish politics and quantitative methods. At Linköping University I have taught students in political science, social work, global studies, social and cultural analysis, and computational social science, among other subjects, from undergraduate to doctoral level. I have been course director for courses in Swedish politics, comparative politics and statistical modelling, among others, and I supervise at bachelor’s, master’s and doctoral level.
+I mainly teach Swedish politics and quantitative methods. At Linköping University I have taught at all levels, from undergraduate to doctoral, with students in political science, social work, global studies, social and cultural analysis, and computational social science, among other subjects. I have been course director for courses in Swedish politics, comparative politics and statistical modelling, among others, as well as for master’s theses, and I supervise bachelor’s, master’s and doctoral students.
 
 {{< profiler >}}
 :::
@@ -59,7 +61,7 @@ A selection of books and articles.
 
 swelections is a comprehensive, harmonised source of data on Swedish elections since 2002, from the national level down to voting districts. It covers results, seats, candidates and preference votes in a consistent format, including older data whose original files have changed or disappeared from the web.
 
-[More about swelections](data.qmd){.knapp}
+[swelections website](https://richardohrvall.github.io/swelections/){.knapp}
 :::
 :::
 ::::

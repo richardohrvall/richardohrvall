@@ -1,7 +1,8 @@
-# Skapas av bygget och RStudio
+# Skapas av bygget, exporten och RStudio
 _site/
 .quarto/
 .quarto-bin/
+export/
 .Rproj.user/
 
 # R: historik, sparade objekt och lokala inställningar

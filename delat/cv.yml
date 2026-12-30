@@ -1,4 +1,5 @@
 # CV-uppgifter på båda språken. Överst = nyast. text: är valfri.
+# Forskningsprojekten i CV:t hämtas från projekt.yml.
 anstallningar:
   - period: "2025–"
     vad: {sv: "Universitetslektor", en: "Associate Professor (universitetslektor)"}
@@ -35,11 +36,11 @@ anstallningar:
     vad: {sv: "Expert på hushållsundersökningar", en: "Expert on household surveys"}
     var: {sv: "National Institute of Statistics, Kambodja (SCB/Sida)", en: "National Institute of Statistics, Cambodia (Statistics Sweden/Sida)"}
   - period: "2001–2021"
-    vad: {sv: "Ansvarig för undersökningar inom demokratiområdet", en: "Senior advisor"}
+    vad: {sv: "Senior advisor", en: "Senior advisor"}
     var: {sv: "Statistiska centralbyrån (SCB)", en: "Statistics Sweden"}
     text:
-      sv: "Valundersökningar, valdeltagandeundersökningar, undersökningar av folkvalda och förtroendevalda samt opinionsundersökningar. Arbetet omfattade bland annat undersökningsdesign, frågekonstruktion, urval, estimation, analys och rapportskrivande. Redaktör för tidskriften *Välfärd* 2005–2006. Tjänstledig 2006–2007, 2016–2018 och 2019–2021."
-      en: "Responsible for the Swedish National Election Studies, the Electoral Participation Survey, the Study of Nominated and Elected Candidates, and the Survey of Elected Representatives in Municipalities and County Councils. Editor of the journal *Välfärd* 2005–2006. On leave 2006–2007, 2016–2018 and 2019–2021."
+      sv: "Ansvarig för undersökningar inom demokratiområdet: valundersökningar, valdeltagandeundersökningar, undersökningar av folkvalda och förtroendevalda samt opinionsundersökningar. Arbetet omfattade bland annat undersökningsdesign, frågekonstruktion, urval, estimation, analys och rapportskrivande. Redaktör för tidskriften *Välfärd* 2005–2006. Tjänstledig 2006–2007, 2016–2018 och 2019–2021."
+      en: "Responsible for the Swedish National Election Studies, the Electoral Participation Survey, the Study of Nominated and Elected Candidates, and the Survey of Elected Representatives in Municipalities and County Councils, as well as opinion surveys. The work included survey design, questionnaire development, sampling, estimation, analysis and report writing. Editor of the journal *Välfärd* 2005–2006. On leave 2006–2007, 2016–2018 and 2019–2021."
   - period: "2000–2001"
     vad: {sv: "Forskningsassistent", en: "Research assistant"}
     var: {sv: "Statsvetenskapliga institutionen, Uppsala universitet", en: "Department of Government, Uppsala University"}
@@ -56,28 +57,6 @@ utbildning:
     vad: {sv: "Filosofie magister i statsvetenskap", en: "MA in political science"}
     var: {sv: "Uppsala universitet", en: "Uppsala University"}
 
-forskningsprojekt:
-  - period: "2026–2028"
-    vad: {sv: "Deltagande forskare", en: "Participating researcher"}
-    var: {sv: "Dolda band och dunkla intressen? Om samspelet mellan politik, lobbying och korruption i kommuner", en: "Ties that Bind? The Interplay of Politics, Lobbying, and Corruption in Local Government"}
-    text: {sv: "Projektledare: Gissur Ó. Erlingsson. Finansiär: Vetenskapsrådet.", en: "Principal investigator: Gissur Ó. Erlingsson. Funder: Swedish Research Council."}
-  - period: "2025–2027"
-    vad: {sv: "Projektledare", en: "Principal investigator"}
-    var: {sv: "Ett polariserat samhälle? Hur nationell och lokal urbanisering formar Sverige (fortsättningsprojekt)", en: "A Polarised Society? How National and Local Urbanisation Shape Sweden (continuation)"}
-    text: {sv: "Finansiär: Länsförsäkringars forskningsstiftelse.", en: "Funder: LF Research Foundation."}
-  - period: "2022–2026"
-    vad: {sv: "Deltagande forskare", en: "Participating researcher"}
-    var: {sv: "Effekten av segregation och sociala nätverk på vaccinskepsis", en: "The Impact of Segregation and Social Networks on Vaccine Skepticism"}
-    text: {sv: "Projektledare: Maria Brandén. Finansiär: Vetenskapsrådet.", en: "Principal investigator: Maria Brandén. Funder: Swedish Research Council."}
-  - period: "2021–2026"
-    vad: {sv: "Deltagande forskare", en: "Participating researcher"}
-    var: {sv: "Ett polariserat samhälle? Hur nationell och lokal urbanisering formar Sverige", en: "A Polarised Society? How National and Local Urbanisation Shape Sweden"}
-    text: {sv: "Projektledare: Gissur Ó. Erlingsson. Finansiär: Länsförsäkringars forskningsstiftelse.", en: "Principal investigator: Gissur Ó. Erlingsson. Funder: LF Research Foundation."}
-  - period: "2013–2018"
-    vad: {sv: "Projektledare", en: "Principal investigator"}
-    var: {sv: "Ny i politiken", en: "New in Politics (Ny i politiken)"}
-    text: {sv: "Finansiärer: Sveriges Kommuner och Landsting samt CKS.", en: "Funders: Swedish Association of Local Authorities and Regions and CKS."}
-
 utland:
   - period: "2007–2009"
     vad: {sv: "Ansvarig för SCB:s projekt i Armenien och Kina", en: "Project manager for Statistics Sweden’s projects in Armenia and China"}
@@ -85,9 +64,9 @@ utland:
     vad: {sv: "Långtidsstationerad vid National Institute of Statistics, Kambodja", en: "Long-term advisor at the National Institute of Statistics, Cambodia"}
   - period: "2003–2008"
     vad: {sv: "SCB:s representant i det internationella projektet Metagora", en: "Statistics Sweden’s representative in the international project Metagora"}
-    text: {sv: "Indikatorer för mätning av demokrati, mänskliga rättigheter och samhällsstyrning.", en: "Indicators to measure democracy, human rights and governance, under the OECD."}
-  - period: "2002–2014"   # Engelska CV:t säger 2002–2015. Kontrollera.
-    vad: {sv: "Kortare konsultuppdrag för SCB och Sida", en: "Consultancy missions for Statistics Sweden and Sida"}
+    text: {sv: "Indikatorer för mätning av demokrati, mänskliga rättigheter och samhällsstyrning, inom ramen för OECD.", en: "Indicators to measure democracy, human rights and governance, under the OECD."}
+  - period: "2002–2014"
+    vad: {sv: "Kortare konsultuppdrag för SCB och Sida", en: "Short-term consultancy assignments for Statistics Sweden and Sida"}
     text: {sv: "Albanien, Armenien, Belgien, Bosnien och Hercegovina, Burundi, Frankrike, Kina, Laos, Mexiko och Serbien.", en: "Albania, Armenia, Belgium, Bosnia and Herzegovina, Burundi, China, France, Laos, Mexico and Serbia."}
 
 utmarkelser:

@@ -1,13 +1,15 @@
 -- Kortkoder: {{< publikationer typ=artikel >}}, {{< publikationer utvald=true >}},
 -- Knapparnas ordning: publicerad version, fri fulltext, working paper, data, kod. DiVA-posten visas bara när inget annat finns.
--- {{< projekt >}}, {{< cv anstallningar >}}. Läser YAML-filerna i delat/.
+-- {{< projekt >}}, {{< studier >}}, {{< cv anstallningar >}}. Läser YAML-filerna i delat/.
+-- {{< cv forskningsprojekt >}} hämtar projekten från projekt.yml, samma fil som projektsidan.
 local S = pandoc.utils.stringify
 local base = quarto.project.directory .. "/../delat/"
+local R = dofile(base .. "referens.lua")
 local label = {
-  sv = {och=" och ", red="(red.)", red1="(red.)", i="I ", s="s.\u{a0}", diva="Mer information", pub="Publicerad version", bok="Förlagets sida", fri="Fritt tillgänglig", wp="Working paper", pdf="PDF", data="Data", kod="Programkod",
-        led="Projektledare", med="Med", fin="Finansiering", url="Projektsida", tom="Inga poster ännu."},
-  en = {och=" and ", red="(eds.)", red1="(ed.)", i="In ", s="pp.\u{a0}", diva="Details", pub="Published version", bok="Publisher’s page", fri="Open access", wp="Working paper", pdf="PDF", data="Data", kod="Code",
-        led="Principal investigator", med="With", fin="Funding", url="Project page", tom="No entries yet."}
+  sv = {webb="Webbplats", logo="logotyp", ref="Referens", kopiera="Kopiera", kopbib="Kopiera BibTeX", klart="Kopierat", hela="Hela listan som BibTeX", bibfil="publikationer.bib", och=" och ", red="(red.)", red1="(red.)", i="I ", s="s.\u{a0}", diva="Mer information", pub="Publicerad version", bok="Förlagets sida", fri="Fritt tillgänglig", wp="Working paper", pdf="PDF", data="Data", kod="Programkod",
+        led="Projektledare", delt="Deltagande forskare", studier="Pågående studier", titel="Universitetslektor i statsvetenskap", univ="Linköpings universitet", med="Med", fin="Finansiering", url="Projektsida", tom="Inga poster ännu."},
+  en = {webb="Website", logo="logo", ref="Cite", kopiera="Copy", kopbib="Copy BibTeX", klart="Copied", hela="Full list as BibTeX", bibfil="publications.bib", och=" and ", red="(eds)", red1="(ed.)", i="In ", s="pp.\u{a0}", diva="Details", pub="Published version", bok="Publisher’s page", fri="Open access", wp="Working paper", pdf="PDF", data="Data", kod="Code",
+        led="Principal investigator", delt="Participating researcher", studier="Work in progress", titel="Associate Professor of Political Science", univ="Linköping University", med="With", fin="Funding", url="Project page", tom="No entries yet."}
 }
 
 local function load(name)
@@ -95,14 +97,65 @@ local function adress(u, l, meta)
   return (l == "sv" and "" or "../") .. u
 end
 
+-- Knappen "Referens" / "Cite" och rutan den öppnar, på publikationssidan. Rutan ligger
+-- redan i sidan; skriptet visar den och sköter kopieringen.
+local function html(s) return (s:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"):gsub('"', "&quot;")) end
+local function referens(p, l, L, webb)
+  local id = "ref-" .. p.nyckel
+  local function kop(vad, text) return '<button type="button" class="kopiera" data-fran="' .. id .. vad .. '" data-klart="' .. L.klart .. '">' .. text .. "</button>" end
+  local ref = pandoc.write(pandoc.Pandoc{pandoc.Plain(R.referens(p, l, webb))}, "html", {wrap_text = "none"})
+  return pandoc.RawBlock("html", '<div class="ref"><button type="button" class="refknapp" aria-expanded="false" aria-controls="' .. id .. '" aria-label="' ..
+      L.ref .. ": " .. html(R.val(p.titel, l)) .. '">' .. L.ref .. "</button></div>"),
+    pandoc.RawBlock("html", '<div class="refruta" id="' .. id .. '" hidden><p id="' .. id .. '-text">' .. ref .. "</p>" .. kop("-text", L.kopiera) ..
+      '<pre id="' .. id .. '-bib">' .. html(R.bibtex(p, l, webb)) .. "</pre>" .. kop("-bib", L.kopbib) .. "</div>")
+end
+local SKRIPT = [[<script>
+document.addEventListener("click", async e => {
+  const visa = e.target.closest(".refknapp"), kop = e.target.closest(".kopiera");
+  if (visa) {
+    const ruta = document.getElementById(visa.getAttribute("aria-controls"));
+    ruta.hidden = !ruta.hidden; visa.setAttribute("aria-expanded", String(!ruta.hidden));
+  } else if (kop) {
+    const fran = document.getElementById(kop.dataset.fran), text = kop.textContent;
+    try { await navigator.clipboard.writeText(fran.textContent.trim()); }
+    catch { const s = getSelection(); s.selectAllChildren(fran); document.execCommand("copy"); s.removeAllRanges(); }
+    kop.textContent = kop.dataset.klart; setTimeout(() => kop.textContent = text, 1600);
+  }
+});
+</script>]]
+local harskript = false
+
+-- Länk till hela listan som BibTeX. Filen skapas av bygg.sh.
+local function bibtex(args, kw, meta)
+  local L = label[lang(meta)]
+  return pandoc.Link(L.hela, L.bibfil, "", pandoc.Attr("", {"bibfil"}, {download = L.bibfil}))
+end
+
+-- Länk till en av profilerna i profiler.yml: {{< profil googlescholar >}}
+local function profil(args, kw, meta)
+  for _, p in ipairs(load("profiler").profiler) do
+    if S(p.ikon) == S(args[1]) then local l = lang(meta); return pandoc.Link(inl(p.namn, l), S(inl(p.url, l))) end
+  end
+  error("Hittar inte " .. S(args[1]) .. " i delat/profiler.yml", 0)
+end
+
 local function publikationer(args, kw, meta)
   local l = lang(meta); local L = label[l]
   local typ, utvald = S(kw.typ or ""), S(kw.utvald or "") == "true"
+  -- {{< publikationer nyckel nyckel ... >}} visar bara de uppräknade, som i CV-versionerna i privat/
+  local bara = #args > 0 and {} or nil
+  for _, a in ipairs(args) do bara[S(a)] = false end
+  -- En tom lista, {{< publikationer >}}, blir när alla rader i en CV-version är strukna
+  if #args == 0 and typ == "" and not utvald then return pandoc.Blocks{} end
   local hits = {}
-  for i, p in ipairs(load("publikationer").publikationer) do
-    if (typ == "" or S(p.typ) == typ) and (not utvald or (p.utvald and S(p.utvald) == "true")) then
+  for i, p in ipairs(R.nycklar(load("publikationer").publikationer)) do
+    if (typ == "" or S(p.typ) == typ) and (not utvald or (p.utvald and S(p.utvald) == "true")) and (not bara or bara[p.nyckel] ~= nil) then
+      if bara then bara[p.nyckel] = true end
       hits[#hits + 1] = {p = p, y = tonumber(S(p.ar or "")) or 9999, i = i}
     end
+  end
+  for k, funnen in pairs(bara or {}) do
+    if not funnen then error("Ingen publikation har nyckeln " .. k .. " (se delat/publikationer.yml och Referens på publikationssidan)", 0) end
   end
   table.sort(hits, function(a, b) if a.y ~= b.y then return a.y > b.y end return a.i < b.i end)
   if #hits == 0 then return pandoc.Para(L.tom) end
@@ -131,7 +184,8 @@ local function publikationer(args, kw, meta)
     if p.forlag then lagg(inl(p.forlag, l)) end
     if p.sidor then lagg(", ", L.s, S(p.sidor)) end
     lagg(".")
-    if quarto.doc.is_format("typst") then body:insert(pandoc.Para(allaforfattare(p.forfattare, L)))
+    -- Startsidans urval visar "Med ...". Publikationssidan och CV:t visar alla författare i ordning.
+    if not utvald then body:insert(pandoc.Div({pandoc.Para(allaforfattare(p.forfattare, L))}, pandoc.Attr("", {"forfattare"})))
     elseif med then body:insert(pandoc.Para(L.med .. " " .. med)) end
     body:insert(pandoc.Div({pandoc.Para(rad)}, pandoc.Attr("", {"kalla"})))
     if p.utmarkelse and not quarto.doc.is_format("typst") then
@@ -139,6 +193,10 @@ local function publikationer(args, kw, meta)
     end
     local lk = not quarto.doc.is_format("typst") and links{{forl and L.bok or L.pub, url}, {url and L.fri or L.pdf, pdf}, {L.wp, wp}, {L.data, p.data}, {L.kod, p.kod}, {L.diva, not mal2 and diva or nil}}
     if lk then body:insert(lk) end
+    if not utvald and quarto.doc.is_format("html") then
+      body:extend{referens(p, l, L, S(meta.webbadress))}
+      if not harskript then quarto.doc.include_text("after-body", SKRIPT); harskript = true end
+    end
     -- Hela listan är tät, urvalet på startsidan luftigare
     out:extend(row(inl(p.ar, l), body, not utvald and "tat" or nil))
   end
@@ -177,9 +235,64 @@ local function projekt(args, kw, meta)
   return out
 end
 
+-- Pågående studier som inte hör till ett visst projekt. Rubriken skrivs bara ut när
+-- studier.yml har något att visa, så att sidan aldrig får ett tomt avsnitt.
+local function studier(args, kw, meta)
+  local l = lang(meta); local L = label[l]
+  local lista = load("studier").studier
+  if pandoc.utils.type(lista) ~= "List" or #lista == 0 then return pandoc.Blocks{} end
+  local out = pandoc.Blocks{pandoc.Header(2, L.studier)}
+  for _, p in ipairs(lista) do
+    local wp = adress(p.wp, l, meta)
+    local t = inl(p.titel, l)
+    local body = pandoc.Blocks{pandoc.Para{pandoc.Span(wp and {pandoc.Link(t, wp)} or t, pandoc.Attr("", {"titel"}))}}
+    body:insert(pandoc.Para(allaforfattare(p.forfattare, L)))
+    if p.text then body:insert(pandoc.Para(inl(p.text, l))) end
+    local lk = links{{L.wp, wp}}
+    if lk then body:insert(lk) end
+    out:extend(row(inl(p.status, l), body))
+  end
+  return out
+end
+
+-- Data, R-paket och andra resurser ur resurser.yml
+local function resurser(args, kw, meta)
+  local l = lang(meta); local L = label[l]
+  local out = pandoc.Blocks{}
+  for _, p in ipairs(load("resurser").resurser) do
+    local n = inl(p.namn, l)
+    local body = pandoc.Blocks{pandoc.Header(2, n), pandoc.Para(inl(p.text, l))}
+    local lk = links{{L.webb, p.webb}, {L.data, p.data}, {"GitHub", p.github}}
+    if lk then body:insert(lk) end
+    local delar = pandoc.Blocks{pandoc.Div(body)}
+    if p.logo then
+      delar:insert(1, pandoc.Plain{pandoc.Image({pandoc.Str(S(n) .. " " .. L.logo)}, (l == "en" and "../" or "") .. S(p.logo))})
+    end
+    out:insert(pandoc.Div(delar, pandoc.Attr("", {"resurs", p.logo and "paket" or nil})))
+  end
+  return out
+end
+
+-- CV:ts projektlista ur projekt.yml: senast påbörjade först, med Richards roll.
+local function cvprojekt(l)
+  local L, ut = label[l], {}
+  for i, p in ipairs(load("projekt").projekt) do
+    local jag = S(p.ledare) == JAG
+    local r = pandoc.Inlines{}
+    if p.cvtext then add(r, inl(p.cvtext, l)); r:insert(pandoc.Space()) end
+    if not jag then r:extend{pandoc.Str(L.led .. ": " .. S(p.ledare) .. "."), pandoc.Space()} end
+    r:insert(pandoc.Str(L.fin .. ": ")); add(r, inl(p.finansiar, l)); r:insert(pandoc.Str("."))
+    ut[#ut + 1] = {period = p.period, vad = pandoc.Inlines(jag and L.led or L.delt), var = p.namn, text = r,
+                   start = tonumber(S(p.period):match("%d%d%d%d")) or 0, i = i}
+  end
+  table.sort(ut, function(a, b) if a.start ~= b.start then return a.start > b.start end return a.i < b.i end)
+  return ut
+end
+
 local function cv(args, kw, meta)
   local l = lang(meta); local out = pandoc.Blocks{}
-  for _, p in ipairs(load("cv")[S(args[1])] or {}) do
+  local del = S(args[1])
+  for _, p in ipairs(del == "forskningsprojekt" and cvprojekt(l) or load("cv")[del] or {}) do
     local r = pandoc.Inlines{pandoc.Strong(inl(p.vad, l))}
     if p.var then r:extend{pandoc.Str(","), pandoc.Space()}; add(r, inl(p.var, l)) end
     local body = pandoc.Blocks{pandoc.Para(r)}
@@ -210,7 +323,16 @@ local function profiler(args, kw, meta)
     h[#h + 1] = '<li><a href="' .. S(inl(p.url, l)) .. '">' .. svg .. "<span>" .. S(inl(p.namn, l)) .. "</span></a></li>"
   end
   h[#h + 1] = "</ul>"
+  -- Uppgifter om personen för sökmotorer (schema.org), med länkarna ovan som "samma person".
+  local samma = {}
+  for _, p in ipairs(load("profiler").profiler) do
+    local u = S(inl(p.url, l)); if u:match("^https") then samma[#samma + 1] = u end
+  end
+  quarto.doc.include_text("in-header", '<script type="application/ld+json">' .. quarto.json.encode({
+    ["@context"] = "https://schema.org", ["@type"] = "Person", name = JAG, jobTitle = label[l].titel,
+    affiliation = {["@type"] = "CollegeOrUniversity", name = label[l].univ},
+    url = S(meta.webbadress) .. (l == "sv" and "/" or "/en/"), sameAs = samma}) .. "</script>")
   return pandoc.RawBlock("html", table.concat(h))
 end
 
-return {profiler = profiler, antal = antal, publikationer = publikationer, projekt = projekt, cv = cv}
+return {profiler = profiler, profil = profil, antal = antal, publikationer = publikationer, projekt = projekt, studier = studier, resurser = resurser, bibtex = bibtex, cv = cv}

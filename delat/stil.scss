@@ -27,7 +27,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #e0a83a; outline-offs
 // Menyn göms när man rullar ner och kommer tillbaka när man rullar uppåt.
 #quarto-header { background: $body-bg; }
 #quarto-header:focus-within { transform: none; }
-.navbar { font-size: 1rem; padding: .6rem 0; }
+#quarto-header .navbar { font-size: 1rem; padding: .6rem 0; }
 .navbar > .container-fluid { max-width: $grans; padding: 0 1.5rem; }
 .navbar-title { font-weight: 700; }
 .navbar .nav-link { min-height: 44px; display: flex; align-items: center; }
@@ -48,17 +48,17 @@ body:has(.intro) #quarto-header:not(.headroom--not-top)::after { display: none; 
 // Startsidan
 .inre { max-width: $grans; margin: auto; padding: 0 1.5rem; }
 #quarto-content > .intro { padding: 1.8rem 0 0; border-bottom: 3px solid $petrol; }
-.intro { --namn: clamp(2.8rem, 6.6vw, 4.9rem); }
+.intro { --namn: clamp(2.6rem, 6vw, 4.3rem); }
 .intro > .inre { display: grid; grid-template-columns: minmax(0,1fr) 240px; gap: 3.5rem; align-items: start; padding-bottom: 2.6rem; }
 .intro section, .intro .inre > * { margin: 0; padding: 0; min-width: 0; }
 .intro h1 { font-size: var(--namn); line-height: 1; letter-spacing: -.025em; margin: 0 0 1.3rem; }
-.intro p { font-size: 1.18rem; line-height: 1.5; max-width: 35em; margin-bottom: .8rem; }
+.intro p { font-size: 1.1rem; line-height: 1.5; max-width: 35em; margin-bottom: .8rem; }
 // Porträttet: stående ram i höjd med första stycket. Ett frilagt foto får tonen
 // bakom sig, ett vanligt foto fyller hela ramen.
 .intro .inre > .portratt { margin-top: calc(var(--namn) + 1.65rem); line-height: 0; background: $portratton; }
 .portratt img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; }
 
-.profiler { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 1rem 0 0; padding: 0; }
+.profiler { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1rem; margin: 1rem 0 0; padding: 0; }
 .profiler a { display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; color: $petrol; font-weight: 500; text-decoration: none; }
 .profiler a:hover { text-decoration: underline; }
 .profiler svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
@@ -93,7 +93,14 @@ body:has(.intro) #quarto-header:not(.headroom--not-top)::after { display: none; 
 .tat .titel { font-size: 1.12rem; line-height: 1.3; }
 .tat .titel a { color: $petrol; }
 .tat .lankar a { font-size: .92rem; padding: .15rem 0; margin-right: 1rem; }
-@media (pointer: coarse) { .tat .lankar a { min-width: 44px; padding: .55rem 0; } }
+.tat .vad > .ref { flex: 0 1 auto; }
+.tat .vad > .lankar + .ref { margin-left: -1.1rem; }
+.refknapp, .kopiera { border: 0; background: none; padding: .15rem 0; font: inherit; text-align: left; font-size: .92rem; color: $dov; text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: .18em; cursor: pointer; }
+.refknapp:hover, .kopiera:hover, .refknapp[aria-expanded="true"] { color: $petrol; text-decoration-style: solid; }
+.tat .vad > .refruta { order: 2; background: $ton; padding: .8rem 1rem .6rem; margin: .5rem 0 .3rem; font-size: .92rem; min-width: 0; }
+.refruta p { overflow-wrap: anywhere; }
+.refruta pre { margin: .7rem 0 0; font-size: .8rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (pointer: coarse) { .tat .lankar a, .refknapp, .kopiera { min-width: 44px; padding: .55rem 0; } }
 
 // Utfällbar lista
 .utfall { border-top: 1px solid $linje; }
@@ -119,6 +126,11 @@ footer.footer .nav-footer { border-top: 1px solid $linje; color: $dov; font-size
 .nav-footer p { margin: 0; display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 .nav-footer a { color: $petrol; display: inline-flex; align-items: center; min-height: 40px; }
 
+// Kontaktlänkarna: en rad när de får plats, annars tre och tre eller två och två,
+// så att ingen hamnar ensam på sista raden.
+@media (max-width: 1070px) { .profiler { display: grid; grid-template-columns: repeat(3, max-content); gap: 0 1.6rem; } }
+@media (max-width: 470px) { .profiler { grid-template-columns: repeat(2, max-content); } }
+@media (max-width: 400px) { .profiler { display: flex; gap: 0 1rem; } }
 @media (max-width: 991px) { .rutnat > .inre { grid-template-columns: minmax(0,1fr); } }
 @media (max-width: 800px) {
   h2, .h2 { font-size: 1.65rem; }
@@ -135,6 +147,10 @@ footer.footer .nav-footer { border-top: 1px solid $linje; color: $dov; font-size
 .paket { display: grid; grid-template-columns: 200px minmax(0,1fr); gap: 2.5rem; align-items: center; }
 .paket img { width: 100%; height: auto; }
 .paket h2 { margin-top: 0; }
+.resurs { padding: 1.8rem 0; border-top: 1px solid $linje; }
+.resurs.paket { grid-template-columns: 140px minmax(0,1fr); gap: 2rem; }
+.resurs p { max-width: 38em; }
+.resurs h2 { margin-top: 0; }
 .falt .paket p { font-size: 1.15rem; max-width: 36em; }
 h3, .h3 { font-size: 1.45rem; margin-top: 2.2rem; }
-@media (max-width: 700px) { .paket { grid-template-columns: minmax(0,1fr); gap: 1.4rem; } .paket img { width: 140px; } }
+@media (max-width: 700px) { .paket { grid-template-columns: minmax(0,1fr); gap: 1.4rem; } .paket img { width: 140px; } .resurs.paket { grid-template-columns: minmax(0,1fr); gap: 1rem; } .resurs.paket img { width: 110px; } }

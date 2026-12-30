@@ -1,41 +1,10 @@
 ---
 title: "Data och program"
 andra-spraket: en/data.html
+open-graph:
+  description: "Data, R-paket och andra forskningsresurser av Richard Öhrvall, bland annat swelections med data om svenska val sedan 2002."
 ---
 
-::: {.paket}
-```{=html}
-<img src="bilder/swelections.png" alt="swelections logotyp" width="480" height="540">
-```
+Data, R-paket och andra forskningsresurser som jag utvecklar.
 
-::: {}
-## swelections
-
-swelections är en samlad och harmoniserad källa till data om svenska val sedan 2002, från hela landet ner till valdistrikt. Den innehåller resultat, mandat, kandidater och personröster i ett enhetligt format, även äldre uppgifter vars originalfiler har ändrats eller försvunnit från webben. Data används enklast genom R-paketet med samma namn.
-
-::: {.lankar}
-[Paketets webbplats](https://richardohrvall.github.io/swelections/) [Kom igång](https://richardohrvall.github.io/swelections/articles/swelections.html) [GitHub](https://github.com/richardohrvall/swelections)
-:::
-:::
-:::
-
-### Vad som ingår
-
-- Val till riksdag, region- och kommunfullmäktige och Europaparlamentet från 2002, folkomröstningen om euron 2003 och fem omval.
-- Resultat, mandat, kandidater, personröster, valda och ersättare. Vad som finns varierar mellan valen.
-- Nivåer från hela landet ner till valdistrikt.
-- Funktioner och kolumnnamn på både svenska och engelska.
-
-### Källor
-
-Data bygger på material från Valmyndigheten och Statistiska centralbyrån (SCB). Hur materialet har bearbetats beskrivs under [källor och metod](https://richardohrvall.github.io/swelections/articles/sources-methodology.html). swelections är under aktiv utveckling, så funktioner och datastruktur kan ändras.
-
-### Installera och prova
-
-```r
-install.packages(c("remotes", "nanoparquet"))
-remotes::install_github("richardohrvall/swelections")
-
-library(swelections)
-valresultat(ar = 2022, val = "RD", niva = "riket")
-```
+{{< resurser >}}

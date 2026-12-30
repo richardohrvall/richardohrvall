@@ -1,11 +1,15 @@
 ---
 title: "Projekt"
 andra-spraket: en/projects.html
+open-graph:
+  description: "Pågående och avslutade forskningsprojekt om bland annat geografisk polarisering, lobbying och korruption i kommuner samt vaccinskepsis."
 ---
 
 ## Pågående projekt
 
 {{< projekt status=pagaende >}}
+
+{{< studier >}}
 
 ## Avslutade projekt
 

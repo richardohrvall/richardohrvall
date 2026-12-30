@@ -1,6 +1,8 @@
 ---
 pagetitle: "Richard Öhrvall"
 andra-spraket: en/index.html
+open-graph:
+  description: "Richard Öhrvall är universitetslektor i statsvetenskap vid Linköpings universitet. Forskning om valdeltagande, politiskt beteende, social tillit, korruption och lokal demokrati."
 page-layout: custom
 ---
 
@@ -9,11 +11,11 @@ page-layout: custom
 ::: {}
 # Richard Öhrvall {.unnumbered}
 
-Jag är universitetslektor vid [Centrum för kommunstrategiska studier](https://liu.se/medarbetare/ricoh86), Linköpings universitet, och doktor i statsvetenskap. Min forskning handlar framför allt om valdeltagande, politiskt beteende, social tillit, korruption, lokal demokrati och geografisk polarisering.
+Jag är universitetslektor i statsvetenskap vid [Centrum för kommunstrategiska studier](https://liu.se/medarbetare/ricoh86), Linköpings universitet. Min forskning handlar framför allt om valdeltagande, politiskt beteende, social tillit, korruption, lokal demokrati och geografisk polarisering. Den är huvudsakligen kvantitativ och bygger ofta på enkät- och registerdata. För statistisk analys använder jag främst statistikprogrammet R.
 
-Tidigare arbetade jag i många år på SCB, med undersökningar om val, väljare och förtroendevalda, och jag har även en kandidatexamen i statistik. Jag har stor vana att arbeta med olika sorters datamaterial, inte minst enkätundersökningar och registerdata, och med olika statistikprogram. Oftast använder jag R.
+Under många år arbetade jag på SCB. Där ansvarade jag för undersökningar om val, väljare och förtroendevalda och arbetade med projekt i olika länder, bland annat Armenien, Kambodja och Kina. Jag har även en kandidatexamen i statistik.
 
-Undervisningen handlar främst om svensk politik och kvantitativa metoder. Vid Linköpings universitet har jag undervisat studenter i bland annat statsvetenskap, socialt arbete, globala studier, samhälls- och kulturanalys och Computational Social Science, från grundnivå till forskarutbildning. Jag har varit kursansvarig för bland annat kurser i svensk politik, jämförande politik och statistisk modellering, och handleder på kandidat-, master- och doktorandnivå.
+Jag undervisar främst i svensk politik och kvantitativa metoder. Vid Linköpings universitet har jag undervisat från grundnivå till forskarutbildning, för studenter i bland annat statsvetenskap, socialt arbete, globala studier, samhälls- och kulturanalys och Computational Social Science. Jag har varit kursansvarig för bland annat kurser i svensk politik, jämförande politik och statistisk modellering samt för masteruppsatser, och jag handleder på kandidat-, master- och doktorandnivå.
 
 {{< profiler >}}
 :::
@@ -59,7 +61,7 @@ Ett urval av böcker och artiklar.
 
 swelections är en samlad och harmoniserad källa till data om svenska val sedan 2002, från hela landet ner till valdistrikt. Den innehåller resultat, mandat, kandidater och personröster i ett enhetligt format, även äldre uppgifter vars originalfiler har ändrats eller försvunnit från webben.
 
-[Mer om swelections](data.qmd){.knapp}
+[Webbplats för swelections](https://richardohrvall.github.io/swelections/){.knapp}
 :::
 :::
 ::::
