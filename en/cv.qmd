@@ -12,7 +12,7 @@ format:
 ---
 
 ```{=typst}
-#cvhuvud("Richard Öhrvall", "Associate Professor, Centre for Local Government Studies, Linköping University", "richard.ohrvall@liu.se", "richardohrvall.rbind.io/en", "0000-0002-0806-5664", "Updated")
+#cvhuvud("Richard Öhrvall", "Associate Professor, Centre for Local Government Studies, Linköping University", "richard.ohrvall@liu.se", "richardohrvall.com/en", "0000-0002-0806-5664", "Updated")
 ```
 
 ## Employment

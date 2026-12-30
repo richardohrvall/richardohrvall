@@ -1,5 +1,5 @@
 # Byt adress här när en egen domän är på plats.
-webbadress: "https://richardohrvall.rbind.io"
+webbadress: "https://richardohrvall.com"
 shortcodes: [../delat/innehall.lua]
 filters: [../delat/sprak.lua]
 format:

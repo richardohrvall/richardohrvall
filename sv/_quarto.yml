@@ -15,7 +15,7 @@ metadata-files: [../delat/format.yml]
 
 website:
   title: "Richard Öhrvall"
-  site-url: "https://richardohrvall.rbind.io"
+  site-url: "https://richardohrvall.com"
   search: false
   navbar:
     left:
@@ -31,7 +31,7 @@ website:
         text: "Data och program"
     right:
       - text: "English"
-        href: "https://richardohrvall.rbind.io/en/"
+        href: "https://richardohrvall.com/en/"
   page-footer:
     left: "© Richard Öhrvall"
     right: "[richard.ohrvall@liu.se](mailto:richard.ohrvall@liu.se) [Linköpings universitet](https://liu.se/medarbetare/ricoh86)"

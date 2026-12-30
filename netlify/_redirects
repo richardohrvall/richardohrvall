@@ -1,11 +1,11 @@
 # Vidarebefordran från den gamla rbind-adressen. Används inte förrän mappen
 # netlify/ läggs upp hos Netlify, när den nya adressen fungerar.
-/cv/cv_richard_ohrvall_sv.pdf  https://NY-ADRESS/cv.pdf                 301!
-/cv/cv_richard_ohrvall_en.pdf  https://NY-ADRESS/en/cv.pdf              301!
-/sv/publication/*              https://NY-ADRESS/publikationer.html     301!
-/en/publication/*              https://NY-ADRESS/en/publications.html   301!
-/sv/project/*                  https://NY-ADRESS/projekt.html           301!
-/en/project/*                  https://NY-ADRESS/en/projects.html       301!
-/pdf/*                         https://NY-ADRESS/pdf/:splat             301!
-/en/*                          https://NY-ADRESS/en/                    301!
-/*                             https://NY-ADRESS/                       301!
+/cv/cv_richard_ohrvall_sv.pdf  https://richardohrvall.com/cv.pdf                 301!
+/cv/cv_richard_ohrvall_en.pdf  https://richardohrvall.com/en/cv.pdf              301!
+/sv/publication/*              https://richardohrvall.com/publikationer.html     301!
+/en/publication/*              https://richardohrvall.com/en/publications.html   301!
+/sv/project/*                  https://richardohrvall.com/projekt.html           301!
+/en/project/*                  https://richardohrvall.com/en/projects.html       301!
+/pdf/*                         https://richardohrvall.com/pdf/:splat             301!
+/en/*                          https://richardohrvall.com/en/                    301!
+/*                             https://richardohrvall.com/                       301!
