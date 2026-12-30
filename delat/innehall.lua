@@ -6,9 +6,9 @@ local S = pandoc.utils.stringify
 local base = quarto.project.directory .. "/../delat/"
 local R = dofile(base .. "referens.lua")
 local label = {
-  sv = {webb="Webbplats", logo="logotyp", ref="Referens", kopiera="Kopiera", kopbib="Kopiera BibTeX", klart="Kopierat", hela="Hela listan som BibTeX", bibfil="publikationer.bib", och=" och ", red="(red.)", red1="(red.)", i="I ", s="s.\u{a0}", diva="Mer information", pub="Publicerad version", bok="Förlagets sida", fri="Fritt tillgänglig", wp="Working paper", pdf="PDF", data="Data", kod="Programkod",
+  sv = {webb="Webbplats", logo="logotyp", ref="Referens", kopiera="Kopiera", kopbib="Kopiera BibTeX", klart="Kopierat", hela="Hela listan som BibTeX", bibfil="publikationer.bib", och=" och ", red="(red.)", red1="(red.)", i="I ", s="s.\u{a0}", diva="Mer information", pub="Publicerad version", pubfri="Publicerad version (fritt tillgänglig)", bok="Förlagets sida", fri="Fritt tillgänglig", wp="Working paper", pdf="PDF", data="Data", kod="Programkod",
         led="Projektledare", delt="Deltagande forskare", studier="Pågående studier", titel="Universitetslektor i statsvetenskap", univ="Linköpings universitet", med="Med", fin="Finansiering", url="Projektsida", tom="Inga poster ännu."},
-  en = {webb="Website", logo="logo", ref="Cite", kopiera="Copy", kopbib="Copy BibTeX", klart="Copied", hela="Full list as BibTeX", bibfil="publications.bib", och=" and ", red="(eds)", red1="(ed.)", i="In ", s="pp.\u{a0}", diva="Details", pub="Published version", bok="Publisher’s page", fri="Open access", wp="Working paper", pdf="PDF", data="Data", kod="Code",
+  en = {webb="Website", logo="logo", ref="Cite", kopiera="Copy", kopbib="Copy BibTeX", klart="Copied", hela="Full list as BibTeX", bibfil="publications.bib", och=" and ", red="(eds)", red1="(ed.)", i="In ", s="pp.\u{a0}", diva="Details", pub="Published version", pubfri="Published version (open access)", bok="Publisher’s page", fri="Open access", wp="Working paper", pdf="PDF", data="Data", kod="Code",
         led="Principal investigator", delt="Participating researcher", studier="Work in progress", titel="Associate Professor of Political Science", univ="Linköping University", med="With", fin="Funding", url="Project page", tom="No entries yet."}
 }
 
@@ -191,7 +191,9 @@ local function publikationer(args, kw, meta)
     if p.utmarkelse and not quarto.doc.is_format("typst") then
       body:insert(pandoc.Div({pandoc.Para(inl(p.utmarkelse, l))}, pandoc.Attr("", {"utmarkelse"})))
     end
-    local lk = not quarto.doc.is_format("typst") and links{{forl and L.bok or L.pub, url}, {url and L.fri or L.pdf, pdf}, {L.wp, wp}, {L.data, p.data}, {L.kod, p.kod}, {L.diva, not mal2 and diva or nil}}
+    -- Är den publicerade versionen fri att läsa (oppen: true) räcker en länk, annars visas den fria kopian bredvid
+    local oppen = url and not forl and p.oppen and S(p.oppen) == "true"
+    local lk = not quarto.doc.is_format("typst") and links{{forl and L.bok or oppen and L.pubfri or L.pub, url}, {url and L.fri or L.pdf, not oppen and pdf or nil}, {L.wp, wp}, {L.data, p.data}, {L.kod, p.kod}, {L.diva, not mal2 and diva or nil}}
     if lk then body:insert(lk) end
     if not utvald and quarto.doc.is_format("html") then
       body:extend{referens(p, l, L, S(meta.webbadress))}

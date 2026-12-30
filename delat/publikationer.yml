@@ -9,6 +9,9 @@
 # i        tidskrift;  detaljer: volym, nummer, sidor
 # bok, red, sidor   för kapitel;  forlag: ort och förlag
 # doi / url   publicerad version       wp    working paper
+# oppen: true   den publicerade versionen är fri att läsa hos tidskriften eller förlaget. Då visas en enda länk,
+#          "Publicerad version (fritt tillgänglig)". Fältet pdf visas inte men får stå kvar. Kontrollera först
+#          hos tidskriften. Utan fältet visas "Publicerad version" och, om pdf finns, "Fritt tillgänglig".
 # forlagssida   länk till bokens sida hos förlaget, i stället för doi / url
 #          typ wp är bara för opublicerade working papers
 # pdf      fil i mappen pdf/ eller extern länk
@@ -29,6 +32,7 @@ publikationer:
     i: "Journal of Elections, Public Opinion & Parties"
     detaljer: "35(1): 115–144"
     doi: "10.1080/17457289.2023.2292672"
+    pdf: "https://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-200665"   # posten i DiVA, där preprinten finns
     diva: 200665
 
   - typ: artikel
@@ -38,6 +42,7 @@ publikationer:
     i: "Political Studies"
     detaljer: "72(4): 1591–1608"
     doi: "10.1177/00323217231216305"
+    oppen: true
     pdf: "https://www.diva-portal.org/smash/get/diva2:1824288/FULLTEXT01.pdf"
     diva: 199923
 
@@ -49,23 +54,25 @@ publikationer:
     i: "Rural Sociology"
     detaljer: "88(4): 1033–1068"
     doi: "10.1111/ruso.12509"
+    oppen: true
     pdf: "https://www.diva-portal.org/smash/get/diva2:1788739/FULLTEXT01.pdf"
     diva: 196998
 
   - typ: artikel
     ar: 2022
     titel: "Birth Order and Voter Turnout"
-    utvald: true
     forfattare: ["Bernt Bratsberg", "Christopher T. Dawes", "Andreas Kotsadam", "Karl-Oskar Lindgren", "Richard Öhrvall", "Sven Oskarsson", "Oddbjørn Raaum"]
     i: "British Journal of Political Science"
     detaljer: "52(1): 475–482"
     doi: "10.1017/S0007123419000826"
+    oppen: true
     pdf: "https://uu.diva-portal.org/smash/get/diva2:1512643/FULLTEXT01.pdf"
     diva: 168490
 
   - typ: artikel
     ar: 2021
     titel: "Big Brother Sees You, but Does He Rule You? The Relationship between Birth Order and Political Candidacy"
+    utvald: true
     forfattare: ["Sven Oskarsson", "Christopher T. Dawes", "Karl-Oskar Lindgren", "Richard Öhrvall"]
     i: "Journal of Politics"
     detaljer: "83(3): 1158–1162"
@@ -103,6 +110,7 @@ publikationer:
     i: "Public Choice"
     detaljer: "172(3–4): 483–500"
     doi: "10.1007/s11127-017-0458-4"
+    oppen: true
     wp: "https://ifn.se/en/publications/working-papers/2011-2020/2012/938/"
     diva: 140016
 
@@ -113,6 +121,7 @@ publikationer:
     i: "Surveyjournalen"
     detaljer: "3(1): 17–34"
     doi: "10.15626/sj.20163102"
+    oppen: true
     diva: 138835
 
   - typ: artikel
@@ -132,6 +141,7 @@ publikationer:
     i: "Statsvetenskaplig tidskrift"
     detaljer: "117(4): 555–585"
     url: "https://journals.lub.lu.se/st/article/view/15577"
+    oppen: true
     diva: 126181
 
   - typ: artikel
@@ -188,6 +198,7 @@ publikationer:
     i: "Statsvetenskaplig tidskrift"
     detaljer: "114(2): 185–205"
     url: "https://journals.lub.lu.se/st/article/view/8410"
+    oppen: true
     diva: 79318
 
   - typ: artikel
@@ -209,6 +220,7 @@ publikationer:
     i: "Statsvetenskaplig tidskrift"
     detaljer: "126(5): 983–1004"
     url: "https://journals.lub.lu.se/st/article/view/27485"
+    oppen: true
     diva: 212596
 
   - typ: redaktion
@@ -218,6 +230,7 @@ publikationer:
     i: "Statsvetenskaplig tidskrift"
     detaljer: "126(5): 889–900"
     url: "https://journals.lub.lu.se/st/sv/article/view/27480"
+    oppen: true
     diva: 213086
 
   - typ: redaktion
@@ -227,14 +240,17 @@ publikationer:
     i: "Statsvetenskaplig tidskrift"
     detaljer: "122(5): 127–139"
     url: "https://journals.lub.lu.se/st/article/view/22216"
+    oppen: true
     diva: 170883
 
   - typ: redaktion
     ar: 2018
-    titel: "Korruptionen i Sverige har underskattats"
+    titel: "Korruption i Sverige har underskattats"
     forfattare: ["Andreas Bergh", "Gissur Ó. Erlingsson", "Richard Öhrvall"]
     i: "Ekonomisk Debatt"
     detaljer: "46(2): 63–65"
+    url: "https://www.nationalekonomi.se/artikel/korruption-i-sverige-har-underskattats/"
+    oppen: true
     diva: 149897
 
   - typ: redaktion
@@ -286,6 +302,7 @@ publikationer:
     titel: "Growing into Voting: Election Turnout among Young People and Habit Formation"
     forlag: {sv: "Doktorsavhandling i statsvetenskap, Linköpings universitet", en: "PhD thesis in political science, Linköping University"}
     doi: "10.3384/diss.diva-150169"
+    oppen: true
     pdf: "https://liu.diva-portal.org/smash/get/diva2:1238886/FULLTEXT01.pdf"
     diva: 150169
 
@@ -308,6 +325,8 @@ publikationer:
     bok: "Kommunerna och hållbar utveckling: Demokrati, välfärd och lokal utveckling"
     forlag: "Norrköping: Centrum för kommunstrategiska studier"
     sidor: "25–37"
+    url: "https://liu.diva-portal.org/smash/get/diva2:1723005/FULLTEXT02.pdf"
+    oppen: true
     diva: 190837
 
   - typ: kapitel
@@ -372,6 +391,7 @@ publikationer:
     bok: "Omstritt omval"
     forlag: "Göteborg: SOM-institutet"
     sidor: "55–66"
+    pdf: "https://www.gu.se/sites/default/files/2020-05/Omstritt%20omval%20hela%20boken.pdf#page=57"   # hela boken, öppnas vid kapitlet
     diva: 124376
 
   - typ: kapitel
@@ -472,6 +492,7 @@ publikationer:
     forfattare: ["Andreas Bergh", "Gissur Ó. Erlingsson", "Mats Sjölin", "Richard Öhrvall"]
     forlag: {sv: "Rapport 2013:2. Expertgruppen för studier i offentlig ekonomi (ESO). Stockholm: Fritzes", en: "Report 2013:2. Expertgruppen för studier i offentlig ekonomi (ESO). Stockholm: Fritzes"}
     url: "https://eso.expertgrupp.se/rapporter/20132-allman-nytta-eller-egen-vinning/"
+    oppen: true
     pdf: "pdf/2013_bergh_erlingsson_sjolin_ohrvall.pdf"
     diva: 91035
 
@@ -588,6 +609,7 @@ publikationer:
     i: "Qvintensen"
     detaljer: "nr 1, s. 30–31"
     url: "https://statistikframjandet.se/qvintensen-artiklar/valstatistikens-langa-linjer/"
+    oppen: true
 
   - typ: popular
     ar: 2022
@@ -595,6 +617,7 @@ publikationer:
     red: ["Niklas Bolin", "Kajsa Falasca", "Marie Grusell", "Lars Nord"]
     bok: "Snabbtänkt 2.0 22: reflektioner från valet 2022 av ledande forskare"
     forlag: "Sundsvall: Mittuniversitetet"
+    pdf: "https://www.miun.se/globalassets/forskning/center-och-institut/demicom/snabbtankt_2022_12okt.pdf"   # hela rapporten
     diva: 191611
 
   - typ: popular
@@ -605,6 +628,7 @@ publikationer:
     bok: "Snabbtänkt: reflektioner från valet 2018 av ledande forskare"
     forlag: "Sundsvall: Mittuniversitetet"
     sidor: "42–43"
+    pdf: "https://www.diva-portal.org/smash/get/diva2:1280157/FULLTEXT01.pdf"   # hela rapporten
     diva: 184629
 
   - typ: popular

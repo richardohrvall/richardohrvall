@@ -29,7 +29,7 @@ Läs `README.md` först. Där står vad som ändras i vilken fil, hur man förha
 ## Publikationer
 
 - Fältet `forfattare` har alla författare i publikationens ordning. Publikationssidan och CV:t visar alla i den ordningen med Richards namn i fetstil. Bara urvalet på startsidan visar "Med ..." utan Richard.
-- Länkarna är textlänkar, inte knappar: Publicerad version, Förlagets sida (böcker), Fritt tillgänglig, Working paper, PDF. "Mer information" visas bara när andra länkar saknas. Namnen finns på båda språken i `delat/innehall.lua`.
+- Länkarna är textlänkar, inte knappar: Publicerad version, Förlagets sida (böcker), Fritt tillgänglig, Working paper, PDF. Är texten fri att läsa hos tidskriften (`oppen: true`, efter kontroll där) visas i stället en enda länk: Publicerad version (fritt tillgänglig). "Mer information" visas bara när andra länkar saknas. Namnen finns på båda språken i `delat/innehall.lua`.
 - Typen `wp` är bara för opublicerade working papers. Till en publicerad text anges det i fältet `wp`.
 - Referenser, BibTeX och exporten (`exportera.sh`) skapas ur `publikationer.yml` av `delat/referens.lua`. Skriv dem inte för hand. Dubbla efternamn utan bindestreck läggs i listan överst i den filen.
 - `utvald: true` styr urvalet på startsidan. Ändra det bara när Richard ber om det.
