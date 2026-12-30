@@ -9,11 +9,11 @@ page-layout: custom
 ::: {}
 # Richard Öhrvall {.unnumbered}
 
-I am an Associate Professor at the [Centre for Local Government Studies](https://liu.se/en/employee/ricoh86), Linköping University, and hold a PhD in political science. My research covers voter turnout, political behaviour, social trust, corruption and local democracy and, more recently, political polarization between urban and rural areas.
+I am an Associate Professor at the [Centre for Local Government Studies](https://liu.se/en/employee/ricoh86), Linköping University, and hold a PhD in political science. My research focuses on voter turnout, political behaviour, social trust, corruption, local democracy and geographical polarisation.
 
-In addition to my PhD, I hold a BSc in Statistics from Stockholm University. From 2001 to 2021 I was employed at Statistics Sweden, where I was responsible for surveys on elections, voters and elected representatives.
+Previously, I worked for many years at Statistics Sweden on surveys of elections, voters and elected representatives, and I also hold a BSc in Statistics. I have extensive experience of working with different kinds of data, not least surveys and register data, and with a range of statistical software. Most of the time I use R.
 
-I mainly teach quantitative methods and work mostly in R and Stata.
+My teaching is mainly in Swedish politics and quantitative methods. At Linköping University I have taught students in political science, social work, global studies, social and cultural analysis, and computational social science, among other subjects, from undergraduate to doctoral level. I have been course director for courses in Swedish politics, comparative politics and statistical modelling, among others, and I supervise at bachelor’s, master’s and doctoral level.
 
 {{< profiler >}}
 :::
@@ -57,22 +57,9 @@ A selection of books and articles.
 ::: {}
 ## Data and software
 
-swelections is an R package that brings together and harmonises Swedish election data from the Swedish Election Authority and Statistics Sweden.
+swelections is a comprehensive, harmonised source of data on Swedish elections since 2002, from the national level down to voting districts. It covers results, seats, candidates and preference votes in a consistent format, including older data whose original files have changed or disappeared from the web.
 
 [More about swelections](data.qmd){.knapp}
 :::
-:::
-::::
-
-:::: {.falt .petrol}
-::: {.inre}
-## Contact
-
-Centre for Local Government Studies (CKS)\
-Department of Culture and Society (IKOS)\
-Linköping University, Campus Norrköping, Sweden
-
-[richard.ohrvall@liu.se](mailto:richard.ohrvall@liu.se)\
-[Profile at Linköping University](https://liu.se/en/employee/ricoh86)
 :::
 ::::

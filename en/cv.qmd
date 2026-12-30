@@ -33,7 +33,11 @@ format:
 
 ## Teaching
 
-I have taught quantitative methods at bachelor’s and master’s level at Linköping University since 2014, including lectures, seminars and computer labs. I have been course director for courses in Swedish politics and comparative politics, and for Discrete Choice Modelling, part of the master’s programme in Computational Social Science at the Institute for Analytical Sociology (IAS). I have also supervised bachelor’s and master’s theses in political science.
+I have taught at Linköping University since 2014, from undergraduate to doctoral level. My teaching has mainly been in quantitative methods and Swedish politics, but also in public administration, political theory and social policy, among other subjects. Besides political science, I have taught on the programme in Social Work, the bachelor’s programmes in Global Studies and in Social and Cultural Analysis, and the master’s programme in Computational Social Science. I have also taught at the national methods workshop for doctoral students in political science (*Nationella metodinternatet i statsvetenskap*).
+
+I have been course director for courses including Swedish politics and comparative politics, as well as Discrete Choice Modelling and the master’s thesis course in Computational Social Science at the Institute for Analytical Sociology (IAS). I have supervised bachelor’s and master’s theses in political science, and since 2021 I have been co-supervisor of a doctoral student.
+
+My university teaching amounts to more than 2,600 hours in total. I have completed courses in teaching and learning in higher education totalling 16 ECTS credits: higher education pedagogy (6), course design (6) and doctoral supervision (4).
 
 ## Awards
 

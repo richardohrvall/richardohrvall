@@ -5,9 +5,9 @@ local S = pandoc.utils.stringify
 local base = quarto.project.directory .. "/../delat/"
 local label = {
   sv = {och=" och ", red="(red.)", red1="(red.)", i="I ", s="s.\u{a0}", diva="Mer information", pub="Publicerad version", bok="Förlagets sida", fri="Fritt tillgänglig", wp="Working paper", pdf="PDF", data="Data", kod="Programkod",
-        med="Med", fin="Finansiering", url="Projektsida", tom="Inga poster ännu."},
+        led="Projektledare", med="Med", fin="Finansiering", url="Projektsida", tom="Inga poster ännu."},
   en = {och=" and ", red="(eds.)", red1="(ed.)", i="In ", s="pp.\u{a0}", diva="Details", pub="Published version", bok="Publisher’s page", fri="Open access", wp="Working paper", pdf="PDF", data="Data", kod="Code",
-        med="With", fin="Funding", url="Project page", tom="No entries yet."}
+        led="Principal investigator", med="With", fin="Funding", url="Project page", tom="No entries yet."}
 }
 
 local function load(name)
@@ -164,8 +164,7 @@ local function projekt(args, kw, meta)
     local n = inl(p.namn, l)
     local body = pandoc.Blocks{pandoc.Para{pandoc.Span(p.url and {pandoc.Link(n, S(p.url))} or n, pandoc.Attr("", {"titel"}))}}
     if p.text then local t = inl(p.text, l); body:insert(pandoc.Para(start and forsta(t) or t)) end
-    if p.ledning and not start then body:insert(pandoc.Para(inl(p.ledning, l))) end
-    for _, x in ipairs{{L.med, namn(p.med, L)}, {L.fin, p.finansiar}} do
+    for _, x in ipairs{{L.led, p.ledare}, {L.med, namn(p.med, L)}, {L.fin, p.finansiar}} do
       if x[2] then local r = pandoc.Inlines{pandoc.Str(x[1] .. ":"), pandoc.Space()}; add(r, inl(x[2], l)); body:insert(pandoc.Para(r)) end
     end
     local ll = pandoc.List{{L.url, p.url}}

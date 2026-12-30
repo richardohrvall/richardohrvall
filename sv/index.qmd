@@ -9,11 +9,11 @@ page-layout: custom
 ::: {}
 # Richard Öhrvall {.unnumbered}
 
-Jag är universitetslektor vid [Centrum för kommunstrategiska studier](https://liu.se/medarbetare/ricoh86), Linköpings universitet, och doktor i statsvetenskap. Jag forskar om valdeltagande, politiskt beteende, social tillit, korruption och lokal demokrati, och på senare tid även om politisk polarisering mellan stad och land.
+Jag är universitetslektor vid [Centrum för kommunstrategiska studier](https://liu.se/medarbetare/ricoh86), Linköpings universitet, och doktor i statsvetenskap. Min forskning handlar framför allt om valdeltagande, politiskt beteende, social tillit, korruption, lokal demokrati och geografisk polarisering.
 
-Utöver doktorsexamen har jag en kandidatexamen i statistik från Stockholms universitet. Åren 2001–2021 var jag anställd vid SCB, där jag ansvarade för undersökningar om val, väljare och förtroendevalda.
+Tidigare arbetade jag i många år på SCB, med undersökningar om val, väljare och förtroendevalda, och jag har även en kandidatexamen i statistik. Jag har stor vana att arbeta med olika sorters datamaterial, inte minst enkätundersökningar och registerdata, och med olika statistikprogram. Oftast använder jag R.
 
-Jag undervisar främst i kvantitativa metoder och arbetar mest i R och Stata.
+Undervisningen handlar främst om svensk politik och kvantitativa metoder. Vid Linköpings universitet har jag undervisat studenter i bland annat statsvetenskap, socialt arbete, globala studier, samhälls- och kulturanalys och Computational Social Science, från grundnivå till forskarutbildning. Jag har varit kursansvarig för bland annat kurser i svensk politik, jämförande politik och statistisk modellering, och handleder på kandidat-, master- och doktorandnivå.
 
 {{< profiler >}}
 :::
@@ -57,22 +57,9 @@ Ett urval av böcker och artiklar.
 ::: {}
 ## Data och program
 
-swelections är ett R-paket som samlar och harmoniserar svenska valdata från Valmyndigheten och SCB.
+swelections är en samlad och harmoniserad källa till data om svenska val sedan 2002, från hela landet ner till valdistrikt. Den innehåller resultat, mandat, kandidater och personröster i ett enhetligt format, även äldre uppgifter vars originalfiler har ändrats eller försvunnit från webben.
 
 [Mer om swelections](data.qmd){.knapp}
 :::
-:::
-::::
-
-:::: {.falt .petrol}
-::: {.inre}
-## Kontakt
-
-Centrum för kommunstrategiska studier (CKS)\
-Institutionen för kultur och samhälle (IKOS)\
-Linköpings universitet, Campus Norrköping
-
-[richard.ohrvall@liu.se](mailto:richard.ohrvall@liu.se)\
-[Profil vid Linköpings universitet](https://liu.se/medarbetare/ricoh86)
 :::
 ::::

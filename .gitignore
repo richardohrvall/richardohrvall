@@ -1,4 +1,23 @@
+# Skapas av bygget och RStudio
 _site/
 .quarto/
 .quarto-bin/
 .Rproj.user/
+
+# R: historik, sparade objekt och lokala inställningar
+.Rhistory
+.RData
+.Ruserdata
+
+# Lösenord, nycklar och personliga inställningar
+.Renviron
+.env
+.claude/settings.local.json
+
+# Skräpfiler från Windows, Mac och Office
+.DS_Store
+Thumbs.db
+~$*
+
+# Eget material som aldrig ska till GitHub
+privat/

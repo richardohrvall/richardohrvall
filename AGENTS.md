@@ -5,11 +5,14 @@ Läs `README.md` först. Där står vad som ändras i vilken fil, hur man förha
 
 ## Arbetssätt
 
+- Läs och ändra bara filer i den här mappen, inte i andra projekt eller på resten av datorn. Behövs något därifrån, fråga först.
+- Fråga innan du raderar filer, installerar program eller ändrar Git-historiken.
+- Richard gör själv Commit och Push om han inte säger något annat.
 - Hämta grenen (`git pull`) innan du ändrar något, och skriv inte över ändringar som inte är incheckade.
 - Kör `bash bygg.sh` före push. Den ska sluta med "Klart" och inte ge några varningar. Titta på de ändrade sidorna på båda språken, i bred och smal ruta, och i `_site/cv.pdf` och `_site/en/cv.pdf` om CV:t berörs.
 - Redigera aldrig `_site/`. Den skapas av bygget.
 - Pusha eller slå ihop till `master` bara när Richard har sagt ja. Det som ligger i `master` publiceras.
-- Repot är publikt. Lägg inte in utkast, ansökningar, intyg eller annat privat material.
+- Repot är publikt. Lägg inte in utkast, ansökningar, intyg eller annat privat material. Sådant kan ligga i mappen `privat/`, som Git hoppar över.
 
 ## Innehåll
 

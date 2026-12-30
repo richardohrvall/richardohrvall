@@ -59,20 +59,20 @@ utbildning:
 forskningsprojekt:
   - period: "2026–2028"
     vad: {sv: "Deltagande forskare", en: "Participating researcher"}
-    var: {sv: "Dolda band och dunkla intressen? Om samspelet mellan politik, lobbying och korruption i kommuner", en: "Hidden Ties and Shadow Interests? On the Interplay between Politics, Lobbying, and Corruption in Municipalities"}
-    text: {sv: "Finansiär: Vetenskapsrådet.", en: "Funder: Swedish Research Council."}
+    var: {sv: "Dolda band och dunkla intressen? Om samspelet mellan politik, lobbying och korruption i kommuner", en: "Ties that Bind? The Interplay of Politics, Lobbying, and Corruption in Local Government"}
+    text: {sv: "Projektledare: Gissur Ó. Erlingsson. Finansiär: Vetenskapsrådet.", en: "Principal investigator: Gissur Ó. Erlingsson. Funder: Swedish Research Council."}
   - period: "2025–2027"
     vad: {sv: "Projektledare", en: "Principal investigator"}
     var: {sv: "Ett polariserat samhälle? Hur nationell och lokal urbanisering formar Sverige (fortsättningsprojekt)", en: "A Polarised Society? How National and Local Urbanisation Shape Sweden (continuation)"}
     text: {sv: "Finansiär: Länsförsäkringars forskningsstiftelse.", en: "Funder: LF Research Foundation."}
   - period: "2022–2026"
     vad: {sv: "Deltagande forskare", en: "Participating researcher"}
-    var: {sv: "Effekten av segregation och sociala nätverk på vaccinskepsis", en: "The effect of segregation and social networks on vaccine hesitancy"}
-    text: {sv: "Finansiär: Vetenskapsrådet.", en: "Funder: Swedish Research Council."}
-  - period: "2021–2025"
+    var: {sv: "Effekten av segregation och sociala nätverk på vaccinskepsis", en: "The Impact of Segregation and Social Networks on Vaccine Skepticism"}
+    text: {sv: "Projektledare: Maria Brandén. Finansiär: Vetenskapsrådet.", en: "Principal investigator: Maria Brandén. Funder: Swedish Research Council."}
+  - period: "2021–2026"
     vad: {sv: "Deltagande forskare", en: "Participating researcher"}
     var: {sv: "Ett polariserat samhälle? Hur nationell och lokal urbanisering formar Sverige", en: "A Polarised Society? How National and Local Urbanisation Shape Sweden"}
-    text: {sv: "Finansiär: Länsförsäkringars forskningsstiftelse.", en: "Funder: LF Research Foundation."}
+    text: {sv: "Projektledare: Gissur Ó. Erlingsson. Finansiär: Länsförsäkringars forskningsstiftelse.", en: "Principal investigator: Gissur Ó. Erlingsson. Funder: LF Research Foundation."}
   - period: "2013–2018"
     vad: {sv: "Projektledare", en: "Principal investigator"}
     var: {sv: "Ny i politiken", en: "New in Politics (Ny i politiken)"}
